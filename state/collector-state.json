@@ -1473,7 +1473,15 @@
     "8yomo4h1lxowq0j": 1795873403,
     "965mkyhk9ejkr1g": 1795873403,
     "6ypq3nhk0xxjmd7": 1795873403,
-    "4wyrn4hyezyvq86": 1795873403
+    "4wyrn4hyezyvq86": 1795873403,
+    "23xmvkh6z351qg8": 1795901113,
+    "318q66hxd493qo9": 1795901113,
+    "dn1m1ghld35dmoe": 1795901113,
+    "l5ergph4jezxr8k": 1795901113,
+    "jw2r09hkdjezrz8": 1795901113,
+    "ednm9whw4e0jryo": 1795901113,
+    "l7oqdehgk28pr51": 1795901113,
+    "k82rekh29zz0rep": 1795901113
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -5290,6 +5298,41 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjPMoZAw4ThJ/playlist.m3u8",
       "hd": "",
       "slug": "eldense-vs-girona-fc-318q66hxp261qo9"
+    },
+    "23xmvkh6z351qg8": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jaUt81aW1XoyA/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jaUt81aW1XoyA/playlist.m3u8",
+      "slug": "inter-milan-vs-genoa-23xmvkh6z351qg8"
+    },
+    "318q66hxd493qo9": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdpxgXxXNwhJZxsa/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdpxgXxXNwhJZxsa/playlist.m3u8",
+      "slug": "havre-athletic-club-vs-rc-strasbourg-alsace-318q66hxd493qo9"
+    },
+    "dn1m1ghld35dmoe": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdpxgXxVBTppk3ig/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdpxgXxVBTppk3ig/playlist.m3u8",
+      "slug": "le-mans-vs-losc-lille-dn1m1ghld35dmoe"
+    },
+    "l5ergph4jezxr8k": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdpxgXxZaRZnPt2U/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdpxgXxZaRZnPt2U/playlist.m3u8",
+      "slug": "ogc-nice-vs-troyes-l5ergph4jezxr8k"
+    },
+    "jw2r09hkdjezrz8": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdpxgXx51BFYey2p/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdpxgXx51BFYey2p/playlist.m3u8",
+      "slug": "paris-saint-germain-vs-lorient-jw2r09hkdjezrz8"
+    },
+    "ednm9whw4e0jryo": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxqUkFh39T1z/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxqUkFh39T1z/playlist.m3u8",
+      "slug": "real-madrid-vs-deportivo-alav-s-ednm9whw4e0jryo"
+    },
+    "l7oqdehgk28pr51": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjP22ELcdDKE/playlist.m3u8",
+      "hd": "",
+      "slug": "real-valladolid-cf-vs-real-sociedad-b-l7oqdehgk28pr51"
     }
   }
 }
