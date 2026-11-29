@@ -1507,7 +1507,17 @@
     "dn1m1gh9evvlmoe": 1795953680,
     "l7oqdehgz0v5r51": 1795953680,
     "6ypq3nhvdo5pmd7": 1795953680,
-    "y39mp1h6nkgemoj": 1795953680
+    "y39mp1h6nkgemoj": 1795953680,
+    "jw2r09hkdl8prz8": 1795976583,
+    "6ypq3nhvo1n7md7": 1795976583,
+    "y39mp1h6nw06moj": 1795976583,
+    "318q66h80zzwqo9": 1795976583,
+    "1l4rjnh903o4m7v": 1795976583,
+    "3glrw7hnewd4qdy": 1795976583,
+    "4wyrn4h614jnq86": 1795976583,
+    "k82rekhg410vrep": 1795976583,
+    "965mkyhkx52yr1g": 1795976583,
+    "4wyrn4hyezzyq86": 1795976583
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -5434,6 +5444,51 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQjn7ZWJTJM3Hi/playlist.m3u8",
       "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQjn7ZWJTJM3Hi/playlist.m3u8",
       "slug": "fulham-vs-bournemouth-afc-4wyrn4h61nwzq86"
+    },
+    "jw2r09hkdl8prz8": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbENSuCNumuXe/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbENSuCNumuXe/playlist.m3u8",
+      "slug": "as-roma-vs-monza-jw2r09hkdl8prz8"
+    },
+    "6ypq3nhvo1n7md7": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyy1fzWp6NyHA/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyy1fzWp6NyHA/playlist.m3u8",
+      "slug": "rc-celta-vs-villarreal-cf-6ypq3nhvo1n7md7"
+    },
+    "y39mp1h6nw06moj": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjPHQbRyQdPW/playlist.m3u8",
+      "hd": "",
+      "slug": "cadiz-cf-vs-cordoba-y39mp1h6nw06moj"
+    },
+    "1l4rjnh903o4m7v": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDhVd9Zt6MaB7v/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDhVd9Zt6MaB7v/playlist.m3u8",
+      "slug": "borussia-dortmund-vs-bayer-04-leverkusen-1l4rjnh903o4m7v"
+    },
+    "3glrw7hnewd4qdy": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbENBWqHYzVTN/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbENBWqHYzVTN/playlist.m3u8",
+      "slug": "como-vs-juventus-3glrw7hnewd4qdy"
+    },
+    "4wyrn4h614jnq86": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdpxgXxbmuSGDoBN/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdpxgXxbmuSGDoBN/playlist.m3u8",
+      "slug": "lyon-vs-as-monaco-4wyrn4h614jnq86"
+    },
+    "k82rekhg410vrep": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyx1EmYkJTpkg/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyx1EmYkJTpkg/playlist.m3u8",
+      "slug": "real-sociedad-vs-sevilla-fc-k82rekhg410vrep"
+    },
+    "965mkyhkx52yr1g": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjPKc5JTEYYQ/playlist.m3u8",
+      "hd": "",
+      "slug": "almeria-vs-sporting-gijon-965mkyhkx52yr1g"
+    },
+    "4wyrn4hyezzyq86": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoYWsJMeMR8ZZfv/playlist.m3u8",
+      "hd": "",
+      "slug": "argentina-women-vs-germany-women-4wyrn4hyezzyq86"
     }
   }
 }
