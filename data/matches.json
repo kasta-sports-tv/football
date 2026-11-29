@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T10:55:17.408361+00:00",
+  "updated_at": "2026-11-29T12:01:29.691031+00:00",
   "source": "https://kickofftv.id",
   "matches_count": 26,
   "matches": [
@@ -13,7 +13,7 @@
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2NjMDczMDhlMmY0MzI2YzY5MjlmZDhjZWNlNTY2OGQxLnBuZw==",
       "home_score": 0,
       "away_score": 1,
-      "status": "First Half",
+      "status": "Second Half",
       "time_label": "29 Nov 2026 • 17:30 WIB",
       "match_time": 1795948200,
       "match_date": "2026-11-29",
@@ -24,6 +24,50 @@
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/corum-fk-vs-kocaelispor-l7oqdehgw2kwr51"
+    },
+    {
+      "id": "318q66hxpxxgqo9",
+      "slug": "fk-epitsentr-dunayivtsi-vs-lnz-cherkasy-318q66hxpxxgqo9",
+      "competition": "Ukrainian Premier League",
+      "home": "FK Epitsentr Dunayivtsi",
+      "away": "LNZ Cherkasy",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzlkODg2MjBmMzk3OTUyOTU4M2QwN2Y1NzkwYWMyZGFjLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzAyNTE5ZDMyNzNkZTcwODE3ZmI4NjJjNjk1NWYxMWVlLnBuZw==",
+      "home_score": 0,
+      "away_score": 1,
+      "status": "Half Time",
+      "time_label": "29 Nov 2026 • 18:00 WIB",
+      "match_time": 1795950000,
+      "match_date": "2026-11-29",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2geUg5arZzPJ/playlist.m3u8",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/fk-epitsentr-dunayivtsi-vs-lnz-cherkasy-318q66hxpxxgqo9"
+    },
+    {
+      "id": "4wyrn4h618kvq86",
+      "slug": "udinese-vs-fiorentina-4wyrn4h618kvq86",
+      "competition": "Italian Serie A",
+      "home": "Udinese",
+      "away": "Fiorentina",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZhY2YxZTZlMTc3ODQ4YjNhYzZhOTQwNWYyNDkzYzMzLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzUyM2FhMTVmM2ZlZjQ4MTc4OGU3ZjUyZGUwNGE0NThkLnBuZw==",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "First Half",
+      "time_label": "29 Nov 2026 • 18:30 WIB",
+      "match_time": 1795951800,
+      "match_date": "2026-11-29",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jaU3ceWTv4mda/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jaU3ceWTv4mda/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/udinese-vs-fiorentina-4wyrn4h618kvq86"
     },
     {
       "id": "y0or5jh8pxk2qwz",
@@ -48,28 +92,6 @@
       "match_url": "https://kickofftv.id/match/sc-poltava-vs-fenix-mariupol-y0or5jh8pxk2qwz"
     },
     {
-      "id": "318q66hxpxxgqo9",
-      "slug": "fk-epitsentr-dunayivtsi-vs-lnz-cherkasy-318q66hxpxxgqo9",
-      "competition": "Ukrainian Premier League",
-      "home": "FK Epitsentr Dunayivtsi",
-      "away": "LNZ Cherkasy",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzlkODg2MjBmMzk3OTUyOTU4M2QwN2Y1NzkwYWMyZGFjLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzAyNTE5ZDMyNzNkZTcwODE3ZmI4NjJjNjk1NWYxMWVlLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "29 Nov 2026 • 18:00 WIB",
-      "match_time": 1795950000,
-      "match_date": "2026-11-29",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2geUg5arZzPJ/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/fk-epitsentr-dunayivtsi-vs-lnz-cherkasy-318q66hxpxxgqo9"
-    },
-    {
       "id": "4wyrn4h6n66xq86",
       "slug": "kryvbas-vs-veres-4wyrn4h6n66xq86",
       "competition": "Ukrainian Premier League",
@@ -79,7 +101,7 @@
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2M3NjRkYTIyNjI2NzI0NDA1NWQwOGE0OGUwYTc3M2YyLnBuZw==",
       "home_score": 0,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "TBD",
       "time_label": "29 Nov 2026 • 18:00 WIB",
       "match_time": 1795950000,
       "match_date": "2026-11-29",
@@ -90,28 +112,6 @@
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/kryvbas-vs-veres-4wyrn4h6n66xq86"
-    },
-    {
-      "id": "4wyrn4h618kvq86",
-      "slug": "udinese-vs-fiorentina-4wyrn4h618kvq86",
-      "competition": "Italian Serie A",
-      "home": "Udinese",
-      "away": "Fiorentina",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZhY2YxZTZlMTc3ODQ4YjNhYzZhOTQwNWYyNDkzYzMzLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzUyM2FhMTVmM2ZlZjQ4MTc4OGU3ZjUyZGUwNGE0NThkLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "29 Nov 2026 • 18:30 WIB",
-      "match_time": 1795951800,
-      "match_date": "2026-11-29",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jaU3ceWTv4mda/playlist.m3u8",
-        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jaU3ceWTv4mda/playlist.m3u8"
-      },
-      "match_url": "https://kickofftv.id/match/udinese-vs-fiorentina-4wyrn4h618kvq86"
     },
     {
       "id": "vjxm8gheo6jvr6o",
