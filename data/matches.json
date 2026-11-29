@@ -1,51 +1,29 @@
 {
-  "updated_at": "2026-11-29T02:29:46.099577+00:00",
+  "updated_at": "2026-11-29T10:55:17.408361+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 28,
+  "matches_count": 26,
   "matches": [
     {
-      "id": "k82rekh29zz0rep",
-      "slug": "new-zealand-women-vs-philippines-women-k82rekh29zz0rep",
-      "competition": "International Friendly",
-      "home": "New Zealand Women",
-      "away": "Philippines Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzNjYjBkN2ZhNWFhYWVmYzQyM2M5NjZhYzRmZGU3YTBmLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzNmZTY0OWViYjYwN2Y5YWI0MjEwOGJkY2IwZWVhZjE3LnBuZw==",
+      "id": "l7oqdehgw2kwr51",
+      "slug": "corum-fk-vs-kocaelispor-l7oqdehgw2kwr51",
+      "competition": "Turkish Super League",
+      "home": "Corum FK",
+      "away": "Kocaelispor",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzBmMmEzNjlhZjM5ZDhiNWY4ZGUzODljY2EyYTIxN2FkLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2NjMDczMDhlMmY0MzI2YzY5MjlmZDhjZWNlNTY2OGQxLnBuZw==",
       "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "29 Nov 2026 • 10:00 WIB",
-      "match_time": 1795921200,
+      "away_score": 1,
+      "status": "First Half",
+      "time_label": "29 Nov 2026 • 17:30 WIB",
+      "match_time": 1795948200,
       "match_date": "2026-11-29",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHRUB4VigfcuE/playlist.m3u8",
         "hd": ""
       },
-      "match_url": "https://kickofftv.id/match/new-zealand-women-vs-philippines-women-k82rekh29zz0rep"
-    },
-    {
-      "id": "318q66h8olj3qo9",
-      "slug": "japan-women-vs-brazil-women-318q66h8olj3qo9",
-      "competition": "International Friendly",
-      "home": "Japan Women",
-      "away": "Brazil Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzUxMWNlNWNjYjk2NmUzZmQxNmQzYThjMWI5OWNjMDFhLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2Y0Y2FjZTY3NjQwY2FkZmEzZWQ4OTU1NTM3MTAxMzhiLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "29 Nov 2026 • 11:55 WIB",
-      "match_time": 1795928100,
-      "match_date": "2026-11-29",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/japan-women-vs-brazil-women-318q66h8olj3qo9"
+      "match_url": "https://kickofftv.id/match/corum-fk-vs-kocaelispor-l7oqdehgw2kwr51"
     },
     {
       "id": "y0or5jh8pxk2qwz",
@@ -57,9 +35,9 @@
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2U2NjFjYmY4NmZkNmEyN2RjOWJlODY4ZDkyMDczOTlkLnBuZw==",
       "home_score": 0,
       "away_score": 0,
-      "status": "Not Started",
-      "time_label": "29 Nov 2026 • 17:00 WIB",
-      "match_time": 1795946400,
+      "status": "Interrupted",
+      "time_label": "29 Nov 2026 • 17:20 WIB",
+      "match_time": 1795947600,
       "match_date": "2026-11-29",
       "is_live": false,
       "is_finished": false,
@@ -68,28 +46,6 @@
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/sc-poltava-vs-fenix-mariupol-y0or5jh8pxk2qwz"
-    },
-    {
-      "id": "l7oqdehgw2kwr51",
-      "slug": "corum-fk-vs-kocaelispor-l7oqdehgw2kwr51",
-      "competition": "Turkish Super League",
-      "home": "Corum FK",
-      "away": "Kocaelispor",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzBmMmEzNjlhZjM5ZDhiNWY4ZGUzODljY2EyYTIxN2FkLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2NjMDczMDhlMmY0MzI2YzY5MjlmZDhjZWNlNTY2OGQxLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "29 Nov 2026 • 17:30 WIB",
-      "match_time": 1795948200,
-      "match_date": "2026-11-29",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/corum-fk-vs-kocaelispor-l7oqdehgw2kwr51"
     },
     {
       "id": "318q66hxpxxgqo9",
@@ -108,7 +64,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2geUg5arZzPJ/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/fk-epitsentr-dunayivtsi-vs-lnz-cherkasy-318q66hxpxxgqo9"
@@ -130,7 +86,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2geZ53KpDph6/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/kryvbas-vs-veres-4wyrn4h6n66xq86"
@@ -152,8 +108,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jaU3ceWTv4mda/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jaU3ceWTv4mda/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/udinese-vs-fiorentina-4wyrn4h618kvq86"
     },
@@ -174,8 +130,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQhZVNdZSZhGrk/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQhZVNdZSZhGrk/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/everton-vs-liverpool-vjxm8gheo6jvr6o"
     },
@@ -196,7 +152,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjZPME3GATudje4G/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/nyva-ternopil-vs-ucsa-x7lm7phxgo2om2w"
@@ -240,8 +196,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyx1KAWVG7f4U/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyx1KAWVG7f4U/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/valencia-cf-vs-ca-osasuna-dn1m1ghlz1pnmoe"
     },
@@ -262,7 +218,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjPUPznNYD9z/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/granada-cf-vs-ad-ceuta-dn1m1ghlz7pgmoe"
@@ -284,7 +240,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHQe1UkWudpwi/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/eyupspor-vs-stanbul-ba-ak-ehir-fk-dj2ryohl640oq1z"
@@ -306,8 +262,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdpxgXxSyyxLv8Zn/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdpxgXxSyyxLv8Zn/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/aj-auxerre-vs-marseille-y39mp1h68yxdmoj"
     },
@@ -328,8 +284,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jaUtJzyrQfPje/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jaUtJzyrQfPje/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/sassuolo-vs-napoli-4jwq2ghnd428m0v"
     },
@@ -350,8 +306,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQhZV9SgDgjmwN/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQhZV9SgDgjmwN/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/brighton-hove-albion-vs-newcastle-united-3glrw7hne515qdy"
     },
@@ -372,8 +328,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQhZVDqdxePcFA/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQhZVDqdxePcFA/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/crystal-palace-vs-hull-city-x7lm7phjdeo6m2w"
     },
@@ -394,8 +350,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQjn7ZWJTJM3Hi/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQjn7ZWJTJM3Hi/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/fulham-vs-bournemouth-afc-4wyrn4h61nwzq86"
     },
@@ -416,8 +372,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQhYeJJHMGqVDi/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQhYeJJHMGqVDi/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/sunderland-vs-tottenham-hotspur-dn1m1ghldznlmoe"
     },
