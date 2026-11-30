@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T01:16:12.394931+00:00",
+  "updated_at": "2026-11-30T09:58:26.776375+00:00",
   "source": "https://kickofftv.id",
   "matches_count": 11,
   "matches": [
@@ -11,13 +11,13 @@
       "away": "Luxembourg Women",
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzdiYWM1NzNjY2IzMjlhNmRhYjJiYTc5ZTcwNzVmN2EwLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2UwZGY5OTA2MmQ5YzU0MWUxODcxMjVjYTU5MjQyYjIzLnBuZw==",
-      "home_score": 0,
+      "home_score": 2,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "Half Time",
       "time_label": "30 Nov 2026 • 16:00 WIB",
       "match_time": 1796029200,
       "match_date": "2026-11-30",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "",
@@ -42,7 +42,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwarNKL1gXMU4ZZ44/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/ahrobiznes-volochysk-vs-kolos-kovalivka-ii-6ypq3nhv96opmd7"
@@ -64,7 +64,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwarNKL1eKsbajduA/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/fc-chernigiv-vs-probiy-horodenka-pxwrxlhy4powryk"
@@ -86,7 +86,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2geWsZTLPuYC/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/kudrivka-vs-metalist-1925-kharkiv-l5ergph46444r8k"
