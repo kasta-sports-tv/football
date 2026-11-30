@@ -1,30 +1,8 @@
 {
-  "updated_at": "2026-11-30T09:58:26.776375+00:00",
+  "updated_at": "2026-11-30T11:52:38.197209+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 11,
+  "matches_count": 10,
   "matches": [
-    {
-      "id": "l5ergphk300dr8k",
-      "slug": "cyprus-women-vs-luxembourg-women-l5ergphk300dr8k",
-      "competition": "International Friendly",
-      "home": "Cyprus Women",
-      "away": "Luxembourg Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzdiYWM1NzNjY2IzMjlhNmRhYjJiYTc5ZTcwNzVmN2EwLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2UwZGY5OTA2MmQ5YzU0MWUxODcxMjVjYTU5MjQyYjIzLnBuZw==",
-      "home_score": 2,
-      "away_score": 0,
-      "status": "Half Time",
-      "time_label": "30 Nov 2026 • 16:00 WIB",
-      "match_time": 1796029200,
-      "match_date": "2026-11-30",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/cyprus-women-vs-luxembourg-women-l5ergphk300dr8k"
-    },
     {
       "id": "6ypq3nhv96opmd7",
       "slug": "ahrobiznes-volochysk-vs-kolos-kovalivka-ii-6ypq3nhv96opmd7",
@@ -33,13 +11,13 @@
       "away": "Kolos Kovalivka II",
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2FmMjJkNGRiYzU4ZDBlZGU4NDU3ODQ1NDcyMjA3ODA3LnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzIxNjMzZGViMzU2MGIxMWNhZWJhNGYzOGI3NjYzYTFiLnBuZw==",
-      "home_score": 0,
+      "home_score": 2,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "Second Half",
       "time_label": "30 Nov 2026 • 17:00 WIB",
       "match_time": 1796032800,
       "match_date": "2026-11-30",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwarNKL1gXMU4ZZ44/playlist.m3u8",
@@ -56,12 +34,12 @@
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzk5YmE3ZmM4Njc4ZDhlZTQwYWIxYzU2NDQzZjRiMWEzLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzNkNDQ4OTA2Y2Q3YjBiZTliZDA4NDAxODc0MDdhMWE5LnBuZw==",
       "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
+      "away_score": 2,
+      "status": "Second Half",
       "time_label": "30 Nov 2026 • 17:00 WIB",
       "match_time": 1796032800,
       "match_date": "2026-11-30",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwarNKL1eKsbajduA/playlist.m3u8",
@@ -79,11 +57,11 @@
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2Q3NzVhMzVmMWEzYTc1OTU1OGY2OWU0NmE1ZTBjYTM2LnBuZw==",
       "home_score": 0,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "First Half",
       "time_label": "30 Nov 2026 • 18:00 WIB",
       "match_time": 1796036400,
       "match_date": "2026-11-30",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2geWsZTLPuYC/playlist.m3u8",
@@ -130,7 +108,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoYWsHng9MwApNU/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/italy-u23-women-vs-portugal-u23-women-l7oqdehj6yyzr51"

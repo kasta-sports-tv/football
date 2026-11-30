@@ -1522,11 +1522,13 @@
     "6ypq3nhv96opmd7": 1796032700,
     "pxwrxlhy4powryk": 1796032700,
     "l5ergph46444r8k": 1796032700,
-    "vjxm8ghkg4ogr6o": 1796032700,
-    "l7oqdehj6yyzr51": 1796032700,
-    "dj2ryoh7yvv0q1z": 1796032700,
-    "2y8m4zhvj00yql0": 1796032700,
-    "x7lm7phxokwzm2w": 1796032700
+    "vjxm8ghkg4ogr6o": 1796039553,
+    "l7oqdehj6yyzr51": 1796039553,
+    "dj2ryoh7yvv0q1z": 1796039553,
+    "2y8m4zhvj00yql0": 1796039553,
+    "x7lm7phxokwzm2w": 1796039553,
+    "dj2ryohl0ll9q1z": 1796039553,
+    "6ypq3nhvyeoxmd7": 1796039553
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -5513,6 +5515,11 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2geWsZTLPuYC/playlist.m3u8",
       "hd": "",
       "slug": "kudrivka-vs-metalist-1925-kharkiv-l5ergph46444r8k"
+    },
+    "l7oqdehj6yyzr51": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoYWsHng9MwApNU/playlist.m3u8",
+      "hd": "",
+      "slug": "italy-u23-women-vs-portugal-u23-women-l7oqdehj6yyzr51"
     }
   }
 }
