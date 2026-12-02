@@ -1,492 +1,8 @@
 {
-  "updated_at": "2026-12-01T17:43:01.841228+00:00",
+  "updated_at": "2026-12-02T10:31:02.705096+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 27,
+  "matches_count": 8,
   "matches": [
-    {
-      "id": "4wyrn4hy8lddq86",
-      "slug": "holstein-kiel-vs-fc-k-ln-4wyrn4hy8lddq86",
-      "competition": "DFB Pokal",
-      "home": "Holstein Kiel",
-      "away": "FC Köln",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2EyODVjYjI5ZDM2ZThkMGU2ZmIzNWRlZjFmYmY0NDJjLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzg4MjA5ODBkMTJhODQ0ZTdhNzZjZWFjM2I2ZTY3NzMwLnBuZw==",
-      "home_score": 2,
-      "away_score": 1,
-      "status": "First Half",
-      "time_label": "02 Dec 2026 • 00:00 WIB",
-      "match_time": 1796144400,
-      "match_date": "2026-12-02",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxk4GFis8ANXw4E1N/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/holstein-kiel-vs-fc-k-ln-4wyrn4hy8lddq86"
-    },
-    {
-      "id": "y39mp1hd3457moj",
-      "slug": "vfb-stuttgart-vs-dynamo-dresden-y39mp1hd3457moj",
-      "competition": "DFB Pokal",
-      "home": "VfB Stuttgart",
-      "away": "Dynamo Dresden",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzU4ZDEwYWYyZTEyZTRlZDE4ZWU5ZGUwMmMwYzQyMzVlLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzViOGEzYmIyODJkNzIzNDhjMThlNjMzOGRkOGQyODRjLnBuZw==",
-      "home_score": 1,
-      "away_score": 0,
-      "status": "First Half",
-      "time_label": "02 Dec 2026 • 00:00 WIB",
-      "match_time": 1796144400,
-      "match_date": "2026-12-02",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxk4GFiMeAXQgKEfr/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/vfb-stuttgart-vs-dynamo-dresden-y39mp1hd3457moj"
-    },
-    {
-      "id": "dn1m1gh9enpdmoe",
-      "slug": "mali-u20-women-vs-morocco-u20-women-dn1m1gh9enpdmoe",
-      "competition": "International Friendly",
-      "home": "Mali U20 Women",
-      "away": "Morocco U20 Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2IyYjIzNzg5NTQ5M2MyMTg1NWI2NWRiODNjOWMxZTAxLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzY1NDNmYWM1MWU3NjRhNmI3YWUyOTFhODIzMjllNDA5LnBuZw==",
-      "home_score": 1,
-      "away_score": 0,
-      "status": "First Half",
-      "time_label": "02 Dec 2026 • 00:00 WIB",
-      "match_time": 1796144400,
-      "match_date": "2026-12-02",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/mali-u20-women-vs-morocco-u20-women-dn1m1gh9enpdmoe"
-    },
-    {
-      "id": "zp5rzgh37yjxq82",
-      "slug": "south-korea-women-vs-belgium-women-zp5rzgh37yjxq82",
-      "competition": "International Friendly",
-      "home": "South Korea Women",
-      "away": "Belgium Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzY4MTVjNDkzN2VhMTc5NmMwYTZjMTgyZjEwMTg1YzQwLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzU3ZGNiNTgzMjk2YWEwYjRhZmEyZTk1OWNjNDRiNzJmLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "01 Dec 2026 • 22:00 WIB",
-      "match_time": 1796137200,
-      "match_date": "2026-12-01",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/south-korea-women-vs-belgium-women-zp5rzgh37yjxq82"
-    },
-    {
-      "id": "4jwq2ghgko40m0v",
-      "slug": "cote-d-ivoire-women-vs-senegal-women-4jwq2ghgko40m0v",
-      "competition": "International Friendly",
-      "home": "Cote d'Ivoire Women",
-      "away": "Senegal Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2YzM2ViN2RjM2Q4ZWI1ZmM2Y2ViOWRiZTIzNzgxNTU4LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2VkMjlkZGE2MmUzMmM5MDg0MWYxNWM1M2YyYjlhYmQ2LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "01 Dec 2026 • 22:30 WIB",
-      "match_time": 1796139000,
-      "match_date": "2026-12-01",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/cote-d-ivoire-women-vs-senegal-women-4jwq2ghgko40m0v"
-    },
-    {
-      "id": "3glrw7h41191qdy",
-      "slug": "estonia-women-vs-lithuania-women-3glrw7h41191qdy",
-      "competition": "International Friendly",
-      "home": "Estonia Women",
-      "away": "Lithuania Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2MxNmVlOGU1MjViM2IyZDVjNjc5MDBkMzE0YjBlNDY0LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzM1ZDRkN2IxYzM0YWExZGFiZGQ5YjFkZDAwYjg0NmY2LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "01 Dec 2026 • 23:00 WIB",
-      "match_time": 1796140800,
-      "match_date": "2026-12-01",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/estonia-women-vs-lithuania-women-3glrw7h41191qdy"
-    },
-    {
-      "id": "1l4rjnhn1y6em7v",
-      "slug": "northern-ireland-women-vs-greece-women-1l4rjnhn1y6em7v",
-      "competition": "International Friendly",
-      "home": "Northern Ireland Women",
-      "away": "Greece Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzJhZjk2MjdkMGI0ZTFkNzhkOGM2ZGFiY2EyNmQzYTdmLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2NkNzQwNjc1ZjI5Y2Q1ZWI2NDViODBiZThkNjkyOWIxLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "01 Dec 2026 • 23:00 WIB",
-      "match_time": 1796140800,
-      "match_date": "2026-12-01",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/northern-ireland-women-vs-greece-women-1l4rjnhn1y6em7v"
-    },
-    {
-      "id": "dj2ryohl0l5eq1z",
-      "slug": "dynamo-kyiv-vs-fc-livyi-bereh-dj2ryohl0l5eq1z",
-      "competition": "Ukrainian Premier League",
-      "home": "Dynamo Kyiv",
-      "away": "FC Livyi Bereh",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzc1NjdiOTkzYTNmY2E1NDNjZjkyZTYwNzUzMDhhNjFmLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzBlMDUzN2I0YTEwMWRlNDg3ZmNlN2VjZjE4NDc3MmE1LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Delayed",
-      "time_label": "01 Dec 2026 • 23:00 WIB",
-      "match_time": 1796140800,
-      "match_date": "2026-12-01",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/dynamo-kyiv-vs-fc-livyi-bereh-dj2ryohl0l5eq1z"
-    },
-    {
-      "id": "vjxm8ghkg4w7r6o",
-      "slug": "antequera-cf-vs-levante-vjxm8ghkg4w7r6o",
-      "competition": "Copa del Rey",
-      "home": "Antequera CF",
-      "away": "Levante",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzZiNGUzNzc5NzRkNmJkNGNmYTU0ODY5ODdhNjE0YTY2LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzI3MjhkNGNiODZhMjQ1ZDY4MzVhNmQyZmRiYmQzYmFhLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "02 Dec 2026 • 01:00 WIB",
-      "match_time": 1796148000,
-      "match_date": "2026-12-02",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVENujn5TvGsNG/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/antequera-cf-vs-levante-vjxm8ghkg4w7r6o"
-    },
-    {
-      "id": "3glrw7h41wp9qdy",
-      "slug": "reus-fc-reddis-vs-racing-santander-3glrw7h41wp9qdy",
-      "competition": "Copa del Rey",
-      "home": "Reus FC Reddis",
-      "away": "Racing Santander",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzljYmY5YWNiZmU2ZmVhMDMwMTUyMDdlMmI1ZDk3YTg0LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzA3NDdiZWQ2MDEwYjQ5M2JiYjI0M2Q3YWFlYjdlNGEwLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "02 Dec 2026 • 01:00 WIB",
-      "match_time": 1796148000,
-      "match_date": "2026-12-02",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVENudBdrUo7ua/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/reus-fc-reddis-vs-racing-santander-3glrw7h41wp9qdy"
-    },
-    {
-      "id": "x7lm7phxok7dm2w",
-      "slug": "sd-huesca-vs-girona-fc-x7lm7phxok7dm2w",
-      "competition": "Copa del Rey",
-      "home": "SD Huesca",
-      "away": "Girona FC",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzZkOTk5YmJlYjU0NGRlODhkMjljMTdiNWExNjcwMjcyLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzAwNmNlMjU5YjMzZWY3MmRkNTU3MGNmYThkYzM5ZjM4LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "02 Dec 2026 • 01:30 WIB",
-      "match_time": 1796149800,
-      "match_date": "2026-12-02",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVENuhabbSSxDN/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/sd-huesca-vs-girona-fc-x7lm7phxok7dm2w"
-    },
-    {
-      "id": "ednm9wh598k6ryo",
-      "slug": "morocco-women-vs-venezuela-women-ednm9wh598k6ryo",
-      "competition": "International Friendly",
-      "home": "Morocco Women",
-      "away": "Venezuela Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2MyZDdmNjJkMDQxODBmNWEwMDQ1M2Q1YmY3ZDVlN2JmLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzhhZDk3NGQ5MDI3MDUxMmM0ZDM1Zjc5OTliNzQyMDQzLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "02 Dec 2026 • 01:30 WIB",
-      "match_time": 1796149800,
-      "match_date": "2026-12-02",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoYWrJ5DJqFx5m2/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/morocco-women-vs-venezuela-women-ednm9wh598k6ryo"
-    },
-    {
-      "id": "n54qllh4e2zgqvy",
-      "slug": "albacete-balompi-sad-vs-ud-las-palmas-n54qllh4e2zgqvy",
-      "competition": "Copa del Rey",
-      "home": "Albacete Balompié SAD",
-      "away": "UD Las Palmas",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2EyZjczMWU5MTQ3ZjY0MDgyZjIyYjlhNTYxNDI1MzA4LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2VmZjliYjE3YWU1NGE4NDA2OGRmYzNiOWYxZjYyOGNiLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "02 Dec 2026 • 02:00 WIB",
-      "match_time": 1796151600,
-      "match_date": "2026-12-02",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVENumyZLQ6nXA/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/albacete-balompi-sad-vs-ud-las-palmas-n54qllh4e2zgqvy"
-    },
-    {
-      "id": "y0or5jh94lokqwz",
-      "slug": "ponferradina-vs-andorra-cf-y0or5jh94lokqwz",
-      "competition": "Copa del Rey",
-      "home": "Ponferradina",
-      "away": "Andorra CF",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzA0YzdlNTkwZjI1OTFhOWNhYWYyZmFhY2I5ZTNhMDYwLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzg3YjA1ZGI5ZjkwZmM0MWUwZmFhNDA5NDc0YWRhNTBjLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "02 Dec 2026 • 02:00 WIB",
-      "match_time": 1796151600,
-      "match_date": "2026-12-02",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVENupB3Csvhg4/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/ponferradina-vs-andorra-cf-y0or5jh94lokqwz"
-    },
-    {
-      "id": "l7oqdehjn341r51",
-      "slug": "borussia-monchengladbach-vs-sv-darmstadt-98-l7oqdehjn341r51",
-      "competition": "DFB Pokal",
-      "home": "Borussia Monchengladbach",
-      "away": "SV Darmstadt 98",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzk5OWMwMzNkN2NkMTRkYzM4ZDA1YTA5NTdmMzIzMGI0LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2RhNTk5N2E2MDM3M2E1NjYyOGU2ODRhZTNjMTZmMmM4LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "02 Dec 2026 • 02:45 WIB",
-      "match_time": 1796154300,
-      "match_date": "2026-12-02",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxk4GFisK9mtLBomr/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/borussia-monchengladbach-vs-sv-darmstadt-98-l7oqdehjn341r51"
-    },
-    {
-      "id": "k82rekh2vxyzrep",
-      "slug": "fc-bayern-munich-vs-hertha-berlin-k82rekh2vxyzrep",
-      "competition": "DFB Pokal",
-      "home": "FC Bayern Munich",
-      "away": "Hertha Berlin",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2Q3ZDE4MzI2MDRkZTQ2NTU5OTA5YjAxMGIzM2U2MGFiLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzFmNzQ4NDNiZjJmZmZmNDc0ZDIzZDM4N2ZhMjQwMTAyLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "02 Dec 2026 • 02:45 WIB",
-      "match_time": 1796154300,
-      "match_date": "2026-12-02",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxk4GFis5xtfTEJrU/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/fc-bayern-munich-vs-hertha-berlin-k82rekh2vxyzrep"
-    },
-    {
-      "id": "4jwq2ghgk49lm0v",
-      "slug": "ce-europa-vs-rayo-vallecano-4jwq2ghgk49lm0v",
-      "competition": "Copa del Rey",
-      "home": "CE Europa",
-      "away": "Rayo Vallecano",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzU1Mzg2YWMyOTU0NTA0YWM3ODRkNTQ4OTRmZmM5MzVhLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzRhYjMzZjg5NTc1YzQ4ZWNhN2YzMDI2ZmNjNzgyYjkzLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "02 Dec 2026 • 03:00 WIB",
-      "match_time": 1796155200,
-      "match_date": "2026-12-02",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVENjr7fJhegLG/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/ce-europa-vs-rayo-vallecano-4jwq2ghgk49lm0v"
-    },
-    {
-      "id": "zp5rzgh37jwlq82",
-      "slug": "extremadura-ud-vs-real-betis-zp5rzgh37jwlq82",
-      "competition": "Copa del Rey",
-      "home": "Extremadura UD",
-      "away": "Real Betis",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZmMDdiYzI4MGE1NGJkYTg1YTZlYThlZTNjMjI4Mjc3LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzc5ZDU0M2U2ZmNlYTRlODA4M2UzMGFmODIzODBhNzQ3LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "02 Dec 2026 • 03:00 WIB",
-      "match_time": 1796155200,
-      "match_date": "2026-12-02",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVENuFCq9gXxNc/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/extremadura-ud-vs-real-betis-zp5rzgh37jwlq82"
-    },
-    {
-      "id": "1l4rjnhn16l8m7v",
-      "slug": "fc-cartagena-vs-elche-cf-1l4rjnhn16l8m7v",
-      "competition": "Copa del Rey",
-      "home": "FC Cartagena",
-      "away": "Elche CF",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2Q1ODA5ZGIwMzIxZDQxZWUzNGJhNWI0ODFmODZlMDFmLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzhhYzBmYTYzZDBkMDRiZTk4NGI2ZjdjYTU3ZDg1NGUxLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "02 Dec 2026 • 03:00 WIB",
-      "match_time": 1796155200,
-      "match_date": "2026-12-02",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVENjtK9BBUbVA/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/fc-cartagena-vs-elche-cf-1l4rjnhn16l8m7v"
-    },
-    {
-      "id": "23xmvkhyo305qg8",
-      "slug": "gimnastica-torrelavega-vs-deportivo-alav-s-23xmvkhyo305qg8",
-      "competition": "Copa del Rey",
-      "home": "Gimnastica Torrelavega",
-      "away": "Deportivo Alavés",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzNmMjU3OGFjODAzMWZkZmYzZmRhYTQ0NTFkYmNkYjI5LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzQwMTRjZDc3OWI4OTQ5YzVhYjIxOTA4ZWEzZGNkYTMxLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "02 Dec 2026 • 03:00 WIB",
-      "match_time": 1796155200,
-      "match_date": "2026-12-02",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVENuHQK2AMsXW/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/gimnastica-torrelavega-vs-deportivo-alav-s-23xmvkhyo305qg8"
-    },
-    {
-      "id": "ednm9wh59k28ryo",
-      "slug": "numancia-vs-athletic-club-ednm9wh59k28ryo",
-      "competition": "Copa del Rey",
-      "home": "Numancia",
-      "away": "Athletic Club",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2VhYzJhMjdiODk4NGM3MTk5NTFhN2IxODZlM2ZjOTQ3LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzRkMTE4YTJmMTM4OTQ1OTI5YzJmZWY4NTVmNWVmMTBkLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "02 Dec 2026 • 03:00 WIB",
-      "match_time": 1796155200,
-      "match_date": "2026-12-02",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVENjxi6v98Rnx/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/numancia-vs-athletic-club-ednm9wh59k28ryo"
-    },
-    {
-      "id": "3glrw7hne5jdqdy",
-      "slug": "coventry-city-vs-ipswich-town-3glrw7hne5jdqdy",
-      "competition": "English Premier League",
-      "home": "Coventry City",
-      "away": "Ipswich Town",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzUzZTdlYzViN2UxNDRmNmI4YzUyYTQ5NTk5ZGMzN2VmLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzA4YTVmMDMxNmIzMzRjZjU5ZjJmNzZlMjI2NmU5MGMzLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "02 Dec 2026 • 03:00 WIB",
-      "match_time": 1796155200,
-      "match_date": "2026-12-02",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQhYUbdGYTLsxC/playlist.m3u8",
-        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQhYUbdGYTLsxC/playlist.m3u8"
-      },
-      "match_url": "https://kickofftv.id/match/coventry-city-vs-ipswich-town-3glrw7hne5jdqdy"
-    },
     {
       "id": "4jwq2ghgk4xjm0v",
       "slug": "indonesia-women-vs-bhutan-women-4jwq2ghgk4xjm0v",
@@ -497,14 +13,14 @@
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzY2OGMxNzE2NGU4ZjMzNWUyYzYzZmZhZjY0ODUwM2U1LnBuZw==",
       "home_score": 0,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "Second Half",
       "time_label": "02 Dec 2026 • 15:30 WIB",
       "match_time": 1796200200,
       "match_date": "2026-12-02",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVDekwscJcKoe8/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/indonesia-women-vs-bhutan-women-4jwq2ghgk4xjm0v"
@@ -517,19 +33,41 @@
       "away": "Colombia Women",
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzE2ZTA3ZjIwNjEzZDQ0OGFkNDQwZjc0NDVjZThkZDVhLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzg4YzllOGYyZmRmZmRlMjk5MGY4NDUwNDJiMDJjYWE0LnBuZw==",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
-      "status": "Not Started",
-      "time_label": "02 Dec 2026 • 15:35 WIB",
-      "match_time": 1796200500,
+      "status": "Second Half",
+      "time_label": "02 Dec 2026 • 15:45 WIB",
+      "match_time": 1796201100,
       "match_date": "2026-12-02",
-      "is_live": false,
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVEPuwpAJqEWyN/playlist.m3u8",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/australia-women-vs-colombia-women-23xmvkhyo395qg8"
+    },
+    {
+      "id": "k82rekh29o91rep",
+      "slug": "uzbekistan-u20-women-vs-russia-u19-women-k82rekh29o91rep",
+      "competition": "International Friendly",
+      "home": "Uzbekistan U20 Women",
+      "away": "Russia U19 Women",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzc1NmM2MzE1YzMwMDU2MzBjMzJmZDVmYTViYjkwYmVlLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2VkODAyYzA4YWEyYTBkZDY4Nzc0MDY0ZjFkYmRiZTI3LnBuZw==",
+      "home_score": 0,
+      "away_score": 1,
+      "status": "First Half",
+      "time_label": "02 Dec 2026 • 17:00 WIB",
+      "match_time": 1796205600,
+      "match_date": "2026-12-02",
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "",
         "hd": ""
       },
-      "match_url": "https://kickofftv.id/match/australia-women-vs-colombia-women-23xmvkhyo395qg8"
+      "match_url": "https://kickofftv.id/match/uzbekistan-u20-women-vs-russia-u19-women-k82rekh29o91rep"
     },
     {
       "id": "965mkyh84l75r1g",
@@ -552,6 +90,28 @@
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/azerbaijan-women-vs-saudi-arabia-women-965mkyh84l75r1g"
+    },
+    {
+      "id": "dj2ryohl0l5eq1z",
+      "slug": "dynamo-kyiv-vs-fc-livyi-bereh-dj2ryohl0l5eq1z",
+      "competition": "Ukrainian Premier League",
+      "home": "Dynamo Kyiv",
+      "away": "FC Livyi Bereh",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzc1NjdiOTkzYTNmY2E1NDNjZjkyZTYwNzUzMDhhNjFmLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzBlMDUzN2I0YTEwMWRlNDg3ZmNlN2VjZjE4NDc3MmE1LnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "02 Dec 2026 • 18:00 WIB",
+      "match_time": 1796209200,
+      "match_date": "2026-12-02",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW1wVWw1T7VCCx/playlist.m3u8",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/dynamo-kyiv-vs-fc-livyi-bereh-dj2ryohl0l5eq1z"
     },
     {
       "id": "y39mp1hd5v34moj",
@@ -596,6 +156,28 @@
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/kosovo-women-vs-israel-women-y0or5jh94en1qwz"
+    },
+    {
+      "id": "4wyrn4hye4e2q86",
+      "slug": "jordan-u20-women-vs-palestine-u20-women-4wyrn4hye4e2q86",
+      "competition": "International Friendly",
+      "home": "Jordan U20 Women",
+      "away": "Palestine U20 Women",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2JiOTZiMmQyOTAzN2M2NmE1OGQ1NjRiOTRlYmEwYTZjLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzE3YWE3MmNmY2QyODVhMjYzZWI0NGJlMzZlNWY0ZDFhLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "02 Dec 2026 • 21:00 WIB",
+      "match_time": 1796220000,
+      "match_date": "2026-12-02",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/jordan-u20-women-vs-palestine-u20-women-4wyrn4hye4e2q86"
     }
   ]
 }
