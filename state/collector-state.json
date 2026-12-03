@@ -1605,7 +1605,15 @@
     "2y8m4zh5d9gyql0": 1796231192,
     "k82rekhgd4o0rep": 1796231192,
     "pxwrxlhyove2ryk": 1796231192,
-    "k82rekh29zv0rep": 1796302207
+    "k82rekh29zv0rep": 1796302207,
+    "6ypq3nhk507vmd7": 1796320358,
+    "pxwrxlhl1gxlryk": 1796320358,
+    "y0or5jh94ez1qwz": 1796320358,
+    "dn1m1ghldz3lmoe": 1796320358,
+    "3glrw7h41w39qdy": 1796320358,
+    "vjxm8ghkg457r6o": 1796320358,
+    "x7lm7phxok3dm2w": 1796320358,
+    "y0or5jh94lzkqwz": 1796320358
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -5857,6 +5865,36 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyCLud56k7nhW/playlist.m3u8",
       "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyCLud56k7nhW/playlist.m3u8",
       "slug": "fc-barcelona-vs-atletico-madrid-pxwrxlhyove2ryk"
+    },
+    "6ypq3nhk507vmd7": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVEPF6vdD5SAkQ/playlist.m3u8",
+      "hd": "",
+      "slug": "cd-atletico-paso-vs-sevilla-fc-6ypq3nhk507vmd7"
+    },
+    "pxwrxlhl1gxlryk": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVEPFDX4pWuvD6/playlist.m3u8",
+      "hd": "",
+      "slug": "real-avila-cf-vs-getafe-pxwrxlhl1gxlryk"
+    },
+    "dn1m1ghldz3lmoe": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQhYpNx6rtbG2C/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQhYpNx6rtbG2C/playlist.m3u8",
+      "slug": "tottenham-hotspur-vs-fulham-dn1m1ghldz3lmoe"
+    },
+    "3glrw7h41w39qdy": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVEPFBKax3614C/playlist.m3u8",
+      "hd": "",
+      "slug": "cd-coria-vs-malaga-3glrw7h41w39qdy"
+    },
+    "vjxm8ghkg457r6o": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVEPEgkLdoM64Y/playlist.m3u8",
+      "hd": "",
+      "slug": "real-zaragoza-vs-burgos-cf-vjxm8ghkg457r6o"
+    },
+    "x7lm7phxok3dm2w": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVEPEeYrmKXAue/playlist.m3u8",
+      "hd": "",
+      "slug": "sd-amorebieta-vs-ca-osasuna-x7lm7phxok3dm2w"
     }
   }
 }
