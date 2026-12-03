@@ -33,6 +33,7 @@ ALLOWED_COMPETITIONS = {
     "UEFA Europa League",
     "UEFA Europa Conference League",
     "DFB Pokal",
+    "Coppa Italia",
     "Copa del Rey",
     "English Football League Cup",
     "UEFA Women's Champions League",
