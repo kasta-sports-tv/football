@@ -1608,12 +1608,13 @@
     "k82rekh29zv0rep": 1796302207,
     "6ypq3nhk507vmd7": 1796320358,
     "pxwrxlhl1gxlryk": 1796320358,
-    "y0or5jh94ez1qwz": 1796320358,
+    "y0or5jh94ez1qwz": 1796325739,
     "dn1m1ghldz3lmoe": 1796320358,
     "3glrw7h41w39qdy": 1796320358,
     "vjxm8ghkg457r6o": 1796320358,
     "x7lm7phxok3dm2w": 1796320358,
-    "y0or5jh94lzkqwz": 1796320358
+    "y0or5jh94lzkqwz": 1796325739,
+    "vjxm8gheyk25r6o": 1796325739
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -5895,6 +5896,11 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVEPEeYrmKXAue/playlist.m3u8",
       "hd": "",
       "slug": "sd-amorebieta-vs-ca-osasuna-x7lm7phxok3dm2w"
+    },
+    "vjxm8gheyk25r6o": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxipX44XTVtVngBy2/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MxipX44XTVtVngBy2/playlist.m3u8",
+      "slug": "juventus-vs-sassuolo-vjxm8gheyk25r6o"
     }
   }
 }

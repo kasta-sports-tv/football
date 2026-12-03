@@ -1,30 +1,8 @@
 {
-  "updated_at": "2026-12-03T17:52:44.662911+00:00",
+  "updated_at": "2026-12-03T19:22:20.508213+00:00",
   "source": "https://kickofftv.id",
   "matches_count": 23,
   "matches": [
-    {
-      "id": "k82rekh29zv0rep",
-      "slug": "usa-u23-women-vs-chile-women-k82rekh29zv0rep",
-      "competition": "International Friendly",
-      "home": "USA U23 Women",
-      "away": "Chile Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2Y5NTk2M2YxMGYxOWViOGI2YjgwYTRkNzI4YTExMmY2LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzQ5YTEyODMzNzhlNDk1M2JmNDU4MGE4ZjA3NDZlNmM2LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "03 Dec 2026 • 21:00 WIB",
-      "match_time": 1796306400,
-      "match_date": "2026-12-03",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/usa-u23-women-vs-chile-women-k82rekh29zv0rep"
-    },
     {
       "id": "6ypq3nhk507vmd7",
       "slug": "cd-atletico-paso-vs-sevilla-fc-6ypq3nhk507vmd7",
@@ -33,13 +11,13 @@
       "away": "Sevilla FC",
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzgyZmRkMmI2YjBiYjgwMWFjOGZhY2ZkNjc0YzJmMmQzLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzM2MGY5ZjQ5ZGU4MjQ0YzA5Zjc0ZjMyYzVkZjZkNTQ4LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
+      "home_score": 1,
+      "away_score": 3,
+      "status": "Second Half",
       "time_label": "04 Dec 2026 • 01:00 WIB",
       "match_time": 1796320800,
       "match_date": "2026-12-04",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVEPF6vdD5SAkQ/playlist.m3u8",
@@ -55,13 +33,13 @@
       "away": "Getafe",
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzg1ZGJhOTA0NTQzYmFhNDg2ZmIyNjA5NDQ2MzFjYTgyLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzQ2ZjdhZjg2NGY0OTQyNTFiYjJmNWU5MTZkMjIwNDhhLnBuZw==",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "Second Half",
       "time_label": "04 Dec 2026 • 01:00 WIB",
       "match_time": 1796320800,
       "match_date": "2026-12-04",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoVEPFDX4pWuvD6/playlist.m3u8",
@@ -77,13 +55,13 @@
       "away": "Morocco U23 Women",
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzA1MjQ2NjRhYjhiNTliMmU0YjViMDc0YjYzYTYyM2IwLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzg0NWNhY2MzOTI5YzhlMmMzNmNjZTkyYTFkYWNiMzQ1LnBuZw==",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "First Half",
       "time_label": "04 Dec 2026 • 02:00 WIB",
       "match_time": 1796324400,
       "match_date": "2026-12-04",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "",
@@ -178,6 +156,28 @@
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/sd-amorebieta-vs-ca-osasuna-x7lm7phxok3dm2w"
+    },
+    {
+      "id": "vjxm8gheyk25r6o",
+      "slug": "juventus-vs-sassuolo-vjxm8gheyk25r6o",
+      "competition": "Coppa Italia",
+      "home": "Juventus",
+      "away": "Sassuolo",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzNiMWVhY2UzOGI1ODQ3YWI4N2EwOWJiZGQ4ODVmMWM0LnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzYxNmJmMjQyYTUzMmY3MmU5NzA2NDhmMmVhZDQyM2NmLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "04 Dec 2026 • 03:00 WIB",
+      "match_time": 1796328000,
+      "match_date": "2026-12-04",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxipX44XTVtVngBy2/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MxipX44XTVtVngBy2/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/juventus-vs-sassuolo-vjxm8gheyk25r6o"
     },
     {
       "id": "dn1m1ghldz3lmoe",
