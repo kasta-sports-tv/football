@@ -1614,7 +1614,16 @@
     "vjxm8ghkg457r6o": 1796320358,
     "x7lm7phxok3dm2w": 1796320358,
     "y0or5jh94lzkqwz": 1796325739,
-    "vjxm8gheyk25r6o": 1796325739
+    "vjxm8gheyk25r6o": 1796325739,
+    "3glrw7h41y1dqdy": 1796371944,
+    "4jwq2ghn2ojkm0v": 1796371944,
+    "dn1m1gh9ev4lmoe": 1796371944,
+    "23xmvkhyo3jxqg8": 1796371944,
+    "l5ergphk30odr8k": 1796371944,
+    "zp5rzgh37x71q82": 1796371944,
+    "4wyrn4hyez8yq86": 1796371944,
+    "ednm9wh59k40ryo": 1796371944,
+    "dj2ryoh7yn5vq1z": 1796371944
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -5901,6 +5910,11 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxipX44XTVtVngBy2/playlist.m3u8",
       "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MxipX44XTVtVngBy2/playlist.m3u8",
       "slug": "juventus-vs-sassuolo-vjxm8gheyk25r6o"
+    },
+    "4jwq2ghn2ojkm0v": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwarNKLBEQSnxkVhz/playlist.m3u8",
+      "hd": "",
+      "slug": "metalist-kharkiv-vs-kulykiv-4jwq2ghn2ojkm0v"
     }
   }
 }
