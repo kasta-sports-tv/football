@@ -1,162 +1,8 @@
 {
-  "updated_at": "2026-12-04T08:12:30.213481+00:00",
+  "updated_at": "2026-12-04T15:49:24.291308+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 14,
+  "matches_count": 8,
   "matches": [
-    {
-      "id": "3glrw7h41y1dqdy",
-      "slug": "kyrgyzstan-u20-women-vs-russia-u17-women-3glrw7h41y1dqdy",
-      "competition": "International Friendly",
-      "home": "Kyrgyzstan U20 Women",
-      "away": "Russia U17 Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzNlZDMxM2FmZjA0MTFiZjQ0YjYzNzcyN2IyYTJmMDk5LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzFmY2Y5OGQxMWMyZDk0ODM5YmY1MzFiMjAwODFhMGZjLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "TBD",
-      "time_label": "04 Dec 2026 • 15:00 WIB",
-      "match_time": 1796371200,
-      "match_date": "2026-12-04",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/kyrgyzstan-u20-women-vs-russia-u17-women-3glrw7h41y1dqdy"
-    },
-    {
-      "id": "dn1m1gh9ev4lmoe",
-      "slug": "england-u19-women-vs-denmark-u19-women-dn1m1gh9ev4lmoe",
-      "competition": "International Friendly",
-      "home": "England U19 Women",
-      "away": "Denmark U19 Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzZlNzMyMGMzOGQxNmVjODU4YTEyZTY2ZGI5YjQ5NGIyLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzEwMjRiMjFlZjI3MTU2Njk0NjkxMzlhYjhjNWJkNDZiLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "04 Dec 2026 • 17:00 WIB",
-      "match_time": 1796378400,
-      "match_date": "2026-12-04",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/england-u19-women-vs-denmark-u19-women-dn1m1gh9ev4lmoe"
-    },
-    {
-      "id": "4jwq2ghn2ojkm0v",
-      "slug": "metalist-kharkiv-vs-kulykiv-4jwq2ghn2ojkm0v",
-      "competition": "Ukrainian First League",
-      "home": "Metalist Kharkiv",
-      "away": "Kulykiv",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZhNWQ2ZjgxOWY4MGQ4NzYyNDhiYzdiYWY3ZGY5NjRmLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2RlMTUzNDVlZTBkMWE2YTMwYWMzNmVhMDA2YTdhNTA5LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "04 Dec 2026 • 17:00 WIB",
-      "match_time": 1796378400,
-      "match_date": "2026-12-04",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwarNKLBEQSnxkVhz/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/metalist-kharkiv-vs-kulykiv-4jwq2ghn2ojkm0v"
-    },
-    {
-      "id": "23xmvkhyo3jxqg8",
-      "slug": "myanmar-women-vs-china-hong-kong-women-23xmvkhyo3jxqg8",
-      "competition": "International Friendly",
-      "home": "Myanmar Women",
-      "away": "China Hong Kong Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2IzOGUxYTUyNDY1MGZhZWRkMmRjYzY4NDUwNjIyNWNmLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzZlMDRmNWNmYjllZGQ5ZWYwNDg1MWRlZTcyYzk1NjFjLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "04 Dec 2026 • 17:30 WIB",
-      "match_time": 1796380200,
-      "match_date": "2026-12-04",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/myanmar-women-vs-china-hong-kong-women-23xmvkhyo3jxqg8"
-    },
-    {
-      "id": "l5ergphk30odr8k",
-      "slug": "turkiye-women-vs-cameroon-women-l5ergphk30odr8k",
-      "competition": "International Friendly",
-      "home": "Turkiye Women",
-      "away": "Cameroon Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzY4MzNlNzRjYzdlOTYxZTMyMjY2MzJiZjgwNWUzNmM3LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2M1YWI3ZjQ0ZDVjOGNiYjFkMjIyZWQ2NjFjMGNmMjYxLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "04 Dec 2026 • 18:00 WIB",
-      "match_time": 1796382000,
-      "match_date": "2026-12-04",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/turkiye-women-vs-cameroon-women-l5ergphk30odr8k"
-    },
-    {
-      "id": "zp5rzgh37x71q82",
-      "slug": "tanzania-women-vs-kenya-women-zp5rzgh37x71q82",
-      "competition": "International Friendly",
-      "home": "Tanzania Women",
-      "away": "Kenya Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2QyMDg2OTg4YjNhMjI5OTg3YzUxM2EzODY3NGI2Y2E5LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzJjYWFlZDYzNWQ0YTRkMGE2Y2FjM2U5MTg5ZjUwYjliLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "04 Dec 2026 • 19:00 WIB",
-      "match_time": 1796385600,
-      "match_date": "2026-12-04",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/tanzania-women-vs-kenya-women-zp5rzgh37x71q82"
-    },
-    {
-      "id": "4wyrn4hyez8yq86",
-      "slug": "france-u23-women-vs-germany-u23-women-4wyrn4hyez8yq86",
-      "competition": "International Friendly",
-      "home": "France U23 Women",
-      "away": "Germany U23 Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzk2YTE2ODJlMTc1NjA1ZGVkNzU0YjdlOTliNzIxNzAxLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2RkY2UwYmRmOGRiZjIzZGU2Yjg3NzQ0NTE2YjVhNTFmLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "04 Dec 2026 • 20:00 WIB",
-      "match_time": 1796389200,
-      "match_date": "2026-12-04",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/france-u23-women-vs-germany-u23-women-4wyrn4hyez8yq86"
-    },
     {
       "id": "dj2ryoh7yn5vq1z",
       "slug": "jordan-u20-women-vs-iraqi-w-u20-dj2ryoh7yn5vq1z",
@@ -165,13 +11,13 @@
       "away": "Iraqi (W) U20",
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2JiOTZiMmQyOTAzN2M2NmE1OGQ1NjRiOTRlYmEwYTZjLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzg2YmJlYWY1ODgzMjI0YzRkNWUzNGI3N2YzOTQyN2IzLnBuZw==",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
-      "status": "Delayed",
+      "status": "Second Half",
       "time_label": "04 Dec 2026 • 21:00 WIB",
       "match_time": 1796392800,
       "match_date": "2026-12-04",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "",
@@ -189,11 +35,11 @@
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2UyMzM3OWEzYmMwM2EwOGVjZTc1MmNmNGI3ZWIzNTdlLnBuZw==",
       "home_score": 0,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "Second Half",
       "time_label": "04 Dec 2026 • 21:00 WIB",
       "match_time": 1796392800,
       "match_date": "2026-12-04",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "",
@@ -211,11 +57,11 @@
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2E2M2Q5NjQzMzg2MTI1Nzg3N2Q1ZGFjMDdmZjAxOWE5LnBuZw==",
       "home_score": 0,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "First Half",
       "time_label": "04 Dec 2026 • 22:00 WIB",
       "match_time": 1796396400,
       "match_date": "2026-12-04",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "",
@@ -233,17 +79,39 @@
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzQ3NzI2MmFlZGJjYzNjMjkyYWYyNmZiYmEwM2Q3YTJhLnBuZw==",
       "home_score": 0,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "First Half",
       "time_label": "04 Dec 2026 • 22:00 WIB",
       "match_time": 1796396400,
       "match_date": "2026-12-04",
-      "is_live": false,
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoYWr8FwrQzyj2p/playlist.m3u8",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/portugal-u23-women-vs-england-u23-women-l7oqdehj6ynzr51"
+    },
+    {
+      "id": "2y8m4zhvj03yql0",
+      "slug": "cote-d-ivoire-women-vs-senegal-women-2y8m4zhvj03yql0",
+      "competition": "International Friendly",
+      "home": "Cote d'Ivoire Women",
+      "away": "Senegal Women",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2YzM2ViN2RjM2Q4ZWI1ZmM2Y2ViOWRiZTIzNzgxNTU4LnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2VkMjlkZGE2MmUzMmM5MDg0MWYxNWM1M2YyYjlhYmQ2LnBuZw==",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "First Half",
+      "time_label": "04 Dec 2026 • 22:30 WIB",
+      "match_time": 1796398200,
+      "match_date": "2026-12-04",
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "",
         "hd": ""
       },
-      "match_url": "https://kickofftv.id/match/portugal-u23-women-vs-england-u23-women-l7oqdehj6ynzr51"
+      "match_url": "https://kickofftv.id/match/cote-d-ivoire-women-vs-senegal-women-2y8m4zhvj03yql0"
     },
     {
       "id": "dj2ryoh7yvk0q1z",
@@ -268,13 +136,13 @@
       "match_url": "https://kickofftv.id/match/algeria-women-vs-nigeria-women-dj2ryoh7yvk0q1z"
     },
     {
-      "id": "2y8m4zhvj03yql0",
-      "slug": "cote-d-ivoire-women-vs-senegal-women-2y8m4zhvj03yql0",
+      "id": "zp5rzgh37x71q82",
+      "slug": "tanzania-women-vs-kenya-women-zp5rzgh37x71q82",
       "competition": "International Friendly",
-      "home": "Cote d'Ivoire Women",
-      "away": "Senegal Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2YzM2ViN2RjM2Q4ZWI1ZmM2Y2ViOWRiZTIzNzgxNTU4LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2VkMjlkZGE2MmUzMmM5MDg0MWYxNWM1M2YyYjlhYmQ2LnBuZw==",
+      "home": "Tanzania Women",
+      "away": "Kenya Women",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2QyMDg2OTg4YjNhMjI5OTg3YzUxM2EzODY3NGI2Y2E5LnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzJjYWFlZDYzNWQ0YTRkMGE2Y2FjM2U5MTg5ZjUwYjliLnBuZw==",
       "home_score": 0,
       "away_score": 0,
       "status": "Not Started",
@@ -287,7 +155,7 @@
         "sd": "",
         "hd": ""
       },
-      "match_url": "https://kickofftv.id/match/cote-d-ivoire-women-vs-senegal-women-2y8m4zhvj03yql0"
+      "match_url": "https://kickofftv.id/match/tanzania-women-vs-kenya-women-zp5rzgh37x71q82"
     },
     {
       "id": "x7lm7phjejj4m2w",
@@ -306,7 +174,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2fp1WVREvsCc/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/fc-shakhtar-donetsk-vs-kryvbas-x7lm7phjejj4m2w"

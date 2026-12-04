@@ -1620,10 +1620,15 @@
     "dn1m1gh9ev4lmoe": 1796371944,
     "23xmvkhyo3jxqg8": 1796371944,
     "l5ergphk30odr8k": 1796371944,
-    "zp5rzgh37x71q82": 1796371944,
+    "zp5rzgh37x71q82": 1796399362,
     "4wyrn4hyez8yq86": 1796371944,
-    "ednm9wh59k40ryo": 1796371944,
-    "dj2ryoh7yn5vq1z": 1796371944
+    "ednm9wh59k40ryo": 1796399362,
+    "dj2ryoh7yn5vq1z": 1796399362,
+    "jw2r09h5n4lgrz8": 1796399362,
+    "l7oqdehj6ynzr51": 1796399362,
+    "2y8m4zhvj03yql0": 1796399362,
+    "x7lm7phjejj4m2w": 1796399362,
+    "dj2ryoh7yvk0q1z": 1796399362
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -5915,6 +5920,16 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwarNKLBEQSnxkVhz/playlist.m3u8",
       "hd": "",
       "slug": "metalist-kharkiv-vs-kulykiv-4jwq2ghn2ojkm0v"
+    },
+    "l7oqdehj6ynzr51": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoYWr8FwrQzyj2p/playlist.m3u8",
+      "hd": "",
+      "slug": "portugal-u23-women-vs-england-u23-women-l7oqdehj6ynzr51"
+    },
+    "x7lm7phjejj4m2w": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2fp1WVREvsCc/playlist.m3u8",
+      "hd": "",
+      "slug": "fc-shakhtar-donetsk-vs-kryvbas-x7lm7phjejj4m2w"
     }
   }
 }
