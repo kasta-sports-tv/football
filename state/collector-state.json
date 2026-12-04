@@ -1622,13 +1622,25 @@
     "l5ergphk30odr8k": 1796371944,
     "zp5rzgh37x71q82": 1796399362,
     "4wyrn4hyez8yq86": 1796371944,
-    "ednm9wh59k40ryo": 1796399362,
-    "dj2ryoh7yn5vq1z": 1796399362,
-    "jw2r09h5n4lgrz8": 1796399362,
+    "ednm9wh59k40ryo": 1796403811,
+    "dj2ryoh7yn5vq1z": 1796403811,
+    "jw2r09h5n4lgrz8": 1796403811,
     "l7oqdehj6ynzr51": 1796399362,
-    "2y8m4zhvj03yql0": 1796399362,
+    "2y8m4zhvj03yql0": 1796403811,
     "x7lm7phjejj4m2w": 1796399362,
-    "dj2ryoh7yvk0q1z": 1796399362
+    "dj2ryoh7yvk0q1z": 1796399362,
+    "23xmvkh6191xqg8": 1796403811,
+    "8yomo4hyke7pq0j": 1796403811,
+    "vjxm8ghkg8jvr6o": 1796403811,
+    "2y8m4zhvjzn3ql0": 1796403811,
+    "6ypq3nhk560jmd7": 1796403811,
+    "y39mp1h6nklemoj": 1796403811,
+    "zp5rzghgejkkq82": 1796403811,
+    "x7lm7phjdw49m2w": 1796403811,
+    "pxwrxlhyovx5ryk": 1796403811,
+    "pxwrxlhl1pg6ryk": 1796403811,
+    "3glrw7h41kwdqdy": 1796403811,
+    "vjxm8ghkgvgvr6o": 1796403811
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -5930,6 +5942,51 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2fp1WVREvsCc/playlist.m3u8",
       "hd": "",
       "slug": "fc-shakhtar-donetsk-vs-kryvbas-x7lm7phjejj4m2w"
+    },
+    "23xmvkh6191xqg8": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHQUJoji69DgC/playlist.m3u8",
+      "hd": "",
+      "slug": "galatasaray-vs-caykur-rizespor-23xmvkh6191xqg8"
+    },
+    "2y8m4zhvjzn3ql0": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjopopMhWJ5wqAbi/playlist.m3u8",
+      "hd": "",
+      "slug": "palestine-u20-women-vs-lebanon-u20-women-2y8m4zhvjzn3ql0"
+    },
+    "y39mp1h6nklemoj": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDhUcdwxHc1CHe/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDhUcdwxHc1CHe/playlist.m3u8",
+      "slug": "fc-bayern-munich-vs-sc-paderborn-07-y39mp1h6nklemoj"
+    },
+    "zp5rzghgejkkq82": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jaUtEc27T1ZRr/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jaUtEc27T1ZRr/playlist.m3u8",
+      "slug": "bologna-vs-as-roma-zp5rzghgejkkq82"
+    },
+    "x7lm7phjdw49m2w": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdpxgXnruQkxuGkx/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdpxgXnruQkxuGkx/playlist.m3u8",
+      "slug": "toulouse-fc-vs-paris-saint-germain-x7lm7phjdw49m2w"
+    },
+    "pxwrxlhyovx5ryk": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGywqegyYvSxwr/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGywqegyYvSxwr/playlist.m3u8",
+      "slug": "deportivo-alav-s-vs-rcd-espanyol-de-barcelona-pxwrxlhyovx5ryk"
+    },
+    "pxwrxlhl1pg6ryk": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoYWr7vAXagYUek/playlist.m3u8",
+      "hd": "",
+      "slug": "spain-women-vs-venezuela-women-pxwrxlhl1pg6ryk"
+    },
+    "3glrw7h41kwdqdy": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoYWr7sy3iCiZVr/playlist.m3u8",
+      "hd": "",
+      "slug": "germany-women-vs-peru-women-3glrw7h41kwdqdy"
+    },
+    "vjxm8ghkgvgvr6o": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjoYWrdKmQxyddgU/playlist.m3u8",
+      "hd": "",
+      "slug": "argentina-women-vs-uruguay-women-vjxm8ghkgvgvr6o"
     }
   }
 }
