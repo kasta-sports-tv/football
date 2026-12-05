@@ -1666,7 +1666,11 @@
     "y0or5jh8k6ngqwz": 1796481563,
     "x7lm7phjy8y0m2w": 1796481563,
     "2y8m4zh5d82lql0": 1796481563,
-    "6ypq3nhk5zp1md7": 1796481563
+    "6ypq3nhk5zp1md7": 1796481563,
+    "6ypq3nhvdoljmd7": 1796508064,
+    "y0or5jh8k1zwqwz": 1796508064,
+    "23xmvkh6j98gqg8": 1796508064,
+    "y0or5jh94x40qwz": 1796508064
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -6103,6 +6107,21 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdpxgXndiXY5wmqa/playlist.m3u8",
       "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdpxgXndiXY5wmqa/playlist.m3u8",
       "slug": "losc-lille-vs-aj-auxerre-2y8m4zh5d82lql0"
+    },
+    "6ypq3nhvdoljmd7": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiJ95Zffvzacx/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiJ95Zffvzacx/playlist.m3u8",
+      "slug": "brentford-vs-manchester-city-6ypq3nhvdoljmd7"
+    },
+    "y0or5jh8k1zwqwz": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGywqoUu2qkdZS/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGywqoUu2qkdZS/playlist.m3u8",
+      "slug": "fc-barcelona-vs-rc-celta-y0or5jh8k1zwqwz"
+    },
+    "23xmvkh6j98gqg8": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjDH9jfKJgtp/playlist.m3u8",
+      "hd": "",
+      "slug": "tenerife-vs-eldense-23xmvkh6j98gqg8"
     }
   }
 }
