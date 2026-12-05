@@ -1,228 +1,8 @@
 {
-  "updated_at": "2026-12-05T05:29:16.485705+00:00",
+  "updated_at": "2026-12-05T14:39:29.955864+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 29,
+  "matches_count": 20,
   "matches": [
-    {
-      "id": "x7lm7phxogokm2w",
-      "slug": "japan-women-vs-brazil-women-x7lm7phxogokm2w",
-      "competition": "International Friendly",
-      "home": "Japan Women",
-      "away": "Brazil Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzUxMWNlNWNjYjk2NmUzZmQxNmQzYThjMWI5OWNjMDFhLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2Y0Y2FjZTY3NjQwY2FkZmEzZWQ4OTU1NTM3MTAxMzhiLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "05 Dec 2026 • 13:00 WIB",
-      "match_time": 1796450400,
-      "match_date": "2026-12-05",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/japan-women-vs-brazil-women-x7lm7phxogokm2w"
-    },
-    {
-      "id": "4jwq2ghnypypm0v",
-      "slug": "konyaspor-vs-gaziantep-futbol-kul-b-4jwq2ghnypypm0v",
-      "competition": "Turkish Super League",
-      "home": "Konyaspor",
-      "away": "Gaziantep Futbol Kulübü",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2U3NWY4YjRlMWJhYWIzMDYwZGJlNWJhOTgzYTNiNDljLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzFkNTkwZmJjNjZkYjQ3N2JiNWNiMTQzMDRjZDAwYzg0LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "05 Dec 2026 • 17:30 WIB",
-      "match_time": 1796466600,
-      "match_date": "2026-12-05",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHQUM1DaZy8q6/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/konyaspor-vs-gaziantep-futbol-kul-b-4jwq2ghnypypm0v"
-    },
-    {
-      "id": "y0or5jh94x44qwz",
-      "slug": "azerbaijan-women-vs-saudi-arabia-women-y0or5jh94x44qwz",
-      "competition": "International Friendly",
-      "home": "Azerbaijan Women",
-      "away": "Saudi Arabia Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzAzNTY3MWQ1NWQzZDQyOWYxOGJmNzc5NjI0N2E3YTQ4LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzNjMGU1YWMzOWY0OTg5MjUxMDUzODJmMDIwZjc2YTU1LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "05 Dec 2026 • 18:00 WIB",
-      "match_time": 1796468400,
-      "match_date": "2026-12-05",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/azerbaijan-women-vs-saudi-arabia-women-y0or5jh94x44qwz"
-    },
-    {
-      "id": "3glrw7hn5nnvqdy",
-      "slug": "fc-karpaty-lviv-vs-obolon-kyiv-3glrw7hn5nnvqdy",
-      "competition": "Ukrainian Premier League",
-      "home": "FC Karpaty Lviv",
-      "away": "Obolon Kyiv",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzYyOTYxYmJjNGY5ZDU4YWRkNGQ2ZjE2NThiYmZlMDljLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzI2MGRkODUyMzY3MTBlNWZlODJiZTA0ODBjZTQ3NjRjLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "05 Dec 2026 • 18:00 WIB",
-      "match_time": 1796468400,
-      "match_date": "2026-12-05",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/fc-karpaty-lviv-vs-obolon-kyiv-3glrw7hn5nnvqdy"
-    },
-    {
-      "id": "pxwrxlhyoyy4ryk",
-      "slug": "lnz-cherkasy-vs-kolos-kovalivka-pxwrxlhyoyy4ryk",
-      "competition": "Ukrainian Premier League",
-      "home": "LNZ Cherkasy",
-      "away": "Kolos Kovalivka",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzAyNTE5ZDMyNzNkZTcwODE3ZmI4NjJjNjk1NWYxMWVlLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2UzZWRkMDBhM2IxODNjMzIxZjZkN2NjMGEzMzk4ZmIwLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "05 Dec 2026 • 18:00 WIB",
-      "match_time": 1796468400,
-      "match_date": "2026-12-05",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/lnz-cherkasy-vs-kolos-kovalivka-pxwrxlhyoyy4ryk"
-    },
-    {
-      "id": "vjxm8ghe6eenr6o",
-      "slug": "polissya-zhytomyr-vs-fk-epitsentr-dunayivtsi-vjxm8ghe6eenr6o",
-      "competition": "Ukrainian Premier League",
-      "home": "Polissya Zhytomyr",
-      "away": "FK Epitsentr Dunayivtsi",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzhmMjUzMjg0YzlkOTE4NjdhNDIxNzQ1ZDAwYThlZjZmLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzlkODg2MjBmMzk3OTUyOTU4M2QwN2Y1NzkwYWMyZGFjLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "05 Dec 2026 • 18:00 WIB",
-      "match_time": 1796468400,
-      "match_date": "2026-12-05",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/polissya-zhytomyr-vs-fk-epitsentr-dunayivtsi-vjxm8ghe6eenr6o"
-    },
-    {
-      "id": "4jwq2ghgkvezm0v",
-      "slug": "suriname-women-vs-aruba-women-4jwq2ghgkvezm0v",
-      "competition": "International Friendly",
-      "home": "Suriname Women",
-      "away": "Aruba Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzg1N2NiOTNkY2Q5Y2Y0ZjMzY2Q2MTNmMTVjZDQ5ZGZjLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2IwMzhiOTlhNWJkYjliMjlkZTZkZGVjMzM2NTI5MzlkLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "05 Dec 2026 • 18:15 WIB",
-      "match_time": 1796469300,
-      "match_date": "2026-12-05",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/suriname-women-vs-aruba-women-4jwq2ghgkvezm0v"
-    },
-    {
-      "id": "pxwrxlhl1p19ryk",
-      "slug": "singapore-women-vs-bangladesh-women-pxwrxlhl1p19ryk",
-      "competition": "International Friendly",
-      "home": "Singapore Women",
-      "away": "Bangladesh Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzQxNDY2MzUyMTVhYmIzNjBjNjFkNTEwNmU1NTEzZWM2LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzU3YjRlMmFiODhjNjBlNzcxZjJkMTA1NzkwYmMwZWM2LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "05 Dec 2026 • 18:30 WIB",
-      "match_time": 1796470200,
-      "match_date": "2026-12-05",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/singapore-women-vs-bangladesh-women-pxwrxlhl1p19ryk"
-    },
-    {
-      "id": "3glrw7h41k1yqdy",
-      "slug": "montenegro-women-vs-moldova-women-3glrw7h41k1yqdy",
-      "competition": "International Friendly",
-      "home": "Montenegro Women",
-      "away": "Moldova Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzIwMDQyNzA1ZjI4YTViN2QwODBlMjI5ZmUyOTAzMjE2LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzlkNWYzNzQ2N2Y4ZTE2YzI1MmRhOGE4YTc4MDE3Y2QxLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "05 Dec 2026 • 19:00 WIB",
-      "match_time": 1796472000,
-      "match_date": "2026-12-05",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/montenegro-women-vs-moldova-women-3glrw7h41k1yqdy"
-    },
-    {
-      "id": "vjxm8gheo6xvr6o",
-      "slug": "chelsea-vs-liverpool-vjxm8gheo6xvr6o",
-      "competition": "English Premier League",
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2U0OTg5ODQ0NDNkYTQ1MTI5NTI0Yzk2NzMxMTUzZTgyLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2IzZGY0NDk2ZTg1NzAzMGNiZDUwNTMyOTY5YmFkOWE2LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "05 Dec 2026 • 19:30 WIB",
-      "match_time": 1796473800,
-      "match_date": "2026-12-05",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/chelsea-vs-liverpool-vjxm8gheo6xvr6o"
-    },
     {
       "id": "vjxm8ghkgvgpr6o",
       "slug": "denmark-women-vs-zambia-women-vjxm8ghkgvgpr6o",
@@ -231,13 +11,13 @@
       "away": "Zambia Women",
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2FhYWY1ODY4ZWYwYjNjZjRjNmZlYWI0OGM4NzdkM2FkLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzIyYjg3ZWUwZjU4ZTI0YjdjMTA5NTE1MjdmODFlODUwLnBuZw==",
-      "home_score": 0,
+      "home_score": 7,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "Second Half",
       "time_label": "05 Dec 2026 • 20:00 WIB",
       "match_time": 1796475600,
       "match_date": "2026-12-05",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "",
@@ -253,17 +33,17 @@
       "away": "RC Deportivo",
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzA3NDdiZWQ2MDEwYjQ5M2JiYjI0M2Q3YWFlYjdlNGEwLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzkwYjdkNDIxZTIwZDQ2ZjViMWM5OTEzNTA0YzY3ZWQwLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
+      "home_score": 1,
+      "away_score": 2,
+      "status": "Second Half",
       "time_label": "05 Dec 2026 • 20:00 WIB",
       "match_time": 1796475600,
       "match_date": "2026-12-05",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGywqEWgyeMtFz/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGywqEWgyeMtFz/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/racing-santander-vs-rc-deportivo-zp5rzghg916vq82"
     },
@@ -275,16 +55,16 @@
       "away": "CD Leganes",
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2QyOTE2NGM4YTkwYzU5N2U1MzMzZjFiZjE0ZjI4OWYyLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2I2NzI4ODMyZjE1MDQ5ODllNTdmOGE0MzQ3OTQyOWVjLnBuZw==",
-      "home_score": 0,
+      "home_score": 2,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "Second Half",
       "time_label": "05 Dec 2026 • 20:00 WIB",
       "match_time": 1796475600,
       "match_date": "2026-12-05",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjDr7wiWhSCG/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/real-sociedad-b-vs-cd-leganes-x7lm7phje8zwm2w"
@@ -298,15 +78,15 @@
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzUyYThjMDFjNDlkNzZmMWY3NGFkMTQ4YjA3ZWY4M2Y5LnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzA2ODhlZDEzM2RhZGY1ZjA5YmI5NGM4NDE0ZWM1NTY1LnBuZw==",
       "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
+      "away_score": 1,
+      "status": "Second Half",
       "time_label": "05 Dec 2026 • 20:00 WIB",
       "match_time": 1796475600,
       "match_date": "2026-12-05",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHQeEfdjnbKs6/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/amedspor-vs-alanyaspor-vjxm8ghed3dgr6o"
@@ -319,17 +99,17 @@
       "away": "Como",
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzRhY2YxOGVmMDU4YzQ2M2E4NTIwNGJiN2VhNDlkYmM3LnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzFjNmNiZWUwZWM4MTRhZTliZDM3NDhlY2FhZGYyY2Q5LnBuZw==",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "First Half",
       "time_label": "05 Dec 2026 • 21:00 WIB",
       "match_time": 1796479200,
       "match_date": "2026-12-05",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbE33ZAmGngzc/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbE33ZAmGngzc/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/monza-vs-como-8yomo4h1j7wgq0j"
     },
@@ -343,15 +123,15 @@
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2YzN2QxMTZhY2M3ZTQ5M2ZiZTUxNDU4MzRhN2QxYjA3LnBuZw==",
       "home_score": 0,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "First Half",
       "time_label": "05 Dec 2026 • 21:30 WIB",
       "match_time": 1796481000,
       "match_date": "2026-12-05",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDhUxTUGUX5VWY/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDhUxTUGUX5VWY/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/1-fc-union-berlin-vs-hamburger-sv-n54qllhn6ko1qvy"
     },
@@ -364,16 +144,16 @@
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2RkZTYwMTk0MDE4MTQ0MDA5ZTA3OWZjOWMwYWY5MDkwLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzk5OWMwMzNkN2NkMTRkYzM4ZDA1YTA5NTdmMzIzMGI0LnBuZw==",
       "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
+      "away_score": 1,
+      "status": "First Half",
       "time_label": "05 Dec 2026 • 21:30 WIB",
       "match_time": 1796481000,
       "match_date": "2026-12-05",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDhUTH4GK6wqQC/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDhUTH4GK6wqQC/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/bayer-04-leverkusen-vs-borussia-monchengladbach-l5ergph46519r8k"
     },
@@ -387,15 +167,15 @@
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzg4MjA5ODBkMTJhODQ0ZTdhNzZjZWFjM2I2ZTY3NzMwLnBuZw==",
       "home_score": 0,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "First Half",
       "time_label": "05 Dec 2026 • 21:30 WIB",
       "match_time": 1796481000,
       "match_date": "2026-12-05",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDhUxP5JjZRfCk/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDhUxP5JjZRfCk/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/fc-augsburg-vs-fc-k-ln-x7lm7phje515m2w"
     },
@@ -408,16 +188,16 @@
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzNhMDdhNTg4OWU2MjQ0N2JiNDI3ZmJiN2FlMDIzNjE5LnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzdmMTJkNDM0ZDg0ZDRmMGY5ZmM4N2MxODk0YmFhODllLnBuZw==",
       "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
+      "away_score": 1,
+      "status": "First Half",
       "time_label": "05 Dec 2026 • 21:30 WIB",
       "match_time": 1796481000,
       "match_date": "2026-12-05",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDhUTCfJa9J16Q/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDhUTCfJa9J16Q/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/rb-leipzig-vs-1-fsv-mainz-05-dn1m1ghlzojymoe"
     },
@@ -431,9 +211,31 @@
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2I4ZTZlZTA5ZDI0MTQ4MzRiNTQ3YzNhOTU1ZGFiOTliLnBuZw==",
       "home_score": 0,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "First Half",
       "time_label": "05 Dec 2026 • 21:30 WIB",
       "match_time": 1796481000,
+      "match_date": "2026-12-05",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDhUTMTE44bfhz/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDhUTMTE44bfhz/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/sc-freiburg-vs-tsg-hoffenheim-l7oqdehgkep7r51"
+    },
+    {
+      "id": "vjxm8ghe6eenr6o",
+      "slug": "polissya-zhytomyr-vs-fk-epitsentr-dunayivtsi-vjxm8ghe6eenr6o",
+      "competition": "Ukrainian Premier League",
+      "home": "Polissya Zhytomyr",
+      "away": "FK Epitsentr Dunayivtsi",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzhmMjUzMjg0YzlkOTE4NjdhNDIxNzQ1ZDAwYThlZjZmLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzlkODg2MjBmMzk3OTUyOTU4M2QwN2Y1NzkwYWMyZGFjLnBuZw==",
+      "home_score": 5,
+      "away_score": 0,
+      "status": "Interrupted",
+      "time_label": "05 Dec 2026 • 18:00 WIB",
+      "match_time": 1796468400,
       "match_date": "2026-12-05",
       "is_live": false,
       "is_finished": false,
@@ -441,7 +243,7 @@
         "sd": "",
         "hd": ""
       },
-      "match_url": "https://kickofftv.id/match/sc-freiburg-vs-tsg-hoffenheim-l7oqdehgkep7r51"
+      "match_url": "https://kickofftv.id/match/polissya-zhytomyr-vs-fk-epitsentr-dunayivtsi-vjxm8ghe6eenr6o"
     },
     {
       "id": "dj2ryohl30n0q1z",
@@ -460,8 +262,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiJ93NBoTAfU4/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiJ93NBoTAfU4/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/aston-villa-vs-crystal-palace-dj2ryohl30n0q1z"
     },
@@ -482,8 +284,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiJ91AhvyLkKA/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiJ91AhvyLkKA/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/bournemouth-afc-vs-hull-city-2y8m4zh5d9zyql0"
     },
@@ -504,8 +306,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiHyJVh89r93e/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiHyJVh89r93e/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/leeds-united-vs-ipswich-town-zp5rzghge91xq82"
     },
@@ -519,15 +321,15 @@
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzUzZTdlYzViN2UxNDRmNmI4YzUyYTQ5NTk5ZGMzN2VmLnBuZw==",
       "home_score": 0,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "Delayed",
       "time_label": "05 Dec 2026 • 22:00 WIB",
       "match_time": 1796482800,
       "match_date": "2026-12-05",
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiHyVV6UYyip8/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiHyVV6UYyip8/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/manchester-united-vs-coventry-city-ednm9whwl4e6ryo"
     },
@@ -548,8 +350,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxLgK4ERGxSc/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxLgK4ERGxSc/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/rayo-vallecano-vs-levante-1l4rjnh90ej7m7v"
     },
@@ -570,7 +372,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjDovTr2sX3N/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/sabadell-vs-eibar-y0or5jh8k6ngqwz"
@@ -592,7 +394,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHQeCU9sJmQiC/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/stanbul-ba-ak-ehir-fk-vs-fenerbahce-x7lm7phjy8y0m2w"
@@ -614,8 +416,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdpxgXndiXY5wmqa/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdpxgXndiXY5wmqa/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/losc-lille-vs-aj-auxerre-2y8m4zh5d82lql0"
     },

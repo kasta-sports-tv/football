@@ -1647,7 +1647,26 @@
     "3glrw7hn5nnvqdy": 1796448551,
     "vjxm8ghe6eenr6o": 1796448551,
     "y0or5jh94x44qwz": 1796448551,
-    "4jwq2ghgkvezm0v": 1796448551
+    "4jwq2ghgkvezm0v": 1796448551,
+    "zp5rzghg916vq82": 1796481563,
+    "x7lm7phje8zwm2w": 1796481563,
+    "vjxm8ghed3dgr6o": 1796481563,
+    "vjxm8ghkgvgpr6o": 1796481563,
+    "8yomo4h1j7wgq0j": 1796481563,
+    "dn1m1ghlzojymoe": 1796481563,
+    "l5ergph46519r8k": 1796481563,
+    "l7oqdehgkep7r51": 1796481563,
+    "x7lm7phje515m2w": 1796481563,
+    "n54qllhn6ko1qvy": 1796481563,
+    "dj2ryohl30n0q1z": 1796481563,
+    "2y8m4zh5d9zyql0": 1796481563,
+    "zp5rzghge91xq82": 1796481563,
+    "ednm9whwl4e6ryo": 1796481563,
+    "1l4rjnh90ej7m7v": 1796481563,
+    "y0or5jh8k6ngqwz": 1796481563,
+    "x7lm7phjy8y0m2w": 1796481563,
+    "2y8m4zh5d82lql0": 1796481563,
+    "6ypq3nhk5zp1md7": 1796481563
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -5999,6 +6018,91 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHQUM1DaZy8q6/playlist.m3u8",
       "hd": "",
       "slug": "konyaspor-vs-gaziantep-futbol-kul-b-4jwq2ghnypypm0v"
+    },
+    "zp5rzghg916vq82": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGywqEWgyeMtFz/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGywqEWgyeMtFz/playlist.m3u8",
+      "slug": "racing-santander-vs-rc-deportivo-zp5rzghg916vq82"
+    },
+    "x7lm7phje8zwm2w": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjDr7wiWhSCG/playlist.m3u8",
+      "hd": "",
+      "slug": "real-sociedad-b-vs-cd-leganes-x7lm7phje8zwm2w"
+    },
+    "vjxm8ghed3dgr6o": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHQeEfdjnbKs6/playlist.m3u8",
+      "hd": "",
+      "slug": "amedspor-vs-alanyaspor-vjxm8ghed3dgr6o"
+    },
+    "8yomo4h1j7wgq0j": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbE33ZAmGngzc/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbE33ZAmGngzc/playlist.m3u8",
+      "slug": "monza-vs-como-8yomo4h1j7wgq0j"
+    },
+    "dn1m1ghlzojymoe": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDhUTCfJa9J16Q/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDhUTCfJa9J16Q/playlist.m3u8",
+      "slug": "rb-leipzig-vs-1-fsv-mainz-05-dn1m1ghlzojymoe"
+    },
+    "l5ergph46519r8k": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDhUTH4GK6wqQC/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDhUTH4GK6wqQC/playlist.m3u8",
+      "slug": "bayer-04-leverkusen-vs-borussia-monchengladbach-l5ergph46519r8k"
+    },
+    "l7oqdehgkep7r51": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDhUTMTE44bfhz/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDhUTMTE44bfhz/playlist.m3u8",
+      "slug": "sc-freiburg-vs-tsg-hoffenheim-l7oqdehgkep7r51"
+    },
+    "x7lm7phje515m2w": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDhUxP5JjZRfCk/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDhUxP5JjZRfCk/playlist.m3u8",
+      "slug": "fc-augsburg-vs-fc-k-ln-x7lm7phje515m2w"
+    },
+    "n54qllhn6ko1qvy": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDhUxTUGUX5VWY/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDhUxTUGUX5VWY/playlist.m3u8",
+      "slug": "1-fc-union-berlin-vs-hamburger-sv-n54qllhn6ko1qvy"
+    },
+    "dj2ryohl30n0q1z": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiJ93NBoTAfU4/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiJ93NBoTAfU4/playlist.m3u8",
+      "slug": "aston-villa-vs-crystal-palace-dj2ryohl30n0q1z"
+    },
+    "2y8m4zh5d9zyql0": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiJ91AhvyLkKA/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiJ91AhvyLkKA/playlist.m3u8",
+      "slug": "bournemouth-afc-vs-hull-city-2y8m4zh5d9zyql0"
+    },
+    "zp5rzghge91xq82": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiHyJVh89r93e/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiHyJVh89r93e/playlist.m3u8",
+      "slug": "leeds-united-vs-ipswich-town-zp5rzghge91xq82"
+    },
+    "ednm9whwl4e6ryo": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiHyVV6UYyip8/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiHyVV6UYyip8/playlist.m3u8",
+      "slug": "manchester-united-vs-coventry-city-ednm9whwl4e6ryo"
+    },
+    "1l4rjnh90ej7m7v": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxLgK4ERGxSc/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxLgK4ERGxSc/playlist.m3u8",
+      "slug": "rayo-vallecano-vs-levante-1l4rjnh90ej7m7v"
+    },
+    "y0or5jh8k6ngqwz": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjDovTr2sX3N/playlist.m3u8",
+      "hd": "",
+      "slug": "sabadell-vs-eibar-y0or5jh8k6ngqwz"
+    },
+    "x7lm7phjy8y0m2w": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHQeCU9sJmQiC/playlist.m3u8",
+      "hd": "",
+      "slug": "stanbul-ba-ak-ehir-fk-vs-fenerbahce-x7lm7phjy8y0m2w"
+    },
+    "2y8m4zh5d82lql0": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdpxgXndiXY5wmqa/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdpxgXndiXY5wmqa/playlist.m3u8",
+      "slug": "losc-lille-vs-aj-auxerre-2y8m4zh5d82lql0"
     }
   }
 }
