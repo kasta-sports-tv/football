@@ -1689,7 +1689,13 @@
     "ednm9whwyxy0ryo": 1796558142,
     "3glrw7hneydjqdy": 1796558142,
     "4wyrn4h61n9yq86": 1796558142,
-    "4jwq2ghnj03nm0v": 1796558142
+    "4jwq2ghnj03nm0v": 1796558142,
+    "k82rekhgdv79rep": 1796587492,
+    "8yomo4h1jvneq0j": 1796587492,
+    "x7lm7phjep3vm2w": 1796587492,
+    "vjxm8ghe63ljr6o": 1796587492,
+    "y0or5jh94g68qwz": 1796587492,
+    "y0or5jh9438nqwz": 1796587492
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -6231,6 +6237,26 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDhUx16W2mAVfn/playlist.m3u8",
       "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDhUx16W2mAVfn/playlist.m3u8",
       "slug": "sv-07-elversberg-vs-vfb-stuttgart-4jwq2ghnj03nm0v"
+    },
+    "k82rekhgdv79rep": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jaUsrdDQekPtt/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jaUsrdDQekPtt/playlist.m3u8",
+      "slug": "ac-milan-vs-parma-k82rekhgdv79rep"
+    },
+    "8yomo4h1jvneq0j": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdpxgXnkJy9XRXJG/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdpxgXnkJy9XRXJG/playlist.m3u8",
+      "slug": "marseille-vs-ogc-nice-8yomo4h1jvneq0j"
+    },
+    "x7lm7phjep3vm2w": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGywqgtTRQGt6k/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGywqgtTRQGt6k/playlist.m3u8",
+      "slug": "atletico-madrid-vs-real-betis-x7lm7phjep3vm2w"
+    },
+    "vjxm8ghe63ljr6o": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjDjXW75Dgja/playlist.m3u8",
+      "hd": "",
+      "slug": "girona-fc-vs-real-valladolid-cf-vjxm8ghe63ljr6o"
     }
   }
 }
