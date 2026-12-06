@@ -948,7 +948,7 @@
     "3glrw7hne5pyqdy": 1793986889,
     "pxwrxlhyov72ryk": 1793986889,
     "318q66hxy4nvqo9": 1793986889,
-    "6ypq3nhv96dpmd7": 1794041533,
+    "6ypq3nhv96dpmd7": 1796558142,
     "3glrw7hn8ke5qdy": 1794047422,
     "vjxm8ghed36gr6o": 1794041533,
     "8yomo4h1o13oq0j": 1794041533,
@@ -1670,7 +1670,26 @@
     "6ypq3nhvdoljmd7": 1796508064,
     "y0or5jh8k1zwqwz": 1796508064,
     "23xmvkh6j98gqg8": 1796508064,
-    "y0or5jh94x40qwz": 1796508064
+    "y0or5jh94x40qwz": 1796508064,
+    "n54qllhng1gjqvy": 1796558142,
+    "y39mp1h6n6nnmoj": 1796558142,
+    "pxwrxlhywg6yryk": 1796558142,
+    "23xmvkh6jxpjqg8": 1796558142,
+    "6ypq3nhvoe36md7": 1796558142,
+    "y0or5jh8y6y3qwz": 1796558142,
+    "zp5rzghgv4v2q82": 1796558142,
+    "2y8m4zh5955dql0": 1796558142,
+    "y39mp1h68373moj": 1796558142,
+    "y0or5jh8d371qwz": 1796558142,
+    "n54qllhny6dxqvy": 1796558142,
+    "y39mp1h68n94moj": 1796558142,
+    "1l4rjnh903w4m7v": 1796558142,
+    "vjxm8ghe6x5kr6o": 1796558142,
+    "8yomo4h1oxgnq0j": 1796558142,
+    "ednm9whwyxy0ryo": 1796558142,
+    "3glrw7hneydjqdy": 1796558142,
+    "4wyrn4h61n9yq86": 1796558142,
+    "4jwq2ghnj03nm0v": 1796558142
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -6122,6 +6141,96 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjDH9jfKJgtp/playlist.m3u8",
       "hd": "",
       "slug": "tenerife-vs-eldense-23xmvkh6j98gqg8"
+    },
+    "n54qllhng1gjqvy": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHQdfhRgbCaZe/playlist.m3u8",
+      "hd": "",
+      "slug": "erzurumspor-fk-vs-kocaelispor-n54qllhng1gjqvy"
+    },
+    "y39mp1h6n6nnmoj": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW3QTVFiRjGg3S/playlist.m3u8",
+      "hd": "",
+      "slug": "dynamo-kyiv-vs-metalist-1925-kharkiv-y39mp1h6n6nnmoj"
+    },
+    "pxwrxlhywg6yryk": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbE37x8WESXJQ/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbE37x8WESXJQ/playlist.m3u8",
+      "slug": "genoa-vs-torino-pxwrxlhywg6yryk"
+    },
+    "23xmvkh6jxpjqg8": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGywqGiAr8BoQt/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGywqGiAr8BoQt/playlist.m3u8",
+      "slug": "ca-osasuna-vs-elche-cf-23xmvkh6jxpjqg8"
+    },
+    "6ypq3nhvoe36md7": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjDhL2EbPmag/playlist.m3u8",
+      "hd": "",
+      "slug": "celta-vigo-b-vs-rcd-mallorca-6ypq3nhvoe36md7"
+    },
+    "y0or5jh8y6y3qwz": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHQdhtuZ52ViY/playlist.m3u8",
+      "hd": "",
+      "slug": "besiktas-jk-vs-samsunspor-y0or5jh8y6y3qwz"
+    },
+    "zp5rzghgv4v2q82": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHQUGcFqcKJXJ/playlist.m3u8",
+      "hd": "",
+      "slug": "genclerbirligi-s-k-vs-eyupspor-zp5rzghgv4v2q82"
+    },
+    "2y8m4zh5955dql0": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2geffUwFha9n/playlist.m3u8",
+      "hd": "",
+      "slug": "fc-bukovyna-chernivtsi-vs-chornomorets-odesa-2y8m4zh5955dql0"
+    },
+    "y39mp1h68373moj": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbEYJN8feaBQk/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbEYJN8feaBQk/playlist.m3u8",
+      "slug": "lazio-vs-atalanta-y39mp1h68373moj"
+    },
+    "y0or5jh8d371qwz": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdpxgXnNLASjAMmJ/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdpxgXnNLASjAMmJ/playlist.m3u8",
+      "slug": "troyes-vs-lyon-y0or5jh8d371qwz"
+    },
+    "n54qllhny6dxqvy": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiHyE6jPCCJjr/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiHyE6jPCCJjr/playlist.m3u8",
+      "slug": "everton-vs-fulham-n54qllhny6dxqvy"
+    },
+    "y39mp1h68n94moj": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiHxxiNHqQtfa/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiHxxiNHqQtfa/playlist.m3u8",
+      "slug": "newcastle-united-vs-sunderland-y39mp1h68n94moj"
+    },
+    "1l4rjnh903w4m7v": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDhUx3HyuEzQpg/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDhUx3HyuEzQpg/playlist.m3u8",
+      "slug": "schalke-04-vs-borussia-dortmund-1l4rjnh903w4m7v"
+    },
+    "8yomo4h1oxgnq0j": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjDajad9v27z/playlist.m3u8",
+      "hd": "",
+      "slug": "castellon-vs-almeria-8yomo4h1oxgnq0j"
+    },
+    "ednm9whwyxy0ryo": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHQUTbfC1StHn/playlist.m3u8",
+      "hd": "",
+      "slug": "trabzonspor-vs-corum-fk-ednm9whwyxy0ryo"
+    },
+    "3glrw7hneydjqdy": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdpxgXnnWT21FSTA/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdpxgXnnWT21FSTA/playlist.m3u8",
+      "slug": "stade-rennais-fc-vs-stade-brestois-29-3glrw7hneydjqdy"
+    },
+    "4wyrn4h61n9yq86": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiJUSiDR69t16/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiJUSiDR69t16/playlist.m3u8",
+      "slug": "tottenham-hotspur-vs-arsenal-4wyrn4h61n9yq86"
+    },
+    "4jwq2ghnj03nm0v": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDhUx16W2mAVfn/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDhUx16W2mAVfn/playlist.m3u8",
+      "slug": "sv-07-elversberg-vs-vfb-stuttgart-4jwq2ghnj03nm0v"
     }
   }
 }

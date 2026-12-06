@@ -1,30 +1,8 @@
 {
-  "updated_at": "2026-12-06T03:09:58.741579+00:00",
+  "updated_at": "2026-12-06T11:55:53.911149+00:00",
   "source": "https://kickofftv.id",
   "matches_count": 20,
   "matches": [
-    {
-      "id": "6ypq3nhv96dpmd7",
-      "slug": "fc-chernigiv-vs-kolos-kovalivka-ii-6ypq3nhv96dpmd7",
-      "competition": "Ukrainian First League",
-      "home": "FC Chernigiv",
-      "away": "Kolos Kovalivka II",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzk5YmE3ZmM4Njc4ZDhlZTQwYWIxYzU2NDQzZjRiMWEzLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzIxNjMzZGViMzU2MGIxMWNhZWJhNGYzOGI3NjYzYTFiLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "06 Dec 2026 • 17:00 WIB",
-      "match_time": 1796551200,
-      "match_date": "2026-12-06",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/fc-chernigiv-vs-kolos-kovalivka-ii-6ypq3nhv96dpmd7"
-    },
     {
       "id": "n54qllhng1gjqvy",
       "slug": "erzurumspor-fk-vs-kocaelispor-n54qllhng1gjqvy",
@@ -34,18 +12,40 @@
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2VmYmU0NjE0ZmZjYTQ0ZTY5ZWExOTA4NzFjM2QwMGFkLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2NjMDczMDhlMmY0MzI2YzY5MjlmZDhjZWNlNTY2OGQxLnBuZw==",
       "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
+      "away_score": 1,
+      "status": "Second Half",
       "time_label": "06 Dec 2026 • 17:30 WIB",
       "match_time": 1796553000,
       "match_date": "2026-12-06",
-      "is_live": false,
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHQdfhRgbCaZe/playlist.m3u8",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/erzurumspor-fk-vs-kocaelispor-n54qllhng1gjqvy"
+    },
+    {
+      "id": "6ypq3nhv96dpmd7",
+      "slug": "fc-chernigiv-vs-kolos-kovalivka-ii-6ypq3nhv96dpmd7",
+      "competition": "Ukrainian First League",
+      "home": "FC Chernigiv",
+      "away": "Kolos Kovalivka II",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzk5YmE3ZmM4Njc4ZDhlZTQwYWIxYzU2NDQzZjRiMWEzLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzIxNjMzZGViMzU2MGIxMWNhZWJhNGYzOGI3NjYzYTFiLnBuZw==",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "Half Time",
+      "time_label": "06 Dec 2026 • 18:00 WIB",
+      "match_time": 1796554800,
+      "match_date": "2026-12-06",
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "",
         "hd": ""
       },
-      "match_url": "https://kickofftv.id/match/erzurumspor-fk-vs-kocaelispor-n54qllhng1gjqvy"
+      "match_url": "https://kickofftv.id/match/fc-chernigiv-vs-kolos-kovalivka-ii-6ypq3nhv96dpmd7"
     },
     {
       "id": "y39mp1h6n6nnmoj",
@@ -55,16 +55,16 @@
       "away": "Metalist 1925 Kharkiv",
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzc1NjdiOTkzYTNmY2E1NDNjZjkyZTYwNzUzMDhhNjFmLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2Q3NzVhMzVmMWEzYTc1OTU1OGY2OWU0NmE1ZTBjYTM2LnBuZw==",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "First Half",
       "time_label": "06 Dec 2026 • 18:00 WIB",
       "match_time": 1796554800,
       "match_date": "2026-12-06",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW3QTVFiRjGg3S/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/dynamo-kyiv-vs-metalist-1925-kharkiv-y39mp1h6n6nnmoj"
@@ -78,16 +78,16 @@
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzBiYjlkNmY1MmViYzQ4MDE4ODI0YzBlNjNiZDU0NzlkLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2EyYmI4YWJjNDA0NDQ1NWVhZWJjOTViOTdlNGY3MTkyLnBuZw==",
       "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
+      "away_score": 1,
+      "status": "First Half",
       "time_label": "06 Dec 2026 • 18:30 WIB",
       "match_time": 1796556600,
       "match_date": "2026-12-06",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbE37x8WESXJQ/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbE37x8WESXJQ/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/genoa-vs-torino-pxwrxlhywg6yryk"
     },
@@ -108,8 +108,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGywqGiAr8BoQt/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGywqGiAr8BoQt/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/ca-osasuna-vs-elche-cf-23xmvkh6jxpjqg8"
     },
@@ -130,7 +130,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjDhL2EbPmag/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/celta-vigo-b-vs-rcd-mallorca-6ypq3nhvoe36md7"
@@ -152,7 +152,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHQdhtuZ52ViY/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/besiktas-jk-vs-samsunspor-y0or5jh8y6y3qwz"
@@ -174,7 +174,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHQUGcFqcKJXJ/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/genclerbirligi-s-k-vs-eyupspor-zp5rzghgv4v2q82"
@@ -196,7 +196,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2geffUwFha9n/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/fc-bukovyna-chernivtsi-vs-chornomorets-odesa-2y8m4zh5955dql0"
@@ -218,8 +218,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiHyE6jPCCJjr/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiHyE6jPCCJjr/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/everton-vs-fulham-n54qllhny6dxqvy"
     },
@@ -240,8 +240,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiHxxiNHqQtfa/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiHxxiNHqQtfa/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/newcastle-united-vs-sunderland-y39mp1h68n94moj"
     },
@@ -262,8 +262,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdpxgXnNLASjAMmJ/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdpxgXnNLASjAMmJ/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/troyes-vs-lyon-y0or5jh8d371qwz"
     },
@@ -284,8 +284,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbEYJN8feaBQk/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbEYJN8feaBQk/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/lazio-vs-atalanta-y39mp1h68373moj"
     },
@@ -306,8 +306,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDhUx3HyuEzQpg/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDhUx3HyuEzQpg/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/schalke-04-vs-borussia-dortmund-1l4rjnh903w4m7v"
     },
@@ -350,7 +350,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjDajad9v27z/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/castellon-vs-almeria-8yomo4h1oxgnq0j"
@@ -372,7 +372,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHQUTbfC1StHn/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/trabzonspor-vs-corum-fk-ednm9whwyxy0ryo"
@@ -394,8 +394,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdpxgXnnWT21FSTA/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdpxgXnnWT21FSTA/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/stade-rennais-fc-vs-stade-brestois-29-3glrw7hneydjqdy"
     },
@@ -416,8 +416,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDhUx16W2mAVfn/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDhUx16W2mAVfn/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/sv-07-elversberg-vs-vfb-stuttgart-4jwq2ghnj03nm0v"
     },
@@ -438,8 +438,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiJUSiDR69t16/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiJUSiDR69t16/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/tottenham-hotspur-vs-arsenal-4wyrn4h61n9yq86"
     }
