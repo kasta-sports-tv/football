@@ -1695,7 +1695,10 @@
     "x7lm7phjep3vm2w": 1796587492,
     "vjxm8ghe63ljr6o": 1796587492,
     "y0or5jh94g68qwz": 1796587492,
-    "y0or5jh9438nqwz": 1796587492
+    "y0or5jh9438nqwz": 1796587492,
+    "6ypq3nhvovvymd7": 1796640328,
+    "y0or5jh8k89xqwz": 1796640328,
+    "2y8m4zh59xw2ql0": 1796640328
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -6257,6 +6260,21 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjDjXW75Dgja/playlist.m3u8",
       "hd": "",
       "slug": "girona-fc-vs-real-valladolid-cf-vjxm8ghe63ljr6o"
+    },
+    "6ypq3nhvovvymd7": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2ge8tkkY8k1E/playlist.m3u8",
+      "hd": "",
+      "slug": "zorya-vs-kudrivka-6ypq3nhvovvymd7"
+    },
+    "y0or5jh8k89xqwz": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2fp86w2gQcfJ/playlist.m3u8",
+      "hd": "",
+      "slug": "veres-vs-fc-livyi-bereh-y0or5jh8k89xqwz"
+    },
+    "2y8m4zh59xw2ql0": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjDcw4VdjwGt/playlist.m3u8",
+      "hd": "",
+      "slug": "burgos-cf-vs-cadiz-cf-2y8m4zh59xw2ql0"
     }
   }
 }

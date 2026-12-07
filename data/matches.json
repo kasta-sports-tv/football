@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:50:57.579110+00:00",
+  "updated_at": "2026-12-07T10:45:30.281689+00:00",
   "source": "https://kickofftv.id",
   "matches_count": 3,
   "matches": [
@@ -20,7 +20,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2fp86w2gQcfJ/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/veres-vs-fc-livyi-bereh-y0or5jh8k89xqwz"
@@ -42,7 +42,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2ge8tkkY8k1E/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/zorya-vs-kudrivka-6ypq3nhvovvymd7"
@@ -64,7 +64,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjDcw4VdjwGt/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/burgos-cf-vs-cadiz-cf-2y8m4zh59xw2ql0"
