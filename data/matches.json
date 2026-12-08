@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-08T00:05:05.734334+00:00",
+  "updated_at": "2026-12-08T10:51:41.865816+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 3,
+  "matches_count": 2,
   "matches": [
     {
-      "id": "318q66h80j34qo9",
-      "slug": "barbados-u20-women-vs-dominica-u20-women-318q66h80j34qo9",
+      "id": "1l4rjnhn13plm7v",
+      "slug": "north-macedonia-u18-vs-turkiye-u18-1l4rjnhn13plm7v",
       "competition": "International Friendly",
-      "home": "Barbados U20 Women",
-      "away": "Dominica U20 Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2U3ODZhODVhMmU0ODQwYWNiNDI1NjdjMzBjNTVmMTJkLmNyZG93bmxvYWQ=",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzdjOWM5OTVkZTBkYWU3NTAyYTM2NTA1MTdmMTAxZjI2LnBuZw==",
+      "home": "North Macedonia U18",
+      "away": "Turkiye U18",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzEyOWFkZjA0OTg0ZjgyYzRlNjFlMWJiZjczNDg3MTlhLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzE1MzM0ZjA0NDIyYjE4NDJiOThmZjM1NGVkY2U4NDE1LnBuZw==",
       "home_score": 0,
       "away_score": 0,
-      "status": "TBD",
-      "time_label": "08 Dec 2026 • 04:00 WIB",
-      "match_time": 1796677200,
+      "status": "Not Started",
+      "time_label": "08 Dec 2026 • 19:00 WIB",
+      "match_time": 1796731200,
       "match_date": "2026-12-08",
       "is_live": false,
       "is_finished": false,
@@ -23,29 +23,7 @@
         "sd": "",
         "hd": ""
       },
-      "match_url": "https://kickofftv.id/match/barbados-u20-women-vs-dominica-u20-women-318q66h80j34qo9"
-    },
-    {
-      "id": "dn1m1gh9e8g8moe",
-      "slug": "antigua-and-barbuda-u20-women-vs-saint-vincent-and-the-grenadines-u20-women-dn1m1gh9e8g8moe",
-      "competition": "International Friendly",
-      "home": "Antigua and Barbuda U20 Women",
-      "away": "Saint Vincent and the Grenadines U20 Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzM4MGM2MmEwODE0YjkxMDM3ZDQ4ODVkYzZkM2Y0MWYwLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzUxMjY4NmExOGMyYmZlMzYxY2Q2Yzc4NDMyYTY1Yjk2LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "TBD",
-      "time_label": "08 Dec 2026 • 06:30 WIB",
-      "match_time": 1796686200,
-      "match_date": "2026-12-08",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/antigua-and-barbuda-u20-women-vs-saint-vincent-and-the-grenadines-u20-women-dn1m1gh9e8g8moe"
+      "match_url": "https://kickofftv.id/match/north-macedonia-u18-vs-turkiye-u18-1l4rjnhn13plm7v"
     },
     {
       "id": "4jwq2ghgkxndm0v",
