@@ -1,118 +1,8 @@
 {
-  "updated_at": "2026-12-08T22:09:59.382110+00:00",
+  "updated_at": "2026-12-09T06:46:08.101772+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 7,
+  "matches_count": 4,
   "matches": [
-    {
-      "id": "k82rekh29og7rep",
-      "slug": "puerto-rico-u16-women-vs-panama-u16-women-k82rekh29og7rep",
-      "competition": "International Friendly",
-      "home": "Puerto Rico U16 Women",
-      "away": "Panama U16 Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzY1NDgxZjk5MjI4ODQyMGM4ODZhNDkzNDBlMGUwNjkwLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzcxODdkNDgzNzc3NzNiNDQyMjNlYzdiODc2MDk4ODk0LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Second Half",
-      "time_label": "09 Dec 2026 • 04:00 WIB",
-      "match_time": 1796763600,
-      "match_date": "2026-12-09",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/puerto-rico-u16-women-vs-panama-u16-women-k82rekh29og7rep"
-    },
-    {
-      "id": "zp5rzgh3728vq82",
-      "slug": "barbados-u20-women-vs-antigua-and-barbuda-u20-women-zp5rzgh3728vq82",
-      "competition": "International Friendly",
-      "home": "Barbados U20 Women",
-      "away": "Antigua and Barbuda U20 Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2U3ODZhODVhMmU0ODQwYWNiNDI1NjdjMzBjNTVmMTJkLmNyZG93bmxvYWQ=",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzM4MGM2MmEwODE0YjkxMDM3ZDQ4ODVkYzZkM2Y0MWYwLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "TBD",
-      "time_label": "09 Dec 2026 • 04:00 WIB",
-      "match_time": 1796763600,
-      "match_date": "2026-12-09",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/barbados-u20-women-vs-antigua-and-barbuda-u20-women-zp5rzgh3728vq82"
-    },
-    {
-      "id": "jw2r09h5nwevrz8",
-      "slug": "saint-vincent-and-the-grenadines-u20-women-vs-dominica-u20-women-jw2r09h5nwevrz8",
-      "competition": "International Friendly",
-      "home": "Saint Vincent and the Grenadines U20 Women",
-      "away": "Dominica U20 Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzUxMjY4NmExOGMyYmZlMzYxY2Q2Yzc4NDMyYTY1Yjk2LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2JmNGRjN2UxZmM1YjQ5ZTVhMjVjZGU0ZmFkNTg2ZDllLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "09 Dec 2026 • 06:00 WIB",
-      "match_time": 1796770800,
-      "match_date": "2026-12-09",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/saint-vincent-and-the-grenadines-u20-women-vs-dominica-u20-women-jw2r09h5nwevrz8"
-    },
-    {
-      "id": "dn1m1gh9e3l6moe",
-      "slug": "costa-rica-u16-women-vs-belize-u16-women-dn1m1gh9e3l6moe",
-      "competition": "International Friendly",
-      "home": "Costa Rica U16 Women",
-      "away": "Belize U16 Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzc0ZWViMzI5MWZiZDZjNDFlNzU5MmZlZjc2MmE1MmVmLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzUzZDlhZTc4NGUxZWQzMTlhM2Y0YTNiNmI4MzQwNjdkLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "09 Dec 2026 • 06:30 WIB",
-      "match_time": 1796772600,
-      "match_date": "2026-12-09",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/costa-rica-u16-women-vs-belize-u16-women-dn1m1gh9e3l6moe"
-    },
-    {
-      "id": "l5ergphk3n9jr8k",
-      "slug": "ei-salvador-u16-women-vs-honduras-u16-women-l5ergphk3n9jr8k",
-      "competition": "International Friendly",
-      "home": "EI Salvador U16 Women",
-      "away": "Honduras U16 Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzJmYTI4NWMxNjE5ODMyMDc5MWE1Zjc5ODE3MmI2NzJmLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2UxYWZmMzk5MTZmZWFlNDE2YTZjNWQ4NGQ0NDg2Mjk1LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "09 Dec 2026 • 09:00 WIB",
-      "match_time": 1796781600,
-      "match_date": "2026-12-09",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/ei-salvador-u16-women-vs-honduras-u16-women-l5ergphk3n9jr8k"
-    },
     {
       "id": "zp5rzghgky9yq82",
       "slug": "fc-chernigiv-vs-lokomotiv-kyiv-zp5rzghgky9yq82",
@@ -145,7 +35,7 @@
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzhmMjUzMjg0YzlkOTE4NjdhNDIxNzQ1ZDAwYThlZjZmLnBuZw==",
       "home_score": 0,
       "away_score": 0,
-      "status": "Delayed",
+      "status": "Not Started",
       "time_label": "09 Dec 2026 • 18:00 WIB",
       "match_time": 1796814000,
       "match_date": "2026-12-09",
@@ -156,6 +46,50 @@
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/kolos-kovalivka-vs-polissya-zhytomyr-dn1m1ghlzl2pmoe"
+    },
+    {
+      "id": "6ypq3nhvov3ymd7",
+      "slug": "metalist-1925-kharkiv-vs-fc-karpaty-lviv-6ypq3nhvov3ymd7",
+      "competition": "Ukrainian Premier League",
+      "home": "Metalist 1925 Kharkiv",
+      "away": "FC Karpaty Lviv",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2Q3NzVhMzVmMWEzYTc1OTU1OGY2OWU0NmE1ZTBjYTM2LnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzYyOTYxYmJjNGY5ZDU4YWRkNGQ2ZjE2NThiYmZlMDljLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "09 Dec 2026 • 18:00 WIB",
+      "match_time": 1796814000,
+      "match_date": "2026-12-09",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2gKBvVaf4XJx/playlist.m3u8",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/metalist-1925-kharkiv-vs-fc-karpaty-lviv-6ypq3nhvov3ymd7"
+    },
+    {
+      "id": "l7oqdehgkg8xr51",
+      "slug": "obolon-kyiv-vs-kryvbas-l7oqdehgkg8xr51",
+      "competition": "Ukrainian Premier League",
+      "home": "Obolon Kyiv",
+      "away": "Kryvbas",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzI2MGRkODUyMzY3MTBlNWZlODJiZTA0ODBjZTQ3NjRjLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzdlNmNiYzVjMmExZjViNTA3ZWFiNWFjOTVlZWU0NTRiLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "09 Dec 2026 • 18:00 WIB",
+      "match_time": 1796814000,
+      "match_date": "2026-12-09",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/obolon-kyiv-vs-kryvbas-l7oqdehgkg8xr51"
     }
   ]
 }
