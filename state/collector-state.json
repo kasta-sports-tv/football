@@ -942,7 +942,7 @@
     "x7lm7phjejz4m2w": 1793961707,
     "y0or5jh8y6k3qwz": 1793986889,
     "y39mp1h6nkn0moj": 1793986889,
-    "x7lm7phje87wm2w": 1793988356,
+    "x7lm7phje87wm2w": 1796846153,
     "965mkyhk97wdr1g": 1793986889,
     "pxwrxlhywj61ryk": 1793988356,
     "3glrw7hne5pyqdy": 1793986889,
@@ -983,7 +983,7 @@
     "965mkyhkde1lr1g": 1794073758,
     "pxwrxlhywg8yryk": 1794073758,
     "vjxm8ghe6x93r6o": 1794073758,
-    "23xmvkh6j90gqg8": 1794079807,
+    "23xmvkh6j90gqg8": 1796846153,
     "8yomo4h1jvweq0j": 1794073758,
     "jw2r09hkyj7prz8": 1794073758,
     "n54qllhn05ylqvy": 1794128941,
@@ -993,7 +993,7 @@
     "x7lm7phj6gd6m2w": 1794128941,
     "dn1m1ghld4g6moe": 1794128941,
     "dn1m1ghlz1o5moe": 1794128941,
-    "965mkyhkx5oyr1g": 1794128941,
+    "965mkyhkx5oyr1g": 1796846153,
     "3glrw7hn265wqdy": 1794128941,
     "23xmvkh6z311qg8": 1794128941,
     "vjxm8gheo410r6o": 1794128941,
@@ -1714,7 +1714,17 @@
     "jw2r09h5nwevrz8": 1796767796,
     "dn1m1gh9e3l6moe": 1796767796,
     "l5ergphk3n9jr8k": 1796767796,
-    "l7oqdehgkg8xr51": 1796798766
+    "l7oqdehgkg8xr51": 1796798766,
+    "4wyrn4h6n9enq86": 1796846153,
+    "ednm9whwjy6dryo": 1796846153,
+    "l7oqdehgvw39r51": 1796846153,
+    "4wyrn4h6jponq86": 1796846153,
+    "dj2ryohlw6ewq1z": 1796846153,
+    "x7lm7phjlyz9m2w": 1796846153,
+    "8yomo4h1wl1eq0j": 1796846153,
+    "318q66hx9y15qo9": 1796846153,
+    "vjxm8ghkgpj4r6o": 1796846153,
+    "l7oqdehj6lvwr51": 1796846153
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -6336,6 +6346,61 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4xXS1GexVfmou2/playlist.m3u8",
       "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxj4xXS1GexVfmou2/playlist.m3u8",
       "slug": "napoli-vs-club-brugge-dn1m1ghl5y2dmoe"
+    },
+    "4wyrn4h6n9enq86": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGxUNJxs4VQFEY/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGxUNJxs4VQFEY/playlist.m3u8",
+      "slug": "rayo-vallecano-vs-athletic-club-4wyrn4h6n9enq86"
+    },
+    "x7lm7phje87wm2w": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARk3piHZtbePJ/playlist.m3u8",
+      "hd": "",
+      "slug": "castellon-vs-eibar-x7lm7phje87wm2w"
+    },
+    "23xmvkh6j90gqg8": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjtPRdrRtTC4/playlist.m3u8",
+      "hd": "",
+      "slug": "granada-cf-vs-tenerife-23xmvkh6j90gqg8"
+    },
+    "965mkyhkx5oyr1g": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaARjteozwnfsGL/playlist.m3u8",
+      "hd": "",
+      "slug": "andorra-cf-vs-rcd-mallorca-965mkyhkx5oyr1g"
+    },
+    "ednm9whwjy6dryo": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4xWggC4ayq7KmJ/playlist.m3u8",
+      "hd": "",
+      "slug": "arsenal-vs-real-madrid-ednm9whwjy6dryo"
+    },
+    "l7oqdehgvw39r51": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4xXSB5vQuvkAdE/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxj4xXSB5vQuvkAdE/playlist.m3u8",
+      "slug": "borussia-dortmund-vs-inter-milan-l7oqdehgvw39r51"
+    },
+    "4wyrn4h6jponq86": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4xXRfq7T1YxgD6/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxj4xXRfq7T1YxgD6/playlist.m3u8",
+      "slug": "lask-linz-vs-fenerbahce-4wyrn4h6jponq86"
+    },
+    "dj2ryohlw6ewq1z": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4xXRfyuNVUGLpg/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxj4xXRfyuNVUGLpg/playlist.m3u8",
+      "slug": "rc-lens-vs-fk-bodo-glimt-dj2ryohlw6ewq1z"
+    },
+    "x7lm7phjlyz9m2w": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4xXRW6ExLFe9ng/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxj4xXRW6ExLFe9ng/playlist.m3u8",
+      "slug": "liverpool-vs-fc-porto-x7lm7phjlyz9m2w"
+    },
+    "8yomo4h1wl1eq0j": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4xXRqXnTpNTHUc/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxj4xXRqXnTpNTHUc/playlist.m3u8",
+      "slug": "psv-eindhoven-vs-atletico-madrid-8yomo4h1wl1eq0j"
+    },
+    "318q66hx9y15qo9": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4xYAVEia3jkbEp/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxj4xYAVEia3jkbEp/playlist.m3u8",
+      "slug": "vfb-stuttgart-vs-losc-lille-318q66hx9y15qo9"
     }
   }
 }
