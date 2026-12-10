@@ -1724,7 +1724,11 @@
     "8yomo4h1wl1eq0j": 1796846153,
     "318q66hx9y15qo9": 1796846153,
     "vjxm8ghkgpj4r6o": 1796852952,
-    "l7oqdehj6lvwr51": 1796852952
+    "l7oqdehj6lvwr51": 1796852952,
+    "y39mp1hd5pk1moj": 1796896835,
+    "dj2ryoh7ynwoq1z": 1796896835,
+    "8yomo4h1wn7vq0j": 1796896835,
+    "2y8m4zhvjz2kql0": 1796896835
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -6401,6 +6405,11 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxj4xYAVEia3jkbEp/playlist.m3u8",
       "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxj4xYAVEia3jkbEp/playlist.m3u8",
       "slug": "vfb-stuttgart-vs-losc-lille-318q66hx9y15qo9"
+    },
+    "8yomo4h1wn7vq0j": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxip8GZmnAkN5bcwi/playlist.m3u8",
+      "hd": "",
+      "slug": "fc-kairat-almaty-vs-cs-universitatea-craiova-8yomo4h1wn7vq0j"
     }
   }
 }
