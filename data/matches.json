@@ -1,184 +1,8 @@
 {
-  "updated_at": "2026-12-11T19:53:04.102461+00:00",
+  "updated_at": "2026-12-12T10:24:26.301927+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 28,
+  "matches_count": 21,
   "matches": [
-    {
-      "id": "6ypq3nhvo43dmd7",
-      "slug": "hamburger-sv-vs-schalke-04-6ypq3nhvo43dmd7",
-      "competition": "Bundesliga",
-      "home": "Hamburger SV",
-      "away": "Schalke 04",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2YzN2QxMTZhY2M3ZTQ5M2ZiZTUxNDU4MzRhN2QxYjA3LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzQwZDRlYWM3M2I0OTRiOWRhYjViZDk1NDBiMWEwMzRjLnBuZw==",
-      "home_score": 0,
-      "away_score": 2,
-      "status": "First Half",
-      "time_label": "12 Dec 2026 • 02:30 WIB",
-      "match_time": 1797017400,
-      "match_date": "2026-12-12",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/hamburger-sv-vs-schalke-04-6ypq3nhvo43dmd7"
-    },
-    {
-      "id": "1l4rjnh90545m7v",
-      "slug": "almeria-vs-albacete-balompi-sad-1l4rjnh90545m7v",
-      "competition": "Spanish Segunda Division",
-      "home": "Almeria",
-      "away": "Albacete Balompié SAD",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2QwMTk5NDNmYTM5Zjk3ZjcwY2Y0OTYwMWNjY2JmYTRiLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2EyZjczMWU5MTQ3ZjY0MDgyZjIyYjlhNTYxNDI1MzA4LnBuZw==",
-      "home_score": 0,
-      "away_score": 1,
-      "status": "First Half",
-      "time_label": "12 Dec 2026 • 02:30 WIB",
-      "match_time": 1797017400,
-      "match_date": "2026-12-12",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/almeria-vs-albacete-balompi-sad-1l4rjnh90545m7v"
-    },
-    {
-      "id": "3glrw7hneyd0qdy",
-      "slug": "aj-auxerre-vs-toulouse-fc-3glrw7hneyd0qdy",
-      "competition": "French Ligue 1",
-      "home": "AJ Auxerre",
-      "away": "Toulouse FC",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzIzM2UxMGUwZGI3MDRjYjg5MzA3OGJiMjgwZWMwYzYxLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZmZWRjODAwMDdlODRjYzdhODBmNGU0ODM5NTJiY2VhLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "First Half",
-      "time_label": "12 Dec 2026 • 02:45 WIB",
-      "match_time": 1797018300,
-      "match_date": "2026-12-12",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/aj-auxerre-vs-toulouse-fc-3glrw7hneyd0qdy"
-    },
-    {
-      "id": "965mkyhk976lr1g",
-      "slug": "udinese-vs-frosinone-965mkyhk976lr1g",
-      "competition": "Italian Serie A",
-      "home": "Udinese",
-      "away": "Frosinone",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZhY2YxZTZlMTc3ODQ4YjNhYzZhOTQwNWYyNDkzYzMzLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzYwNTZjNGIxOGU4MDRlZjBhZWM3MzMxZWY4M2M4MGU2LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "First Half",
-      "time_label": "12 Dec 2026 • 02:45 WIB",
-      "match_time": 1797018300,
-      "match_date": "2026-12-12",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/udinese-vs-frosinone-965mkyhk976lr1g"
-    },
-    {
-      "id": "318q66hxpkw0qo9",
-      "slug": "elche-cf-vs-sevilla-fc-318q66hxpkw0qo9",
-      "competition": "Spanish La Liga",
-      "home": "Elche CF",
-      "away": "Sevilla FC",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzhhYzBmYTYzZDBkMDRiZTk4NGI2ZjdjYTU3ZDg1NGUxLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzM2MGY5ZjQ5ZGU4MjQ0YzA5Zjc0ZjMyYzVkZjZkNTQ4LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "12 Dec 2026 • 03:00 WIB",
-      "match_time": 1797019200,
-      "match_date": "2026-12-12",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/elche-cf-vs-sevilla-fc-318q66hxpkw0qo9"
-    },
-    {
-      "id": "318q66h80j34qo9",
-      "slug": "barbados-u20-women-vs-dominica-u20-women-318q66h80j34qo9",
-      "competition": "International Friendly",
-      "home": "Barbados U20 Women",
-      "away": "Dominica U20 Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2U3ODZhODVhMmU0ODQwYWNiNDI1NjdjMzBjNTVmMTJkLmNyZG93bmxvYWQ=",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2JmNGRjN2UxZmM1YjQ5ZTVhMjVjZGU0ZmFkNTg2ZDllLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "12 Dec 2026 • 04:00 WIB",
-      "match_time": 1797022800,
-      "match_date": "2026-12-12",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/barbados-u20-women-vs-dominica-u20-women-318q66h80j34qo9"
-    },
-    {
-      "id": "l5ergphk3p0jr8k",
-      "slug": "guatemala-u17-vs-el-salvador-u17-l5ergphk3p0jr8k",
-      "competition": "International Friendly",
-      "home": "Guatemala U17",
-      "away": "El Salvador U17",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzRmZWIwYmViMWI3OTA4NmIzYTFmMDg0MTQxNjI4NTkxLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzkyODFlOGEyYjM5MmQ0ZmU4NTdhY2IwNDQ2ZmYxZWY1LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "12 Dec 2026 • 05:00 WIB",
-      "match_time": 1797026400,
-      "match_date": "2026-12-12",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/guatemala-u17-vs-el-salvador-u17-l5ergphk3p0jr8k"
-    },
-    {
-      "id": "l7oqdehj6dyer51",
-      "slug": "grenada-u20-women-vs-saint-vincent-and-the-grenadines-u20-women-l7oqdehj6dyer51",
-      "competition": "International Friendly",
-      "home": "Grenada U20 Women",
-      "away": "Saint Vincent and the Grenadines U20 Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2IxYjhkNTU0NzIxYTQ0YmQ4MWI3MjYxZGJhMjI3OTc2LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzUxMjY4NmExOGMyYmZlMzYxY2Q2Yzc4NDMyYTY1Yjk2LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "12 Dec 2026 • 06:15 WIB",
-      "match_time": 1797030900,
-      "match_date": "2026-12-12",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/grenada-u20-women-vs-saint-vincent-and-the-grenadines-u20-women-l7oqdehj6dyer51"
-    },
     {
       "id": "k82rekhgp6pgrep",
       "slug": "erzurumspor-fk-vs-kasimpasa-k82rekhgp6pgrep",
@@ -202,6 +26,28 @@
       "match_url": "https://kickofftv.id/match/erzurumspor-fk-vs-kasimpasa-k82rekhgp6pgrep"
     },
     {
+      "id": "dj2ryohl0l5eq1z",
+      "slug": "dynamo-kyiv-vs-fc-livyi-bereh-dj2ryohl0l5eq1z",
+      "competition": "Ukrainian Premier League",
+      "home": "Dynamo Kyiv",
+      "away": "FC Livyi Bereh",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzc1NjdiOTkzYTNmY2E1NDNjZjkyZTYwNzUzMDhhNjFmLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzBlMDUzN2I0YTEwMWRlNDg3ZmNlN2VjZjE4NDc3MmE1LnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "12 Dec 2026 • 18:00 WIB",
+      "match_time": 1797073200,
+      "match_date": "2026-12-12",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW1wVWw1T7VCCx/playlist.m3u8",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/dynamo-kyiv-vs-fc-livyi-bereh-dj2ryohl0l5eq1z"
+    },
+    {
       "id": "vjxm8ghe6ekjr6o",
       "slug": "fc-livyi-bereh-vs-dynamo-kyiv-vjxm8ghe6ekjr6o",
       "competition": "Ukrainian Premier League",
@@ -218,7 +64,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2fpAJQuAEXpC/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/fc-livyi-bereh-vs-dynamo-kyiv-vjxm8ghe6ekjr6o"
@@ -240,7 +86,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2fofjAavVcpY/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/lnz-cherkasy-vs-fc-bukovyna-chernivtsi-x7lm7phjejxwm2w"
@@ -284,7 +130,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVYgNddWQa6L/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/cd-leganes-vs-ad-ceuta-k82rekhg46w2rep"
@@ -306,7 +152,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHQURQBKXcy8t/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/alanyaspor-vs-samsunspor-965mkyhkd5d2r1g"

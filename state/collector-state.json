@@ -1779,7 +1779,27 @@
     "318q66hxpkw0qo9": 1797018779,
     "318q66h80j34qo9": 1797018779,
     "l5ergphk3p0jr8k": 1797018779,
-    "l7oqdehj6dyer51": 1797018779
+    "l7oqdehj6dyer51": 1797018779,
+    "k82rekhgp6pgrep": 1797071053,
+    "vjxm8ghe6ekjr6o": 1797071053,
+    "x7lm7phjejxwm2w": 1797071053,
+    "4wyrn4h6n9x4q86": 1797071053,
+    "k82rekhg46w2rep": 1797071053,
+    "965mkyhkd5d2r1g": 1797071053,
+    "k82rekhgdvl9rep": 1797071053,
+    "4jwq2ghnj0evm0v": 1797071053,
+    "y39mp1h6nkz9moj": 1797071053,
+    "3glrw7hn5l72qdy": 1797071053,
+    "y0or5jh8k0nvqwz": 1797071053,
+    "x7lm7phjde5km2w": 1797071053,
+    "3glrw7hne5lyqdy": 1797071053,
+    "x7lm7phjde5pm2w": 1797071053,
+    "dj2ryohl0215q1z": 1797071053,
+    "4jwq2ghnjpe9m0v": 1797071053,
+    "dj2ryoh7y21eq1z": 1797071053,
+    "23xmvkh6j6ygqg8": 1797071053,
+    "318q66hxy2y8qo9": 1797071053,
+    "23xmvkh6zk76qg8": 1797071053
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -6636,6 +6656,26 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxip8Jo4RxDmmna4g/playlist.m3u8",
       "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxip8Jo4RxDmmna4g/playlist.m3u8",
       "slug": "egnatia-vs-kauno-zalgiris-pxwrxlhy6dxkryk"
+    },
+    "vjxm8ghe6ekjr6o": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2fpAJQuAEXpC/playlist.m3u8",
+      "hd": "",
+      "slug": "fc-livyi-bereh-vs-dynamo-kyiv-vjxm8ghe6ekjr6o"
+    },
+    "x7lm7phjejxwm2w": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2fofjAavVcpY/playlist.m3u8",
+      "hd": "",
+      "slug": "lnz-cherkasy-vs-fc-bukovyna-chernivtsi-x7lm7phjejxwm2w"
+    },
+    "k82rekhg46w2rep": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVYgNddWQa6L/playlist.m3u8",
+      "hd": "",
+      "slug": "cd-leganes-vs-ad-ceuta-k82rekhg46w2rep"
+    },
+    "965mkyhkd5d2r1g": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHQURQBKXcy8t/playlist.m3u8",
+      "hd": "",
+      "slug": "alanyaspor-vs-samsunspor-965mkyhkd5d2r1g"
     }
   }
 }
