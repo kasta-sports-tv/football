@@ -1,96 +1,8 @@
 {
-  "updated_at": "2026-12-13T16:01:59.701512+00:00",
+  "updated_at": "2026-12-13T18:35:28.607117+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 11,
+  "matches_count": 20,
   "matches": [
-    {
-      "id": "2y8m4zh5d91yql0",
-      "slug": "brighton-hove-albion-vs-everton-2y8m4zh5d91yql0",
-      "competition": "English Premier League",
-      "home": "Brighton Hove Albion",
-      "away": "Everton",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzI5MDgzZTliNzk5ODQ1YmU4MDU3MGZhMjYzYWE1YmU3LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZkY2ZmMzZlNzI0NzRhYTU5ZDNjOWYyMGFmY2U3NjQ5LnBuZw==",
-      "home_score": 2,
-      "away_score": 1,
-      "status": "Second Half",
-      "time_label": "13 Dec 2026 • 21:00 WIB",
-      "match_time": 1797170400,
-      "match_date": "2026-12-13",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/brighton-hove-albion-vs-everton-2y8m4zh5d91yql0"
-    },
-    {
-      "id": "zp5rzghge92wq82",
-      "slug": "sunderland-vs-nottingham-forest-zp5rzghge92wq82",
-      "competition": "English Premier League",
-      "home": "Sunderland",
-      "away": "Nottingham Forest",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzliMTExYWQ1OGViYzQwYjZiYmNjNDc0MTRiMjA0ZDg3LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzhmMDVkYThlNDA2MzQ1ZTBhMTJhYTExZWE4Y2U2NTA2LnBuZw==",
-      "home_score": 2,
-      "away_score": 2,
-      "status": "Second Half",
-      "time_label": "13 Dec 2026 • 21:00 WIB",
-      "match_time": 1797170400,
-      "match_date": "2026-12-13",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/sunderland-vs-nottingham-forest-zp5rzghge92wq82"
-    },
-    {
-      "id": "y0or5jh8d37zqwz",
-      "slug": "lorient-vs-losc-lille-y0or5jh8d37zqwz",
-      "competition": "French Ligue 1",
-      "home": "Lorient",
-      "away": "LOSC Lille",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzQ5ZjliNGMyMmE3NzRmYjdhNTA2ZjUwOTk2YjY5NDJlLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzg4Mjc2YzdiNzkyNjQzMzdhODRmMzk5NmFjYjU3MjMzLnBuZw==",
-      "home_score": 2,
-      "away_score": 0,
-      "status": "Second Half",
-      "time_label": "13 Dec 2026 • 21:00 WIB",
-      "match_time": 1797170400,
-      "match_date": "2026-12-13",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/lorient-vs-losc-lille-y0or5jh8d37zqwz"
-    },
-    {
-      "id": "jw2r09hkvp22rz8",
-      "slug": "1-fsv-mainz-05-vs-sc-freiburg-jw2r09hkvp22rz8",
-      "competition": "Bundesliga",
-      "home": "1. FSV Mainz 05",
-      "away": "SC Freiburg",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzdmMTJkNDM0ZDg0ZDRmMGY5ZmM4N2MxODk0YmFhODllLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2FkYTNiNjhhMjA0MTQ5MmI5MzEwNmJjZTdlNWVlOTg2LnBuZw==",
-      "home_score": 1,
-      "away_score": 2,
-      "status": "Second Half",
-      "time_label": "13 Dec 2026 • 21:30 WIB",
-      "match_time": 1797172200,
-      "match_date": "2026-12-13",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/1-fsv-mainz-05-vs-sc-freiburg-jw2r09hkvp22rz8"
-    },
     {
       "id": "k82rekhg41wvrep",
       "slug": "rc-deportivo-vs-athletic-club-k82rekhg41wvrep",
@@ -134,6 +46,116 @@
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/granada-cf-vs-girona-fc-y39mp1h6nwz6moj"
+    },
+    {
+      "id": "pxwrxlhywgdyryk",
+      "slug": "parma-vs-fiorentina-pxwrxlhywgdyryk",
+      "competition": "Italian Serie A",
+      "home": "Parma",
+      "away": "Fiorentina",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzRiY2FmMzAzZDYyYzQ4ZGY5ZTk0MzgwYzBkODk4MWEyLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzUyM2FhMTVmM2ZlZjQ4MTc4OGU3ZjUyZGUwNGE0NThkLnBuZw==",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "Second Half",
+      "time_label": "14 Dec 2026 • 00:00 WIB",
+      "match_time": 1797181200,
+      "match_date": "2026-12-14",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbENg65bnjQT2/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbENg65bnjQT2/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/parma-vs-fiorentina-pxwrxlhywgdyryk"
+    },
+    {
+      "id": "l7oqdehgk1oer51",
+      "slug": "real-sociedad-vs-getafe-l7oqdehgk1oer51",
+      "competition": "Spanish La Liga",
+      "home": "Real Sociedad",
+      "away": "Getafe",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzdhNTNlNmQyMzg4MTQ2OGU5NGMwMDBiYzZkYjQwYzNhLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzQ2ZjdhZjg2NGY0OTQyNTFiYjJmNWU5MTZkMjIwNDhhLnBuZw==",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "Half Time",
+      "time_label": "14 Dec 2026 • 00:30 WIB",
+      "match_time": 1797183000,
+      "match_date": "2026-12-14",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxAwSZZ7xS2C/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxAwSZZ7xS2C/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/real-sociedad-vs-getafe-l7oqdehgk1oer51"
+    },
+    {
+      "id": "ednm9whw4x72ryo",
+      "slug": "cordoba-vs-castellon-ednm9whw4x72ryo",
+      "competition": "Spanish Segunda Division",
+      "home": "Cordoba",
+      "away": "Castellon",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2NkNmZkMTFmZDljYTA3YzQ2NzQ3Y2IwM2I4N2Y0ZGJiLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZmN2ZjOWIyZmJiNWFkYjU0OGI2MmM4YTFkMzQyZDE2LnBuZw==",
+      "home_score": 1,
+      "away_score": 1,
+      "status": "Half Time",
+      "time_label": "14 Dec 2026 • 00:30 WIB",
+      "match_time": 1797183000,
+      "match_date": "2026-12-14",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVYVPEH7GzKr/playlist.m3u8",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/cordoba-vs-castellon-ednm9whw4x72ryo"
+    },
+    {
+      "id": "dn1m1ghlz72gmoe",
+      "slug": "rcd-mallorca-vs-burgos-cf-dn1m1ghlz72gmoe",
+      "competition": "Spanish Segunda Division",
+      "home": "RCD Mallorca",
+      "away": "Burgos CF",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZkZWY5MDQ1NmQyYTJlZWUwOTk3NmM1NTg0NTdhZWM3LnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzFlODg4Y2E1NDJkODkyNjAwZDNiMjgxOGQxYzQwZTIyLnBuZw==",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "Half Time",
+      "time_label": "14 Dec 2026 • 00:30 WIB",
+      "match_time": 1797183000,
+      "match_date": "2026-12-14",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVY9buSnqjwn/playlist.m3u8",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/rcd-mallorca-vs-burgos-cf-dn1m1ghlz72gmoe"
+    },
+    {
+      "id": "x7lm7phje5z1m2w",
+      "slug": "sv-werder-bremen-vs-bayer-04-leverkusen-x7lm7phje5z1m2w",
+      "competition": "Bundesliga",
+      "home": "SV Werder Bremen",
+      "away": "Bayer 04 Leverkusen",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzU0YTlmN2JlOGRjZjRiYmRiNzYxODdmNGY4ZTY0MDBkLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2RkZTYwMTk0MDE4MTQ0MDA5ZTA3OWZjOWMwYWY5MDkwLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "First Half",
+      "time_label": "14 Dec 2026 • 01:30 WIB",
+      "match_time": 1797186600,
+      "match_date": "2026-12-14",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDg1KGHDhMEVv8/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDg1KGHDhMEVv8/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/sv-werder-bremen-vs-bayer-04-leverkusen-x7lm7phje5z1m2w"
     },
     {
       "id": "dn1m1ghly7yxmoe",
@@ -244,6 +266,182 @@
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/coventry-city-vs-aston-villa-6ypq3nhvdo1jmd7"
+    },
+    {
+      "id": "3glrw7hne5odqdy",
+      "slug": "crystal-palace-vs-manchester-united-3glrw7hne5odqdy",
+      "competition": "English Premier League",
+      "home": "Crystal Palace",
+      "away": "Manchester United",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzZjNGExNGQ4OGIwYzRmZmM5NTBiMDZhYzY3MjU3ZTk3LnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzg1ZjNiYzY2ZWZmYzQyMjViMGVmYjYwMmJiNWU4NWUzLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "14 Dec 2026 • 02:00 WIB",
+      "match_time": 1797188400,
+      "match_date": "2026-12-14",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiJJdSkzqBXGt/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiJJdSkzqBXGt/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/crystal-palace-vs-manchester-united-3glrw7hne5odqdy"
+    },
+    {
+      "id": "1l4rjnh9pxvgm7v",
+      "slug": "lyon-vs-marseille-1l4rjnh9pxvgm7v",
+      "competition": "French Ligue 1",
+      "home": "Lyon",
+      "away": "Marseille",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2FhMzQ5N2NjYmMyMzQ4MTk5Y2JmY2YzYzlmOWQ5ZGVjLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2JmMzg3MTBlMTM4ZjQzNjE4ZGFjMzEyZTA4ODE5NWJkLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "14 Dec 2026 • 02:45 WIB",
+      "match_time": 1797191100,
+      "match_date": "2026-12-14",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdpxgYHxvTBRP6ZW/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdpxgYHxvTBRP6ZW/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/lyon-vs-marseille-1l4rjnh9pxvgm7v"
+    },
+    {
+      "id": "dj2ryohl3kw4q1z",
+      "slug": "napoli-vs-ac-milan-dj2ryohl3kw4q1z",
+      "competition": "Italian Serie A",
+      "home": "Napoli",
+      "away": "AC Milan",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzljNzM4Yjg1ZTA5MjQ4NGVhMDNiM2FhYjNmZDY4NDUwLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzRmZGE5YTc3YmM5YzRkOGM5N2Q2OGY3OTJkYmI5NWQxLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "14 Dec 2026 • 02:45 WIB",
+      "match_time": 1797191100,
+      "match_date": "2026-12-14",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbECSeLcFfy2x/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbECSeLcFfy2x/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/napoli-vs-ac-milan-dj2ryohl3kw4q1z"
+    },
+    {
+      "id": "jw2r09hkv121rz8",
+      "slug": "real-madrid-vs-ca-osasuna-jw2r09hkv121rz8",
+      "competition": "Spanish La Liga",
+      "home": "Real Madrid",
+      "away": "CA Osasuna",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzVkODNmYmQ0YTIyYzQ0NTA4MGM1M2U4YWI4MzJhODg5LnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzA4YmNlZDQ1OTNmOTRmNmZhOTJiYjZmYjUwOWUxZjFmLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "14 Dec 2026 • 03:00 WIB",
+      "match_time": 1797192000,
+      "match_date": "2026-12-14",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxAye3RbnMB6/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxAye3RbnMB6/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/real-madrid-vs-ca-osasuna-jw2r09hkv121rz8"
+    },
+    {
+      "id": "l5ergph46yw6r8k",
+      "slug": "real-valladolid-cf-vs-tenerife-l5ergph46yw6r8k",
+      "competition": "Spanish Segunda Division",
+      "home": "Real Valladolid CF",
+      "away": "Tenerife",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZkZjYzNDYxYzAwNjY4NTk3MzE5YTRmMGRiMTRkY2VlLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2M4MTZhN2NjN2FiMWViNmRjY2UzZmI0NDA4YWNkMzIwLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "14 Dec 2026 • 03:00 WIB",
+      "match_time": 1797192000,
+      "match_date": "2026-12-14",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVNkWjboxTuS/playlist.m3u8",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/real-valladolid-cf-vs-tenerife-l5ergph46yw6r8k"
+    },
+    {
+      "id": "y0or5jh9lwoeqwz",
+      "slug": "usa-vs-jamaica-y0or5jh9lwoeqwz",
+      "competition": "International Friendly",
+      "home": "USA",
+      "away": "Jamaica",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2U4YjAzYjVjMDgzZmZhNGU5MTc5NTcxYjcwYzFmZWJlLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzE2YmM0ZWM3Y2JlOTFmMGZkNTI1YWY1NDc4NzkyMDk2LnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "14 Dec 2026 • 03:30 WIB",
+      "match_time": 1797193800,
+      "match_date": "2026-12-14",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxk4VEjaAGNrns8hv/playlist.m3u8",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/usa-vs-jamaica-y0or5jh9lwoeqwz"
+    },
+    {
+      "id": "y0or5jh8k89gqwz",
+      "slug": "obolon-kyiv-vs-fk-epitsentr-dunayivtsi-y0or5jh8k89gqwz",
+      "competition": "Ukrainian Premier League",
+      "home": "Obolon Kyiv",
+      "away": "FK Epitsentr Dunayivtsi",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzI2MGRkODUyMzY3MTBlNWZlODJiZTA0ODBjZTQ3NjRjLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzlkODg2MjBmMzk3OTUyOTU4M2QwN2Y1NzkwYWMyZGFjLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "14 Dec 2026 • 18:00 WIB",
+      "match_time": 1797246000,
+      "match_date": "2026-12-14",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/obolon-kyiv-vs-fk-epitsentr-dunayivtsi-y0or5jh8k89gqwz"
+    },
+    {
+      "id": "pxwrxlhyoylgryk",
+      "slug": "fc-karpaty-lviv-vs-kryvbas-pxwrxlhyoylgryk",
+      "competition": "Ukrainian Premier League",
+      "home": "FC Karpaty Lviv",
+      "away": "Kryvbas",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzYyOTYxYmJjNGY5ZDU4YWRkNGQ2ZjE2NThiYmZlMDljLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzdlNmNiYzVjMmExZjViNTA3ZWFiNWFjOTVlZWU0NTRiLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "14 Dec 2026 • 23:00 WIB",
+      "match_time": 1797264000,
+      "match_date": "2026-12-14",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/fc-karpaty-lviv-vs-kryvbas-pxwrxlhyoylgryk"
     }
   ]
 }

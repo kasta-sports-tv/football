@@ -1827,12 +1827,23 @@
     "2y8m4zh5d91yql0": 1797177715,
     "zp5rzghge92wq82": 1797177715,
     "jw2r09hkvp22rz8": 1797177715,
-    "k82rekhg41wvrep": 1797177715,
-    "y39mp1h6nwz6moj": 1797177715,
+    "k82rekhg41wvrep": 1797186922,
+    "y39mp1h6nwz6moj": 1797186922,
     "dn1m1ghly7yxmoe": 1797177715,
     "zp5rzghgep83q82": 1797177715,
     "6ypq3nhvdo1jmd7": 1797177715,
-    "4wyrn4h6n76lq86": 1797177715
+    "4wyrn4h6n76lq86": 1797177715,
+    "pxwrxlhywgdyryk": 1797186922,
+    "l7oqdehgk1oer51": 1797186922,
+    "ednm9whw4x72ryo": 1797186922,
+    "dn1m1ghlz72gmoe": 1797186922,
+    "x7lm7phje5z1m2w": 1797186922,
+    "3glrw7hne5odqdy": 1797186922,
+    "dj2ryohl3kw4q1z": 1797186922,
+    "1l4rjnh9pxvgm7v": 1797186922,
+    "jw2r09hkv121rz8": 1797186922,
+    "l5ergph46yw6r8k": 1797186922,
+    "y0or5jh9lwoeqwz": 1797186922
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -6709,6 +6720,61 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hHQURQBKXcy8t/playlist.m3u8",
       "hd": "",
       "slug": "alanyaspor-vs-samsunspor-965mkyhkd5d2r1g"
+    },
+    "pxwrxlhywgdyryk": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbENg65bnjQT2/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbENg65bnjQT2/playlist.m3u8",
+      "slug": "parma-vs-fiorentina-pxwrxlhywgdyryk"
+    },
+    "l7oqdehgk1oer51": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxAwSZZ7xS2C/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxAwSZZ7xS2C/playlist.m3u8",
+      "slug": "real-sociedad-vs-getafe-l7oqdehgk1oer51"
+    },
+    "ednm9whw4x72ryo": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVYVPEH7GzKr/playlist.m3u8",
+      "hd": "",
+      "slug": "cordoba-vs-castellon-ednm9whw4x72ryo"
+    },
+    "dn1m1ghlz72gmoe": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVY9buSnqjwn/playlist.m3u8",
+      "hd": "",
+      "slug": "rcd-mallorca-vs-burgos-cf-dn1m1ghlz72gmoe"
+    },
+    "x7lm7phje5z1m2w": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDg1KGHDhMEVv8/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDg1KGHDhMEVv8/playlist.m3u8",
+      "slug": "sv-werder-bremen-vs-bayer-04-leverkusen-x7lm7phje5z1m2w"
+    },
+    "3glrw7hne5odqdy": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiJJdSkzqBXGt/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiJJdSkzqBXGt/playlist.m3u8",
+      "slug": "crystal-palace-vs-manchester-united-3glrw7hne5odqdy"
+    },
+    "dj2ryohl3kw4q1z": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbECSeLcFfy2x/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbECSeLcFfy2x/playlist.m3u8",
+      "slug": "napoli-vs-ac-milan-dj2ryohl3kw4q1z"
+    },
+    "1l4rjnh9pxvgm7v": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdpxgYHxvTBRP6ZW/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdpxgYHxvTBRP6ZW/playlist.m3u8",
+      "slug": "lyon-vs-marseille-1l4rjnh9pxvgm7v"
+    },
+    "jw2r09hkv121rz8": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxAye3RbnMB6/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxAye3RbnMB6/playlist.m3u8",
+      "slug": "real-madrid-vs-ca-osasuna-jw2r09hkv121rz8"
+    },
+    "l5ergph46yw6r8k": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVNkWjboxTuS/playlist.m3u8",
+      "hd": "",
+      "slug": "real-valladolid-cf-vs-tenerife-l5ergph46yw6r8k"
+    },
+    "y0or5jh9lwoeqwz": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxk4VEjaAGNrns8hv/playlist.m3u8",
+      "hd": "",
+      "slug": "usa-vs-jamaica-y0or5jh9lwoeqwz"
     }
   }
 }
