@@ -1844,7 +1844,15 @@
     "jw2r09hkv121rz8": 1797186922,
     "l5ergph46yw6r8k": 1797186922,
     "y0or5jh9lwoeqwz": 1797186922,
-    "y0or5jh8k89gqwz": 1797229287
+    "y0or5jh8k89gqwz": 1797229287,
+    "4wyrn4h618gvq86": 1797275551,
+    "jw2r09hkv92yrz8": 1797275551,
+    "1l4rjnh9p68wm7v": 1797275551,
+    "y0or5jh8dk04qwz": 1797275551,
+    "dn1m1ghlz12nmoe": 1797275551,
+    "vjxm8ghkg5dyr6o": 1797275551,
+    "x7lm7phxo36gm2w": 1797275551,
+    "vjxm8ghkgwznr6o": 1797275551
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -6781,6 +6789,31 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaW2fodXgiSfhfe/playlist.m3u8",
       "hd": "",
       "slug": "obolon-kyiv-vs-fk-epitsentr-dunayivtsi-y0or5jh8k89gqwz"
+    },
+    "4wyrn4h618gvq86": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbEXqzNDtfBZz/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbEXqzNDtfBZz/playlist.m3u8",
+      "slug": "atalanta-vs-genoa-4wyrn4h618gvq86"
+    },
+    "jw2r09hkv92yrz8": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVNiKFjL8YkY/playlist.m3u8",
+      "hd": "",
+      "slug": "eldense-vs-andorra-cf-jw2r09hkv92yrz8"
+    },
+    "1l4rjnh9p68wm7v": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbEY9aDBjGWoA/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbEY9aDBjGWoA/playlist.m3u8",
+      "slug": "juventus-vs-monza-1l4rjnh9p68wm7v"
+    },
+    "y0or5jh8dk04qwz": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiJJpSAMEK73N/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiJJpSAMEK73N/playlist.m3u8",
+      "slug": "hull-city-vs-tottenham-hotspur-y0or5jh8dk04qwz"
+    },
+    "dn1m1ghlz12nmoe": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxLsJTapQYD6/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxLsJTapQYD6/playlist.m3u8",
+      "slug": "rcd-espanyol-de-barcelona-vs-rc-celta-dn1m1ghlz12nmoe"
     }
   }
 }
