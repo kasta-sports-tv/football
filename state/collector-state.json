@@ -1854,7 +1854,10 @@
     "x7lm7phxo36gm2w": 1797275551,
     "vjxm8ghkgwznr6o": 1797275551,
     "dj2ryoh7ye5dq1z": 1797301373,
-    "y0or5jh94zplqwz": 1797301373
+    "y0or5jh94zplqwz": 1797301373,
+    "y39mp1h67odpmoj": 1797371863,
+    "1l4rjnhn1k0zm7v": 1797371863,
+    "4jwq2ghgk7jxm0v": 1797371863
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -6816,6 +6819,21 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxLsJTapQYD6/playlist.m3u8",
       "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxLsJTapQYD6/playlist.m3u8",
       "slug": "rcd-espanyol-de-barcelona-vs-rc-celta-dn1m1ghlz12nmoe"
+    },
+    "y39mp1h67odpmoj": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjZGnHc52zXZ2G7a/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MxjZGnHc52zXZ2G7a/playlist.m3u8",
+      "slug": "bologna-vs-palermo-y39mp1h67odpmoj"
+    },
+    "1l4rjnhn1k0zm7v": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxjopr4VME5qyE53v/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxjopr4VME5qyE53v/playlist.m3u8",
+      "slug": "fc-cartagena-vs-sevilla-fc-1l4rjnhn1k0zm7v"
+    },
+    "4jwq2ghgk7jxm0v": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxjopr4UreqXjVA4G/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxjopr4UreqXjVA4G/playlist.m3u8",
+      "slug": "antequera-cf-vs-villarreal-cf-4jwq2ghgk7jxm0v"
     }
   }
 }
