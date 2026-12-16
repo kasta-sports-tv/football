@@ -1852,12 +1852,31 @@
     "dn1m1ghlz12nmoe": 1797275551,
     "vjxm8ghkg5dyr6o": 1797275551,
     "x7lm7phxo36gm2w": 1797275551,
-    "vjxm8ghkgwznr6o": 1797275551,
+    "vjxm8ghkgwznr6o": 1797450029,
     "dj2ryoh7ye5dq1z": 1797301373,
     "y0or5jh94zplqwz": 1797301373,
     "y39mp1h67odpmoj": 1797371863,
     "1l4rjnhn1k0zm7v": 1797371863,
-    "4jwq2ghgk7jxm0v": 1797371863
+    "4jwq2ghgk7jxm0v": 1797371863,
+    "vjxm8ghkgpozr6o": 1797450029,
+    "jw2r09h5nwvkrz8": 1797450029,
+    "2y8m4zhvjz9eql0": 1797450029,
+    "dj2ryoh7kd67q1z": 1797450029,
+    "2y8m4zhv0j21ql0": 1797450029,
+    "8yomo4hyekw5q0j": 1797450029,
+    "6ypq3nhk652gmd7": 1797450029,
+    "pxwrxlhlp16eryk": 1797450029,
+    "3glrw7h4k1xpqdy": 1797450029,
+    "vjxm8ghkvgn5r6o": 1797450029,
+    "x7lm7phxgolzm2w": 1797450029,
+    "y0or5jh9x4v8qwz": 1797450029,
+    "n54qllh45el4qvy": 1797450029,
+    "965mkyh8l347r1g": 1797450029,
+    "2y8m4zhv34y7ql0": 1797450029,
+    "3glrw7h41ze8qdy": 1797450029,
+    "n54qllh4ej65qvy": 1797450029,
+    "23xmvkhyo4j3qg8": 1797450029,
+    "zp5rzgh37x97q82": 1797450029
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -6834,6 +6853,101 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxjopr4UreqXjVA4G/playlist.m3u8",
       "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxjopr4UreqXjVA4G/playlist.m3u8",
       "slug": "antequera-cf-vs-villarreal-cf-4jwq2ghgk7jxm0v"
+    },
+    "vjxm8ghkgpozr6o": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxjopr4V83Cd6Ga8Y/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxjopr4V83Cd6Ga8Y/playlist.m3u8",
+      "slug": "reus-fc-reddis-vs-real-sociedad-vjxm8ghkgpozr6o"
+    },
+    "jw2r09h5nwvkrz8": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxjopr4KeZ539jTnQ/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxjopr4KeZ539jTnQ/playlist.m3u8",
+      "slug": "girona-fc-vs-deportivo-alav-s-jw2r09h5nwvkrz8"
+    },
+    "2y8m4zhvjz9eql0": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxjopr3UxCbef8qgL/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxjopr3UxCbef8qgL/playlist.m3u8",
+      "slug": "castellon-vs-albacete-balompi-sad-2y8m4zhvjz9eql0"
+    },
+    "dj2ryoh7kd67q1z": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxk3sPmXEWkhKmm4c/playlist.m3u8",
+      "hd": "",
+      "slug": "crystal-palace-vs-sunderland-dj2ryoh7kd67q1z"
+    },
+    "2y8m4zhv0j21ql0": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjZPMx2CbznCtRuJ/playlist.m3u8",
+      "hd": "",
+      "slug": "as-roma-women-vs-real-madrid-women-2y8m4zhv0j21ql0"
+    },
+    "8yomo4hyekw5q0j": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjZPMx2AQWuj4WkQ/playlist.m3u8",
+      "hd": "",
+      "slug": "bayern-munchen-women-vs-barcelona-women-8yomo4hyekw5q0j"
+    },
+    "6ypq3nhk652gmd7": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjZPMx2GzxXAYGD6/playlist.m3u8",
+      "hd": "",
+      "slug": "inter-milan-women-vs-arsenal-women-6ypq3nhk652gmd7"
+    },
+    "pxwrxlhlp16eryk": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjZPMx2EoUegiM4C/playlist.m3u8",
+      "hd": "",
+      "slug": "hb-koge-s-women-vs-sl-benfica-women-pxwrxlhlp16eryk"
+    },
+    "3glrw7h4k1xpqdy": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjZPMx2MPvG8C6Wt/playlist.m3u8",
+      "hd": "",
+      "slug": "oud-heverlee-leuven-women-vs-chelsea-fc-women-3glrw7h4k1xpqdy"
+    },
+    "vjxm8ghkvgn5r6o": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjZPMx2KCSPeNBMz/playlist.m3u8",
+      "hd": "",
+      "slug": "manchester-city-women-vs-austria-wien-women-vjxm8ghkvgn5r6o"
+    },
+    "x7lm7phxgolzm2w": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjZPMx2Rnt15qvpg/playlist.m3u8",
+      "hd": "",
+      "slug": "ol-lyonnes-women-vs-bk-hacken-women-x7lm7phxgolzm2w"
+    },
+    "y0or5jh9x4v8qwz": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjZPMx2PbQ8c21fn/playlist.m3u8",
+      "hd": "",
+      "slug": "paris-saint-germain-women-vs-juventus-women-y0or5jh9x4v8qwz"
+    },
+    "n54qllh45el4qvy": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjZPMx1u29pNH6g8/playlist.m3u8",
+      "hd": "",
+      "slug": "servette-women-vs-paris-fc-women-n54qllh45el4qvy"
+    },
+    "965mkyh8l347r1g": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MxjZPNh1PH6NApnWL/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MxjZPNh1PH6NApnWL/playlist.m3u8",
+      "slug": "napoli-vs-fiorentina-965mkyh8l347r1g"
+    },
+    "2y8m4zhv34y7ql0": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxk3sPmXCKGpqwqui/playlist.m3u8",
+      "hd": "",
+      "slug": "liverpool-vs-bournemouth-afc-2y8m4zhv34y7ql0"
+    },
+    "3glrw7h41ze8qdy": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxjopr4VAEgVa6VHS/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxjopr4VAEgVa6VHS/playlist.m3u8",
+      "slug": "arosa-sc-vs-atletico-madrid-3glrw7h41ze8qdy"
+    },
+    "n54qllh4ej65qvy": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxjopr4VK2byVQ9u2/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxjopr4VK2byVQ9u2/playlist.m3u8",
+      "slug": "sant-andreu-vs-valencia-cf-n54qllh4ej65qvy"
+    },
+    "23xmvkhyo4j3qg8": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxjopr4VGq871aEk8/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxjopr4VGq871aEk8/playlist.m3u8",
+      "slug": "mirandes-vs-rc-deportivo-23xmvkhyo4j3qg8"
+    },
+    "zp5rzgh37x97q82": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxjopr4VPRZiT3zCp/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxjopr4VPRZiT3zCp/playlist.m3u8",
+      "slug": "cf-rayo-majadahonda-vs-ca-osasuna-zp5rzgh37x97q82"
     }
   }
 }
