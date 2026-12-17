@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:13:27.229037+00:00",
+  "updated_at": "2026-12-17T19:48:52.931882+00:00",
   "source": "https://kickofftv.id",
   "matches_count": 24,
   "matches": [
@@ -12,8 +12,8 @@
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzg3YjA1ZGI5ZjkwZmM0MWUwZmFhNDA5NDc0YWRhNTBjLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2M4MTZhN2NjN2FiMWViNmRjY2UzZmI0NDA4YWNkMzIwLnBuZw==",
       "home_score": 1,
-      "away_score": 0,
-      "status": "Half Time",
+      "away_score": 1,
+      "status": "Second Half",
       "time_label": "18 Dec 2026 • 01:00 WIB",
       "match_time": 1797530400,
       "match_date": "2026-12-18",
@@ -34,7 +34,7 @@
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzEzYWQxMTdkZGIzMTAwNTI4NDEyNDRmMGQxZWQzYzFlLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZjNzQ5YjUwNjVkYjM2MzQ5N2I3ZDkzYzk2NmIwYTUxLnBuZw==",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 1,
       "status": "Second Half",
       "time_label": "18 Dec 2026 • 01:00 WIB",
       "match_time": 1797530400,
