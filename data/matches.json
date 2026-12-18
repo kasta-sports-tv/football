@@ -1,74 +1,8 @@
 {
-  "updated_at": "2026-12-18T19:12:03.656928+00:00",
+  "updated_at": "2026-12-18T22:50:40.497464+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 21,
+  "matches_count": 18,
   "matches": [
-    {
-      "id": "y39mp1h683x3moj",
-      "slug": "frosinone-vs-lazio-y39mp1h683x3moj",
-      "competition": "Italian Serie A",
-      "home": "Frosinone",
-      "away": "Lazio",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzYwNTZjNGIxOGU4MDRlZjBhZWM3MzMxZWY4M2M4MGU2LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2E3ZDhkZjQ0ZGEyZjRjNzNhMDAwMDkyMjBmY2Q5NGE0LnBuZw==",
-      "home_score": 0,
-      "away_score": 6,
-      "status": "Second Half",
-      "time_label": "19 Dec 2026 • 00:30 WIB",
-      "match_time": 1797615000,
-      "match_date": "2026-12-19",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbECkEBa6HJG8/playlist.m3u8",
-        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbECkEBa6HJG8/playlist.m3u8"
-      },
-      "match_url": "https://kickofftv.id/match/frosinone-vs-lazio-y39mp1h683x3moj"
-    },
-    {
-      "id": "vjxm8ghe62e1r6o",
-      "slug": "fc-bayern-munich-vs-sv-werder-bremen-vjxm8ghe62e1r6o",
-      "competition": "Bundesliga",
-      "home": "FC Bayern Munich",
-      "away": "SV Werder Bremen",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2Q3ZDE4MzI2MDRkZTQ2NTU5OTA5YjAxMGIzM2U2MGFiLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzU0YTlmN2JlOGRjZjRiYmRiNzYxODdmNGY4ZTY0MDBkLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "19 Dec 2026 • 02:30 WIB",
-      "match_time": 1797622200,
-      "match_date": "2026-12-19",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDfzKFEYCqQS5W/playlist.m3u8",
-        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDfzKFEYCqQS5W/playlist.m3u8"
-      },
-      "match_url": "https://kickofftv.id/match/fc-bayern-munich-vs-sv-werder-bremen-vjxm8ghe62e1r6o"
-    },
-    {
-      "id": "dn1m1ghld4w3moe",
-      "slug": "lecce-vs-inter-milan-dn1m1ghld4w3moe",
-      "competition": "Italian Serie A",
-      "home": "Lecce",
-      "away": "Inter Milan",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzI4YTM4NmUzN2ZkZTQ1MjdhMjMwZDk2M2Q2ZTBkOGJlLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2E4Y2Q4M2M1ZWNhMzQyYmJhZmE2YWI4MTM0YzI3ZTgwLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "19 Dec 2026 • 02:45 WIB",
-      "match_time": 1797623100,
-      "match_date": "2026-12-19",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jaU3eqzLPtgnU/playlist.m3u8",
-        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jaU3eqzLPtgnU/playlist.m3u8"
-      },
-      "match_url": "https://kickofftv.id/match/lecce-vs-inter-milan-dn1m1ghld4w3moe"
-    },
     {
       "id": "l5ergphk3lyer8k",
       "slug": "korea-republic-u18-vs-costa-rica-u18-l5ergphk3lyer8k",
@@ -102,8 +36,8 @@
       "home_score": 0,
       "away_score": 0,
       "status": "Not Started",
-      "time_label": "19 Dec 2026 • 15:00 WIB",
-      "match_time": 1797667200,
+      "time_label": "19 Dec 2026 • 11:30 WIB",
+      "match_time": 1797654600,
       "match_date": "2026-12-19",
       "is_live": false,
       "is_finished": false,
