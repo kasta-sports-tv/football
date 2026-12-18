@@ -1,29 +1,6 @@
 {
-  "updated_at": "2026-12-18T07:45:14.344654+00:00",
+  "updated_at": "2026-12-18T14:26:58.736139+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 1,
-  "matches": [
-    {
-      "id": "4jwq2ghgkg4lm0v",
-      "slug": "netherlands-u16-vs-england-u16-4jwq2ghgkg4lm0v",
-      "competition": "International Friendly",
-      "home": "Netherlands U16",
-      "away": "England U16",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2Q1NGFjNzQwNTIwOWNlOTY4YzFhNDY5NWFiYzg5YTUxLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2FmMzNmNjgwN2EzYWU4ZDcyMmJlYjZhODcwNDYxYzUzLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "18 Dec 2026 • 17:30 WIB",
-      "match_time": 1797589800,
-      "match_date": "2026-12-18",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/netherlands-u16-vs-england-u16-4jwq2ghgkg4lm0v"
-    }
-  ]
+  "matches_count": 0,
+  "matches": []
 }
