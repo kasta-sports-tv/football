@@ -1905,7 +1905,12 @@
     "x7lm7phxo9dlm2w": 1797528359,
     "l5ergphk3n6wr8k": 1797528359,
     "n54qllh4e4g0qvy": 1797558853,
-    "4jwq2ghgkg4lm0v": 1797579913
+    "4jwq2ghgkg4lm0v": 1797579913,
+    "dj2ryohl646oq1z": 1797614646,
+    "3glrw7hn268wqdy": 1797614646,
+    "y39mp1h683x3moj": 1797614646,
+    "vjxm8ghe62e1r6o": 1797614646,
+    "dn1m1ghld4w3moe": 1797614646
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -7092,6 +7097,31 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mxjopr4KgkYudZNwJ/playlist.m3u8",
       "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mxjopr4KgkYudZNwJ/playlist.m3u8",
       "slug": "granada-cf-vs-athletic-club-l5ergphk3n6wr8k"
+    },
+    "dj2ryohl646oq1z": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hJAoHrM71A2Br/playlist.m3u8",
+      "hd": "",
+      "slug": "amedspor-vs-goztepe-dj2ryohl646oq1z"
+    },
+    "3glrw7hn268wqdy": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hJAnoH6nmR7CC/playlist.m3u8",
+      "hd": "",
+      "slug": "kasimpasa-vs-fenerbahce-3glrw7hn268wqdy"
+    },
+    "y39mp1h683x3moj": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbECkEBa6HJG8/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbECkEBa6HJG8/playlist.m3u8",
+      "slug": "frosinone-vs-lazio-y39mp1h683x3moj"
+    },
+    "vjxm8ghe62e1r6o": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDfzKFEYCqQS5W/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDfzKFEYCqQS5W/playlist.m3u8",
+      "slug": "fc-bayern-munich-vs-sv-werder-bremen-vjxm8ghe62e1r6o"
+    },
+    "dn1m1ghld4w3moe": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jaU3eqzLPtgnU/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jaU3eqzLPtgnU/playlist.m3u8",
+      "slug": "lecce-vs-inter-milan-dn1m1ghld4w3moe"
     }
   }
 }
