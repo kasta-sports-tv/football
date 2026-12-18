@@ -1,52 +1,8 @@
 {
-  "updated_at": "2026-12-18T17:24:08.571762+00:00",
+  "updated_at": "2026-12-18T19:12:03.656928+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 23,
+  "matches_count": 21,
   "matches": [
-    {
-      "id": "dj2ryohl646oq1z",
-      "slug": "amedspor-vs-goztepe-dj2ryohl646oq1z",
-      "competition": "Turkish Super League",
-      "home": "Amedspor",
-      "away": "Goztepe",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzUyYThjMDFjNDlkNzZmMWY3NGFkMTQ4YjA3ZWY4M2Y5LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2YwNTc5MmEzNzRhMDlmZTkwYmMyNzYzMDVmMWRjMWUxLnBuZw==",
-      "home_score": 3,
-      "away_score": 0,
-      "status": "First Half",
-      "time_label": "19 Dec 2026 • 00:00 WIB",
-      "match_time": 1797613200,
-      "match_date": "2026-12-19",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hJAoHrM71A2Br/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/amedspor-vs-goztepe-dj2ryohl646oq1z"
-    },
-    {
-      "id": "3glrw7hn268wqdy",
-      "slug": "kasimpasa-vs-fenerbahce-3glrw7hn268wqdy",
-      "competition": "Turkish Super League",
-      "home": "Kasimpasa",
-      "away": "Fenerbahce",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzQ4M2Y2YWRlMTU4ZjQ0ZWIyNDg0OWI2MDc2Mzc3MzU1LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2RmZjAwZjFmZDRhN2RkMmZlYWMwMDBiNDYyNDE2ODY3LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "First Half",
-      "time_label": "19 Dec 2026 • 00:00 WIB",
-      "match_time": 1797613200,
-      "match_date": "2026-12-19",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hJAnoH6nmR7CC/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/kasimpasa-vs-fenerbahce-3glrw7hn268wqdy"
-    },
     {
       "id": "y39mp1h683x3moj",
       "slug": "frosinone-vs-lazio-y39mp1h683x3moj",
@@ -56,12 +12,12 @@
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzYwNTZjNGIxOGU4MDRlZjBhZWM3MzMxZWY4M2M4MGU2LnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2E3ZDhkZjQ0ZGEyZjRjNzNhMDAwMDkyMjBmY2Q5NGE0LnBuZw==",
       "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
+      "away_score": 6,
+      "status": "Second Half",
       "time_label": "19 Dec 2026 • 00:30 WIB",
       "match_time": 1797615000,
       "match_date": "2026-12-19",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbECkEBa6HJG8/playlist.m3u8",
