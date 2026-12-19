@@ -1,52 +1,8 @@
 {
-  "updated_at": "2026-12-19T07:03:57.957593+00:00",
+  "updated_at": "2026-12-19T13:09:27.287365+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 17,
+  "matches_count": 15,
   "matches": [
-    {
-      "id": "jw2r09h5n69wrz8",
-      "slug": "shizuoka-xi-u18-vs-japan-u18-jw2r09h5n69wrz8",
-      "competition": "International Friendly",
-      "home": "Shizuoka XI U18",
-      "away": "Japan U18",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZkMDJjYzZjMjZkOGQxOTY1OWUzYjQzMDljMWQzNjFjLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzUzZTk5MDRiYmU5ZDA1OWU3ZDM0YWE2NjQ0YWQwNTRmLnBuZw==",
-      "home_score": 1,
-      "away_score": 2,
-      "status": "Second Half",
-      "time_label": "19 Dec 2026 • 11:45 WIB",
-      "match_time": 1797655500,
-      "match_date": "2026-12-19",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/shizuoka-xi-u18-vs-japan-u18-jw2r09h5n69wrz8"
-    },
-    {
-      "id": "vjxm8ghed31gr6o",
-      "slug": "konyaspor-vs-eyupspor-vjxm8ghed31gr6o",
-      "competition": "Turkish Super League",
-      "home": "Konyaspor",
-      "away": "Eyupspor",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2U3NWY4YjRlMWJhYWIzMDYwZGJlNWJhOTgzYTNiNDljLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzVhMTVmYmVhZmJhY2U2NjUzY2Y3ODliMmEyNTI2MTVmLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "19 Dec 2026 • 17:30 WIB",
-      "match_time": 1797676200,
-      "match_date": "2026-12-19",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hJAdSPQpGMkJk/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/konyaspor-vs-eyupspor-vjxm8ghed31gr6o"
-    },
     {
       "id": "n54qllhny699qvy",
       "slug": "brentford-vs-newcastle-united-n54qllhny699qvy",
@@ -55,13 +11,13 @@
       "away": "Newcastle United",
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2Y4Nzk4YzIyMjMyNDQ2M2U4MGE0MGYxMTc5YTBlMmIwLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzdkNGI4ZjlhNjQ2MjRmYTViYzY0MDgwYjZmMTM3NzgwLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
+      "home_score": 1,
+      "away_score": 1,
+      "status": "First Half",
       "time_label": "19 Dec 2026 • 19:30 WIB",
       "match_time": 1797683400,
       "match_date": "2026-12-19",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiHoiR7vmqHEp/playlist.m3u8",
@@ -79,11 +35,11 @@
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzA3NDdiZWQ2MDEwYjQ5M2JiYjI0M2Q3YWFlYjdlNGEwLnBuZw==",
       "home_score": 0,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "First Half",
       "time_label": "19 Dec 2026 • 20:00 WIB",
       "match_time": 1797685200,
       "match_date": "2026-12-19",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGywLS5VX2VPgc/playlist.m3u8",
@@ -101,11 +57,11 @@
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2VmZjliYjE3YWU1NGE4NDA2OGRmYzNiOWYxZjYyOGNiLnBuZw==",
       "home_score": 0,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "First Half",
       "time_label": "19 Dec 2026 • 20:00 WIB",
       "match_time": 1797685200,
       "match_date": "2026-12-19",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVNQjQmVXDXN/playlist.m3u8",
@@ -122,12 +78,12 @@
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2YwZDkzOWZlODZiYWE5Njg2ZDlmOWYxYWEzNGJjMTkxLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2VmYmU0NjE0ZmZjYTQ0ZTY5ZWExOTA4NzFjM2QwMGFkLnBuZw==",
       "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
+      "away_score": 1,
+      "status": "First Half",
       "time_label": "19 Dec 2026 • 20:00 WIB",
       "match_time": 1797685200,
       "match_date": "2026-12-19",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hJAoFesEXL72x/playlist.m3u8",
@@ -152,8 +108,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jaTsxAyXaQ5Wx/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jaTsxAyXaQ5Wx/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/sassuolo-vs-parma-3glrw7hnewv4qdy"
     },
@@ -174,8 +130,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDgkTvSSsFhxsJ/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDgkTvSSsFhxsJ/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/1-fsv-mainz-05-vs-fc-k-ln-vjxm8ghe62k1r6o"
     },
@@ -196,8 +152,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDfz9Ma83cnF3W/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDfz9Ma83cnF3W/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/bayer-04-leverkusen-vs-eintracht-frankfurt-4jwq2ghnj0gvm0v"
     },
@@ -218,8 +174,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDfz9am1GVjjxt/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDfz9am1GVjjxt/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/fc-augsburg-vs-sc-paderborn-07-dn1m1ghlzo97moe"
     },
@@ -240,8 +196,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDgkULcjSXo3ZA/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDgkULcjSXo3ZA/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/sv-07-elversberg-vs-hamburger-sv-6ypq3nhvo4kdmd7"
     },
@@ -262,8 +218,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiHoZdCSrXcdE/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiHoZdCSrXcdE/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/bournemouth-afc-vs-coventry-city-3glrw7hne50yqdy"
     },
@@ -284,8 +240,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiHe1k77xLfyJ/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiHe1k77xLfyJ/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/leeds-united-vs-fulham-dn1m1ghldzkzmoe"
     },
@@ -306,8 +262,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiGoKPdjTk3sE/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiGoKPdjTk3sE/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/manchester-city-vs-hull-city-8yomo4h1jox7q0j"
     },
@@ -328,8 +284,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGywLYfw8Ty99J/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGywLYfw8Ty99J/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/valencia-cf-vs-rcd-espanyol-de-barcelona-23xmvkh6jx8jqg8"
     },
@@ -350,7 +306,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVNwW8xD63fv/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/ad-ceuta-vs-eibar-pxwrxlhyoeygryk"
@@ -372,7 +328,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hJAoL3pyUywLk/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/galatasaray-vs-alanyaspor-6ypq3nhvyeyxmd7"
