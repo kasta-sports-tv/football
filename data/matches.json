@@ -1,74 +1,8 @@
 {
-  "updated_at": "2026-12-19T20:31:34.929572+00:00",
+  "updated_at": "2026-12-19T23:27:16.682819+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 22,
+  "matches_count": 19,
   "matches": [
-    {
-      "id": "zp5rzghge7yjq82",
-      "slug": "as-roma-vs-juventus-zp5rzghge7yjq82",
-      "competition": "Italian Serie A",
-      "home": "AS Roma",
-      "away": "Juventus",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzdhMTkyNjg2ZDMwYzFhZDAzMWQyZmI2MDVlYWYyZjJhLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzNiMWVhY2UzOGI1ODQ3YWI4N2EwOWJiZGQ4ODVmMWM0LnBuZw==",
-      "home_score": 0,
-      "away_score": 1,
-      "status": "First Half",
-      "time_label": "20 Dec 2026 • 02:45 WIB",
-      "match_time": 1797709500,
-      "match_date": "2026-12-20",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbDXdxHNyhXxt/playlist.m3u8",
-        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbDXdxHNyhXxt/playlist.m3u8"
-      },
-      "match_url": "https://kickofftv.id/match/as-roma-vs-juventus-zp5rzghge7yjq82"
-    },
-    {
-      "id": "3glrw7hn5o7nqdy",
-      "slug": "fc-barcelona-vs-real-sociedad-3glrw7hn5o7nqdy",
-      "competition": "Spanish La Liga",
-      "home": "FC Barcelona",
-      "away": "Real Sociedad",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2M4OGViMzAzYjU2YjQ1YjA4ODk0NGVkOTVkYzNkNDQzLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzdhNTNlNmQyMzg4MTQ2OGU5NGMwMDBiYzZkYjQwYzNhLnBuZw==",
-      "home_score": 2,
-      "away_score": 0,
-      "status": "First Half",
-      "time_label": "20 Dec 2026 • 03:00 WIB",
-      "match_time": 1797710400,
-      "match_date": "2026-12-20",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxBAdSmzuvwa/playlist.m3u8",
-        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxBAdSmzuvwa/playlist.m3u8"
-      },
-      "match_url": "https://kickofftv.id/match/fc-barcelona-vs-real-sociedad-3glrw7hn5o7nqdy"
-    },
-    {
-      "id": "dj2ryohl041zq1z",
-      "slug": "almeria-vs-real-valladolid-cf-dj2ryohl041zq1z",
-      "competition": "Spanish Segunda Division",
-      "home": "Almeria",
-      "away": "Real Valladolid CF",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2QwMTk5NDNmYTM5Zjk3ZjcwY2Y0OTYwMWNjY2JmYTRiLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZkZjYzNDYxYzAwNjY4NTk3MzE5YTRmMGRiMTRkY2VlLnBuZw==",
-      "home_score": 0,
-      "away_score": 3,
-      "status": "First Half",
-      "time_label": "20 Dec 2026 • 03:00 WIB",
-      "match_time": 1797710400,
-      "match_date": "2026-12-20",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVNniDUHnP4L/playlist.m3u8",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/almeria-vs-real-valladolid-cf-dj2ryohl041zq1z"
-    },
     {
       "id": "8yomo4hyk1jkq0j",
       "slug": "japan-u18-vs-costa-rica-u18-8yomo4hyk1jkq0j",
