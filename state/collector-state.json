@@ -1928,7 +1928,16 @@
     "8yomo4h1jox7q0j": 1797685758,
     "23xmvkh6jx8jqg8": 1797685758,
     "pxwrxlhyoeygryk": 1797685758,
-    "6ypq3nhvyeyxmd7": 1797685758
+    "6ypq3nhvyeyxmd7": 1797685758,
+    "8yomo4h1j7ngq0j": 1797700888,
+    "jw2r09hkdv7orz8": 1797700888,
+    "x7lm7phjepzvm2w": 1797700888,
+    "23xmvkh6jgyvqg8": 1797700888,
+    "2y8m4zh59x62ql0": 1797700888,
+    "3glrw7hn56n1qdy": 1797700888,
+    "zp5rzghge7yjq82": 1797700888,
+    "3glrw7hn5o7nqdy": 1797700888,
+    "dj2ryohl041zq1z": 1797700888
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -7220,6 +7229,51 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hJAoL3pyUywLk/playlist.m3u8",
       "hd": "",
       "slug": "galatasaray-vs-alanyaspor-6ypq3nhvyeyxmd7"
+    },
+    "8yomo4h1j7ngq0j": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbENbh7rq5a9E/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbENbh7rq5a9E/playlist.m3u8",
+      "slug": "ac-milan-vs-como-8yomo4h1j7ngq0j"
+    },
+    "jw2r09hkdv7orz8": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiHe3wazSAb8C/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiHe3wazSAb8C/playlist.m3u8",
+      "slug": "liverpool-vs-tottenham-hotspur-jw2r09hkdv7orz8"
+    },
+    "x7lm7phjepzvm2w": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxAdribHM6o2/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxAdribHM6o2/playlist.m3u8",
+      "slug": "ca-osasuna-vs-villarreal-cf-x7lm7phjepzvm2w"
+    },
+    "23xmvkh6jgyvqg8": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDfzJnrmm5VSEk/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDfzJnrmm5VSEk/playlist.m3u8",
+      "slug": "rb-leipzig-vs-borussia-dortmund-23xmvkh6jgyvqg8"
+    },
+    "2y8m4zh59x62ql0": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVNuJf5jG8X2/playlist.m3u8",
+      "hd": "",
+      "slug": "burgos-cf-vs-girona-fc-2y8m4zh59x62ql0"
+    },
+    "3glrw7hn56n1qdy": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVNSvtdyM8gG/playlist.m3u8",
+      "hd": "",
+      "slug": "real-sociedad-b-vs-cordoba-3glrw7hn56n1qdy"
+    },
+    "zp5rzghge7yjq82": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbDXdxHNyhXxt/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbDXdxHNyhXxt/playlist.m3u8",
+      "slug": "as-roma-vs-juventus-zp5rzghge7yjq82"
+    },
+    "3glrw7hn5o7nqdy": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxBAdSmzuvwa/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxBAdSmzuvwa/playlist.m3u8",
+      "slug": "fc-barcelona-vs-real-sociedad-3glrw7hn5o7nqdy"
+    },
+    "dj2ryohl041zq1z": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVNniDUHnP4L/playlist.m3u8",
+      "hd": "",
+      "slug": "almeria-vs-real-valladolid-cf-dj2ryohl041zq1z"
     }
   }
 }
