@@ -1912,7 +1912,12 @@
     "vjxm8ghe62e1r6o": 1797614646,
     "dn1m1ghld4w3moe": 1797614646,
     "l5ergphk3lyer8k": 1797644790,
-    "jw2r09h5n69wrz8": 1797644790
+    "jw2r09h5n69wrz8": 1797663833,
+    "vjxm8ghed31gr6o": 1797663833,
+    "n54qllhny699qvy": 1797663833,
+    "n54qllhn6d7yqvy": 1797663833,
+    "vjxm8ghe63ejr6o": 1797663833,
+    "2y8m4zh5yxykql0": 1797663833
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -7124,6 +7129,31 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jaU3eqzLPtgnU/playlist.m3u8",
       "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jaU3eqzLPtgnU/playlist.m3u8",
       "slug": "lecce-vs-inter-milan-dn1m1ghld4w3moe"
+    },
+    "vjxm8ghed31gr6o": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hJAdSPQpGMkJk/playlist.m3u8",
+      "hd": "",
+      "slug": "konyaspor-vs-eyupspor-vjxm8ghed31gr6o"
+    },
+    "n54qllhny699qvy": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiHoiR7vmqHEp/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiHoiR7vmqHEp/playlist.m3u8",
+      "slug": "brentford-vs-newcastle-united-n54qllhny699qvy"
+    },
+    "n54qllhn6d7yqvy": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGywLS5VX2VPgc/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGywLS5VX2VPgc/playlist.m3u8",
+      "slug": "sevilla-fc-vs-racing-santander-n54qllhn6d7yqvy"
+    },
+    "vjxm8ghe63ejr6o": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVNQjQmVXDXN/playlist.m3u8",
+      "hd": "",
+      "slug": "sabadell-vs-ud-las-palmas-vjxm8ghe63ejr6o"
+    },
+    "2y8m4zh5yxykql0": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hJAoFesEXL72x/playlist.m3u8",
+      "hd": "",
+      "slug": "stanbul-ba-ak-ehir-fk-vs-erzurumspor-fk-2y8m4zh5yxykql0"
     }
   }
 }

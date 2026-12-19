@@ -1,30 +1,8 @@
 {
-  "updated_at": "2026-12-19T01:46:32.586487+00:00",
+  "updated_at": "2026-12-19T07:03:57.957593+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 18,
+  "matches_count": 17,
   "matches": [
-    {
-      "id": "l5ergphk3lyer8k",
-      "slug": "korea-republic-u18-vs-costa-rica-u18-l5ergphk3lyer8k",
-      "competition": "International Friendly",
-      "home": "Korea Republic U18",
-      "away": "Costa Rica U18",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2UyN2RiNmJiNGE2ZjU1M2U3ZmI1Y2E2YzI2ZWE4NGViLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzk2M2U4YzAzZWIxOTc1ZTI1ODkyYmMxOWJjNTUwODMxLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "19 Dec 2026 • 09:00 WIB",
-      "match_time": 1797645600,
-      "match_date": "2026-12-19",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/korea-republic-u18-vs-costa-rica-u18-l5ergphk3lyer8k"
-    },
     {
       "id": "jw2r09h5n69wrz8",
       "slug": "shizuoka-xi-u18-vs-japan-u18-jw2r09h5n69wrz8",
@@ -33,13 +11,13 @@
       "away": "Japan U18",
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZkMDJjYzZjMjZkOGQxOTY1OWUzYjQzMDljMWQzNjFjLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzUzZTk5MDRiYmU5ZDA1OWU3ZDM0YWE2NjQ0YWQwNTRmLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "19 Dec 2026 • 11:30 WIB",
-      "match_time": 1797654600,
+      "home_score": 1,
+      "away_score": 2,
+      "status": "Second Half",
+      "time_label": "19 Dec 2026 • 11:45 WIB",
+      "match_time": 1797655500,
       "match_date": "2026-12-19",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "",
@@ -64,7 +42,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hJAdSPQpGMkJk/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/konyaspor-vs-eyupspor-vjxm8ghed31gr6o"
@@ -86,8 +64,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiHoiR7vmqHEp/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiHoiR7vmqHEp/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/brentford-vs-newcastle-united-n54qllhny699qvy"
     },
@@ -108,8 +86,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGywLS5VX2VPgc/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGywLS5VX2VPgc/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/sevilla-fc-vs-racing-santander-n54qllhn6d7yqvy"
     },
@@ -130,7 +108,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVNQjQmVXDXN/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/sabadell-vs-ud-las-palmas-vjxm8ghe63ejr6o"
@@ -152,7 +130,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hJAoFesEXL72x/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/stanbul-ba-ak-ehir-fk-vs-erzurumspor-fk-2y8m4zh5yxykql0"
