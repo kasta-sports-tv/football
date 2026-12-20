@@ -1955,7 +1955,16 @@
     "y0or5jh8k68gqwz": 1797777778,
     "8yomo4h1lxlwq0j": 1797777778,
     "8yomo4h1jo97q0j": 1797777778,
-    "jw2r09hkvp52rz8": 1797777778
+    "jw2r09hkvp52rz8": 1797777778,
+    "ednm9whwlkj1ryo": 1797792829,
+    "2y8m4zh5916xql0": 1797792829,
+    "vjxm8ghe6xlkr6o": 1797792829,
+    "x7lm7phje8jwm2w": 1797792829,
+    "pxwrxlhyoeyvryk": 1797792829,
+    "dj2ryohl0d77q1z": 1797792829,
+    "x7lm7phjdkl2m2w": 1797792829,
+    "pxwrxlhyov55ryk": 1797792829,
+    "8yomo4h1ox3nq0j": 1797792829
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -7372,6 +7381,51 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDgkUE2Hq6KJ6U/playlist.m3u8",
       "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDgkUE2Hq6KJ6U/playlist.m3u8",
       "slug": "1-fc-union-berlin-vs-tsg-hoffenheim-jw2r09hkvp52rz8"
+    },
+    "ednm9whwlkj1ryo": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbEYDyAvgvM6x/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbEYDyAvgvM6x/playlist.m3u8",
+      "slug": "genoa-vs-udinese-ednm9whwlkj1ryo"
+    },
+    "2y8m4zh5916xql0": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxB1qXJ5cGKz/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxB1qXJ5cGKz/playlist.m3u8",
+      "slug": "deportivo-alav-s-vs-elche-cf-2y8m4zh5916xql0"
+    },
+    "vjxm8ghe6xlkr6o": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxAg4CTmB1wv/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxAg4CTmB1wv/playlist.m3u8",
+      "slug": "getafe-vs-levante-vjxm8ghe6xlkr6o"
+    },
+    "x7lm7phje8jwm2w": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVsrXn2GSHhz/playlist.m3u8",
+      "hd": "",
+      "slug": "sporting-gijon-vs-cd-leganes-x7lm7phje8jwm2w"
+    },
+    "pxwrxlhyoeyvryk": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVsvvjmE681n/playlist.m3u8",
+      "hd": "",
+      "slug": "andorra-cf-vs-cadiz-cf-pxwrxlhyoeyvryk"
+    },
+    "dj2ryohl0d77q1z": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDgkUJRFa3y8QG/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDgkUJRFa3y8QG/playlist.m3u8",
+      "slug": "schalke-04-vs-borussia-monchengladbach-dj2ryohl0d77q1z"
+    },
+    "x7lm7phjdkl2m2w": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbE3JwXrda74t/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbE3JwXrda74t/playlist.m3u8",
+      "slug": "atalanta-vs-napoli-x7lm7phjdkl2m2w"
+    },
+    "pxwrxlhyov55ryk": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxBCpveUjr6U/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxBCpveUjr6U/playlist.m3u8",
+      "slug": "rc-deportivo-vs-real-madrid-pxwrxlhyov55ryk"
+    },
+    "8yomo4h1ox3nq0j": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVNs7BDFSDN8/playlist.m3u8",
+      "hd": "",
+      "slug": "castellon-vs-granada-cf-8yomo4h1ox3nq0j"
     }
   }
 }

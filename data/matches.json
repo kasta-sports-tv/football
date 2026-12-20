@@ -1,30 +1,8 @@
 {
-  "updated_at": "2026-12-20T16:22:24.353500+00:00",
+  "updated_at": "2026-12-20T18:53:52.566501+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 6,
+  "matches_count": 14,
   "matches": [
-    {
-      "id": "y39mp1h6nkd9moj",
-      "slug": "sc-freiburg-vs-vfb-stuttgart-y39mp1h6nkd9moj",
-      "competition": "Bundesliga",
-      "home": "SC Freiburg",
-      "away": "VfB Stuttgart",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2FkYTNiNjhhMjA0MTQ5MmI5MzEwNmJjZTdlNWVlOTg2LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzU4ZDEwYWYyZTEyZTRlZDE4ZWU5ZGUwMmMwYzQyMzVlLnBuZw==",
-      "home_score": 1,
-      "away_score": 1,
-      "status": "Second Half",
-      "time_label": "20 Dec 2026 • 21:30 WIB",
-      "match_time": 1797777000,
-      "match_date": "2026-12-20",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDfz9YZXQ1upoz/playlist.m3u8",
-        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDfz9YZXQ1upoz/playlist.m3u8"
-      },
-      "match_url": "https://kickofftv.id/match/sc-freiburg-vs-vfb-stuttgart-y39mp1h6nkd9moj"
-    },
     {
       "id": "6ypq3nhvo137md7",
       "slug": "rc-celta-vs-atletico-madrid-6ypq3nhvo137md7",
@@ -92,6 +70,138 @@
       "match_url": "https://kickofftv.id/match/besiktas-jk-vs-caykur-rizespor-8yomo4h1lxlwq0j"
     },
     {
+      "id": "ednm9whwlkj1ryo",
+      "slug": "genoa-vs-udinese-ednm9whwlkj1ryo",
+      "competition": "Italian Serie A",
+      "home": "Genoa",
+      "away": "Udinese",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzBiYjlkNmY1MmViYzQ4MDE4ODI0YzBlNjNiZDU0NzlkLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZhY2YxZTZlMTc3ODQ4YjNhYzZhOTQwNWYyNDkzYzMzLnBuZw==",
+      "home_score": 0,
+      "away_score": 2,
+      "status": "Second Half",
+      "time_label": "21 Dec 2026 • 00:00 WIB",
+      "match_time": 1797786000,
+      "match_date": "2026-12-21",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbEYDyAvgvM6x/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbEYDyAvgvM6x/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/genoa-vs-udinese-ednm9whwlkj1ryo"
+    },
+    {
+      "id": "2y8m4zh5916xql0",
+      "slug": "deportivo-alav-s-vs-elche-cf-2y8m4zh5916xql0",
+      "competition": "Spanish La Liga",
+      "home": "Deportivo Alavés",
+      "away": "Elche CF",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzQwMTRjZDc3OWI4OTQ5YzVhYjIxOTA4ZWEzZGNkYTMxLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzhhYzBmYTYzZDBkMDRiZTk4NGI2ZjdjYTU3ZDg1NGUxLnBuZw==",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "Second Half",
+      "time_label": "21 Dec 2026 • 00:30 WIB",
+      "match_time": 1797787800,
+      "match_date": "2026-12-21",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxB1qXJ5cGKz/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxB1qXJ5cGKz/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/deportivo-alav-s-vs-elche-cf-2y8m4zh5916xql0"
+    },
+    {
+      "id": "vjxm8ghe6xlkr6o",
+      "slug": "getafe-vs-levante-vjxm8ghe6xlkr6o",
+      "competition": "Spanish La Liga",
+      "home": "Getafe",
+      "away": "Levante",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzQ2ZjdhZjg2NGY0OTQyNTFiYjJmNWU5MTZkMjIwNDhhLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzI3MjhkNGNiODZhMjQ1ZDY4MzVhNmQyZmRiYmQzYmFhLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Second Half",
+      "time_label": "21 Dec 2026 • 00:30 WIB",
+      "match_time": 1797787800,
+      "match_date": "2026-12-21",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxAg4CTmB1wv/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxAg4CTmB1wv/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/getafe-vs-levante-vjxm8ghe6xlkr6o"
+    },
+    {
+      "id": "pxwrxlhyoeyvryk",
+      "slug": "andorra-cf-vs-cadiz-cf-pxwrxlhyoeyvryk",
+      "competition": "Spanish Segunda Division",
+      "home": "Andorra CF",
+      "away": "Cadiz CF",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzg3YjA1ZGI5ZjkwZmM0MWUwZmFhNDA5NDc0YWRhNTBjLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzEzYWQxMTdkZGIzMTAwNTI4NDEyNDRmMGQxZWQzYzFlLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Second Half",
+      "time_label": "21 Dec 2026 • 00:30 WIB",
+      "match_time": 1797787800,
+      "match_date": "2026-12-21",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVsvvjmE681n/playlist.m3u8",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/andorra-cf-vs-cadiz-cf-pxwrxlhyoeyvryk"
+    },
+    {
+      "id": "x7lm7phje8jwm2w",
+      "slug": "sporting-gijon-vs-cd-leganes-x7lm7phje8jwm2w",
+      "competition": "Spanish Segunda Division",
+      "home": "Sporting Gijon",
+      "away": "CD Leganes",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZjNzQ5YjUwNjVkYjM2MzQ5N2I3ZDkzYzk2NmIwYTUxLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2I2NzI4ODMyZjE1MDQ5ODllNTdmOGE0MzQ3OTQyOWVjLnBuZw==",
+      "home_score": 2,
+      "away_score": 0,
+      "status": "Second Half",
+      "time_label": "21 Dec 2026 • 00:30 WIB",
+      "match_time": 1797787800,
+      "match_date": "2026-12-21",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVsrXn2GSHhz/playlist.m3u8",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/sporting-gijon-vs-cd-leganes-x7lm7phje8jwm2w"
+    },
+    {
+      "id": "dj2ryohl0d77q1z",
+      "slug": "schalke-04-vs-borussia-monchengladbach-dj2ryohl0d77q1z",
+      "competition": "Bundesliga",
+      "home": "Schalke 04",
+      "away": "Borussia Monchengladbach",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzQwZDRlYWM3M2I0OTRiOWRhYjViZDk1NDBiMWEwMzRjLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzk5OWMwMzNkN2NkMTRkYzM4ZDA1YTA5NTdmMzIzMGI0LnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "First Half",
+      "time_label": "21 Dec 2026 • 01:30 WIB",
+      "match_time": 1797791400,
+      "match_date": "2026-12-21",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDgkUJRFa3y8QG/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDgkUJRFa3y8QG/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/schalke-04-vs-borussia-monchengladbach-dj2ryohl0d77q1z"
+    },
+    {
       "id": "jw2r09hkvp52rz8",
       "slug": "1-fc-union-berlin-vs-tsg-hoffenheim-jw2r09hkvp52rz8",
       "competition": "Bundesliga",
@@ -134,6 +244,72 @@
         "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiHJebZNoBNbA/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/arsenal-vs-manchester-united-8yomo4h1jo97q0j"
+    },
+    {
+      "id": "x7lm7phjdkl2m2w",
+      "slug": "atalanta-vs-napoli-x7lm7phjdkl2m2w",
+      "competition": "Italian Serie A",
+      "home": "Atalanta",
+      "away": "Napoli",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzFmYjE2MjQxNGMxZDQ4MDE4NDIzZWE4Yjc0OWFjMWI4LnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzljNzM4Yjg1ZTA5MjQ4NGVhMDNiM2FhYjNmZDY4NDUwLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "21 Dec 2026 • 02:45 WIB",
+      "match_time": 1797795900,
+      "match_date": "2026-12-21",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbE3JwXrda74t/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbE3JwXrda74t/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/atalanta-vs-napoli-x7lm7phjdkl2m2w"
+    },
+    {
+      "id": "pxwrxlhyov55ryk",
+      "slug": "rc-deportivo-vs-real-madrid-pxwrxlhyov55ryk",
+      "competition": "Spanish La Liga",
+      "home": "RC Deportivo",
+      "away": "Real Madrid",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzkwYjdkNDIxZTIwZDQ2ZjViMWM5OTEzNTA0YzY3ZWQwLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzVkODNmYmQ0YTIyYzQ0NTA4MGM1M2U4YWI4MzJhODg5LnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "21 Dec 2026 • 03:00 WIB",
+      "match_time": 1797796800,
+      "match_date": "2026-12-21",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxBCpveUjr6U/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxBCpveUjr6U/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/rc-deportivo-vs-real-madrid-pxwrxlhyov55ryk"
+    },
+    {
+      "id": "8yomo4h1ox3nq0j",
+      "slug": "castellon-vs-granada-cf-8yomo4h1ox3nq0j",
+      "competition": "Spanish Segunda Division",
+      "home": "Castellon",
+      "away": "Granada CF",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZmN2ZjOWIyZmJiNWFkYjU0OGI2MmM4YTFkMzQyZDE2LnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzE3ZGMwNmZjMDA0NTQxN2NhZDNkMWQ4Y2ZjZTMyZjVmLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "21 Dec 2026 • 03:00 WIB",
+      "match_time": 1797796800,
+      "match_date": "2026-12-21",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVNs7BDFSDN8/playlist.m3u8",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/castellon-vs-granada-cf-8yomo4h1ox3nq0j"
     }
   ]
 }
