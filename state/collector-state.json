@@ -1949,7 +1949,13 @@
     "l7oqdehgzn7dr51": 1797755001,
     "k82rekhgd4njrep": 1797755001,
     "vjxm8gheo63pr6o": 1797755001,
-    "l5ergph4j6dor8k": 1797755001
+    "l5ergph4j6dor8k": 1797755001,
+    "y39mp1h6nkd9moj": 1797777778,
+    "6ypq3nhvo137md7": 1797777778,
+    "y0or5jh8k68gqwz": 1797777778,
+    "8yomo4h1lxlwq0j": 1797777778,
+    "8yomo4h1jo97q0j": 1797777778,
+    "jw2r09hkvp52rz8": 1797777778
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -7336,6 +7342,36 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQjn7XJpapX88p/playlist.m3u8",
       "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQjn7XJpapX88p/playlist.m3u8",
       "slug": "nottingham-forest-vs-everton-l5ergph4j6dor8k"
+    },
+    "y39mp1h6nkd9moj": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDfz9YZXQ1upoz/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDfz9YZXQ1upoz/playlist.m3u8",
+      "slug": "sc-freiburg-vs-vfb-stuttgart-y39mp1h6nkd9moj"
+    },
+    "6ypq3nhvo137md7": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxB6EV33G6dn/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxB6EV33G6dn/playlist.m3u8",
+      "slug": "rc-celta-vs-atletico-madrid-6ypq3nhvo137md7"
+    },
+    "y0or5jh8k68gqwz": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVspLJ9ncNZ6/playlist.m3u8",
+      "hd": "",
+      "slug": "tenerife-vs-real-oviedo-y0or5jh8k68gqwz"
+    },
+    "8yomo4h1lxlwq0j": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hJAoNFJqxorVe/playlist.m3u8",
+      "hd": "",
+      "slug": "besiktas-jk-vs-caykur-rizespor-8yomo4h1lxlwq0j"
+    },
+    "8yomo4h1jo97q0j": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiHJebZNoBNbA/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiHJebZNoBNbA/playlist.m3u8",
+      "slug": "arsenal-vs-manchester-united-8yomo4h1jo97q0j"
+    },
+    "jw2r09hkvp52rz8": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaDgkUE2Hq6KJ6U/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaDgkUE2Hq6KJ6U/playlist.m3u8",
+      "slug": "1-fc-union-berlin-vs-tsg-hoffenheim-jw2r09hkvp52rz8"
     }
   }
 }
