@@ -1939,7 +1939,17 @@
     "3glrw7hn5o7nqdy": 1797700888,
     "dj2ryohl041zq1z": 1797700888,
     "8yomo4hyk1jkq0j": 1797732910,
-    "6ypq3nhk5vdzmd7": 1797732910
+    "6ypq3nhk5vdzmd7": 1797732910,
+    "pxwrxlhy8e4pryk": 1797755001,
+    "l5ergph4jo9pr8k": 1797755001,
+    "y0or5jh8k1nwqwz": 1797755001,
+    "l7oqdehgk2opr51": 1797755001,
+    "x7lm7phjy860m2w": 1797755001,
+    "2y8m4zh5d32pql0": 1797755001,
+    "l7oqdehgzn7dr51": 1797755001,
+    "k82rekhgd4njrep": 1797755001,
+    "vjxm8gheo63pr6o": 1797755001,
+    "l5ergph4j6dor8k": 1797755001
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -7276,6 +7286,56 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVNniDUHnP4L/playlist.m3u8",
       "hd": "",
       "slug": "almeria-vs-real-valladolid-cf-dj2ryohl041zq1z"
+    },
+    "pxwrxlhy8e4pryk": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hJAnqUafFF2M6/playlist.m3u8",
+      "hd": "",
+      "slug": "genclerbirligi-s-k-vs-corum-fk-pxwrxlhy8e4pryk"
+    },
+    "l5ergph4jo9pr8k": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jaU3jEx5MYX6G/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jaU3jEx5MYX6G/playlist.m3u8",
+      "slug": "fiorentina-vs-bologna-l5ergph4jo9pr8k"
+    },
+    "y0or5jh8k1nwqwz": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGywLUGyPWKJqW/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGywLUGyPWKJqW/playlist.m3u8",
+      "slug": "rayo-vallecano-vs-malaga-y0or5jh8k1nwqwz"
+    },
+    "l7oqdehgk2opr51": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVNpuhLmcJDE/playlist.m3u8",
+      "hd": "",
+      "slug": "albacete-balompi-sad-vs-rcd-mallorca-l7oqdehgk2opr51"
+    },
+    "x7lm7phjy860m2w": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hJAdQBvwnXq9r/playlist.m3u8",
+      "hd": "",
+      "slug": "samsunspor-vs-gaziantep-futbol-kul-b-x7lm7phjy860m2w"
+    },
+    "2y8m4zh5d32pql0": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbE35kedkcc9W/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbE35kedkcc9W/playlist.m3u8",
+      "slug": "venezia-vs-monza-2y8m4zh5d32pql0"
+    },
+    "l7oqdehgzn7dr51": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbENZVdzMFezL/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbENZVdzMFezL/playlist.m3u8",
+      "slug": "torino-vs-cagliari-l7oqdehgzn7dr51"
+    },
+    "k82rekhgd4njrep": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiHdwM9NzgqfW/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiHdwM9NzgqfW/playlist.m3u8",
+      "slug": "brighton-hove-albion-vs-ipswich-town-k82rekhgd4njrep"
+    },
+    "vjxm8gheo63pr6o": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiGoUBZDP3iUp/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiGoUBZDP3iUp/playlist.m3u8",
+      "slug": "sunderland-vs-crystal-palace-vjxm8gheo63pr6o"
+    },
+    "l5ergph4j6dor8k": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQjn7XJpapX88p/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQjn7XJpapX88p/playlist.m3u8",
+      "slug": "nottingham-forest-vs-everton-l5ergph4j6dor8k"
     }
   }
 }

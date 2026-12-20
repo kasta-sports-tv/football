@@ -1,52 +1,8 @@
 {
-  "updated_at": "2026-12-20T02:15:11.726764+00:00",
+  "updated_at": "2026-12-20T08:23:28.159366+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 19,
+  "matches_count": 17,
   "matches": [
-    {
-      "id": "8yomo4hyk1jkq0j",
-      "slug": "japan-u18-vs-costa-rica-u18-8yomo4hyk1jkq0j",
-      "competition": "International Friendly",
-      "home": "Japan U18",
-      "away": "Costa Rica U18",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzUzZTk5MDRiYmU5ZDA1OWU3ZDM0YWE2NjQ0YWQwNTRmLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzk2M2U4YzAzZWIxOTc1ZTI1ODkyYmMxOWJjNTUwODMxLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "20 Dec 2026 • 09:30 WIB",
-      "match_time": 1797733800,
-      "match_date": "2026-12-20",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/japan-u18-vs-costa-rica-u18-8yomo4hyk1jkq0j"
-    },
-    {
-      "id": "6ypq3nhk5vdzmd7",
-      "slug": "shizuoka-xi-u18-vs-korea-republic-u18-6ypq3nhk5vdzmd7",
-      "competition": "International Friendly",
-      "home": "Shizuoka XI U18",
-      "away": "Korea Republic U18",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZkMDJjYzZjMjZkOGQxOTY1OWUzYjQzMDljMWQzNjFjLnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2UyN2RiNmJiNGE2ZjU1M2U3ZmI1Y2E2YzI2ZWE4NGViLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "20 Dec 2026 • 12:30 WIB",
-      "match_time": 1797744600,
-      "match_date": "2026-12-20",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/shizuoka-xi-u18-vs-korea-republic-u18-6ypq3nhk5vdzmd7"
-    },
     {
       "id": "pxwrxlhy8e4pryk",
       "slug": "genclerbirligi-s-k-vs-corum-fk-pxwrxlhy8e4pryk",
@@ -64,7 +20,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hJAnqUafFF2M6/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/genclerbirligi-s-k-vs-corum-fk-pxwrxlhy8e4pryk"
@@ -108,8 +64,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jaU3jEx5MYX6G/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jaU3jEx5MYX6G/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/fiorentina-vs-bologna-l5ergph4jo9pr8k"
     },
@@ -130,8 +86,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGywLUGyPWKJqW/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGywLUGyPWKJqW/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/rayo-vallecano-vs-malaga-y0or5jh8k1nwqwz"
     },
@@ -152,7 +108,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVNpuhLmcJDE/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/albacete-balompi-sad-vs-rcd-mallorca-l7oqdehgk2opr51"
@@ -174,7 +130,7 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwb6hJAdQBvwnXq9r/playlist.m3u8",
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/samsunspor-vs-gaziantep-futbol-kul-b-x7lm7phjy860m2w"
@@ -196,8 +152,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiHdwM9NzgqfW/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiHdwM9NzgqfW/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/brighton-hove-albion-vs-ipswich-town-k82rekhgd4njrep"
     },
@@ -218,8 +174,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQjn7XJpapX88p/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQjn7XJpapX88p/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/nottingham-forest-vs-everton-l5ergph4j6dor8k"
     },
@@ -240,8 +196,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiGoUBZDP3iUp/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiGoUBZDP3iUp/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/sunderland-vs-crystal-palace-vjxm8gheo63pr6o"
     },
@@ -262,8 +218,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbENZVdzMFezL/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbENZVdzMFezL/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/torino-vs-cagliari-l7oqdehgzn7dr51"
     },
@@ -284,8 +240,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbE35kedkcc9W/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbE35kedkcc9W/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/venezia-vs-monza-2y8m4zh5d32pql0"
     },
