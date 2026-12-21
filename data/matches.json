@@ -1,6 +1,73 @@
 {
-  "updated_at": "2026-12-21T17:00:16.577317+00:00",
+  "updated_at": "2026-12-21T20:02:36.433752+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 0,
-  "matches": []
+  "matches_count": 3,
+  "matches": [
+    {
+      "id": "6ypq3nhvoev6md7",
+      "slug": "celta-vigo-b-vs-eldense-6ypq3nhvoev6md7",
+      "competition": "Spanish Segunda Division",
+      "home": "Celta Vigo B",
+      "away": "Eldense",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzMwOTBkMjg2ODkzNmYwZjczZjM2ODQ0YTQzZDVjZThmLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzFkNmU0NjFkZjAxNTU2MmFiNDlkNWI2YWY3ODBkMjU2LnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "First Half",
+      "time_label": "22 Dec 2026 • 02:30 WIB",
+      "match_time": 1797881400,
+      "match_date": "2026-12-22",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVNyhcpguxpp/playlist.m3u8",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/celta-vigo-b-vs-eldense-6ypq3nhvoev6md7"
+    },
+    {
+      "id": "318q66hxdpndqo9",
+      "slug": "chelsea-vs-aston-villa-318q66hxdpndqo9",
+      "competition": "English Premier League",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2U0OTg5ODQ0NDNkYTQ1MTI5NTI0Yzk2NzMxMTUzZTgyLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzQyNzAzYTZkNjU0OTQ0NTRhMjUyYzEyZGU2NjA2NzY3LnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "22 Dec 2026 • 03:00 WIB",
+      "match_time": 1797883200,
+      "match_date": "2026-12-22",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiHdu9fWWrvWc/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiHdu9fWWrvWc/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/chelsea-vs-aston-villa-318q66hxdpndqo9"
+    },
+    {
+      "id": "8yomo4h1oz34q0j",
+      "slug": "athletic-club-vs-real-betis-8yomo4h1oz34q0j",
+      "competition": "Spanish La Liga",
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzQyZDE5MGQxNzdmYzQ1ZTE4MjcyY2ZmYjUxNWE4NmRhLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzc5ZDU0M2U2ZmNlYTRlODA4M2UzMGFmODIzODBhNzQ3LnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "22 Dec 2026 • 03:00 WIB",
+      "match_time": 1797883200,
+      "match_date": "2026-12-22",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGyxB8RxuX61ng/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGyxB8RxuX61ng/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/athletic-club-vs-real-betis-8yomo4h1oz34q0j"
+    }
+  ]
 }
