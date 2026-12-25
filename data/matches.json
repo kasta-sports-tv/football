@@ -1,6 +1,117 @@
 {
-  "updated_at": "2026-12-25T15:54:59.479935+00:00",
+  "updated_at": "2026-12-25T21:09:09.245029+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 0,
-  "matches": []
+  "matches_count": 5,
+  "matches": [
+    {
+      "id": "965mkyhk9x58r1g",
+      "slug": "aston-villa-vs-leeds-united-965mkyhk9x58r1g",
+      "competition": "English Premier League",
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzQyNzAzYTZkNjU0OTQ0NTRhMjUyYzEyZGU2NjA2NzY3LnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzRhYTU3OGQ2NmRlNjRlN2NiMGQ2MTA3MzUyOWJjYjA3LnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "26 Dec 2026 • 19:30 WIB",
+      "match_time": 1798288200,
+      "match_date": "2026-12-26",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/aston-villa-vs-leeds-united-965mkyhk9x58r1g"
+    },
+    {
+      "id": "2y8m4zh5d9p0ql0",
+      "slug": "everton-vs-sunderland-2y8m4zh5d9p0ql0",
+      "competition": "English Premier League",
+      "home": "Everton",
+      "away": "Sunderland",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZkY2ZmMzZlNzI0NzRhYTU5ZDNjOWYyMGFmY2U3NjQ5LnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzliMTExYWQ1OGViYzQwYjZiYmNjNDc0MTRiMjA0ZDg3LnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "26 Dec 2026 • 22:00 WIB",
+      "match_time": 1798297200,
+      "match_date": "2026-12-26",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/everton-vs-sunderland-2y8m4zh5d9p0ql0"
+    },
+    {
+      "id": "jw2r09hkdv3nrz8",
+      "slug": "fulham-vs-brighton-hove-albion-jw2r09hkdv3nrz8",
+      "competition": "English Premier League",
+      "home": "Fulham",
+      "away": "Brighton Hove Albion",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzAxYWM3MzIzODc5MDRiMDQ4YmM2OTgyYTRmNDU2NzBmLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzI5MDgzZTliNzk5ODQ1YmU4MDU3MGZhMjYzYWE1YmU3LnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "26 Dec 2026 • 22:00 WIB",
+      "match_time": 1798297200,
+      "match_date": "2026-12-26",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/fulham-vs-brighton-hove-albion-jw2r09hkdv3nrz8"
+    },
+    {
+      "id": "zp5rzghge9wwq82",
+      "slug": "ipswich-town-vs-brentford-zp5rzghge9wwq82",
+      "competition": "English Premier League",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzA4YTVmMDMxNmIzMzRjZjU5ZjJmNzZlMjI2NmU5MGMzLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2Y4Nzk4YzIyMjMyNDQ2M2U4MGE0MGYxMTc5YTBlMmIwLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "26 Dec 2026 • 22:00 WIB",
+      "match_time": 1798297200,
+      "match_date": "2026-12-26",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/ipswich-town-vs-brentford-zp5rzghge9wwq82"
+    },
+    {
+      "id": "dn1m1ghldz0zmoe",
+      "slug": "tottenham-hotspur-vs-bournemouth-afc-dn1m1ghldz0zmoe",
+      "competition": "English Premier League",
+      "home": "Tottenham Hotspur",
+      "away": "Bournemouth AFC",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzI1ZjdlY2Y3YTcyNzRhZGZhZDJmNDU4ZDFjY2E2M2QyLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzkzMmY4NzJiMzc4ZDRjOTI4MGYyZjg5OGI4YzQyOTA1LnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "26 Dec 2026 • 22:00 WIB",
+      "match_time": 1798297200,
+      "match_date": "2026-12-26",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/tottenham-hotspur-vs-bournemouth-afc-dn1m1ghldz0zmoe"
+    }
+  ]
 }
