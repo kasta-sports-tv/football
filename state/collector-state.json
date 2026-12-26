@@ -1968,7 +1968,11 @@
     "6ypq3nhvoev6md7": 1797883354,
     "318q66hxdpndqo9": 1797883354,
     "8yomo4h1oz34q0j": 1797883354,
-    "965mkyhk9x58r1g": 1798269465
+    "965mkyhk9x58r1g": 1798269465,
+    "2y8m4zh5d9p0ql0": 1798294712,
+    "zp5rzghge9wwq82": 1798294712,
+    "dn1m1ghldz0zmoe": 1798294712,
+    "jw2r09hkdv3nrz8": 1798294712
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -7450,6 +7454,26 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiGdoi2H3P2NC/playlist.m3u8",
       "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiGdoi2H3P2NC/playlist.m3u8",
       "slug": "aston-villa-vs-leeds-united-965mkyhk9x58r1g"
+    },
+    "2y8m4zh5d9p0ql0": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj2xdxiC36AGG/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2xdxiC36AGG/playlist.m3u8",
+      "slug": "everton-vs-sunderland-2y8m4zh5d9p0ql0"
+    },
+    "zp5rzghge9wwq82": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj2nwHhPDbYzk/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2nwHhPDbYzk/playlist.m3u8",
+      "slug": "ipswich-town-vs-brentford-zp5rzghge9wwq82"
+    },
+    "dn1m1ghldz0zmoe": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj3Hxun4iRYVW/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj3Hxun4iRYVW/playlist.m3u8",
+      "slug": "tottenham-hotspur-vs-bournemouth-afc-dn1m1ghldz0zmoe"
+    },
+    "jw2r09hkdv3nrz8": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQjn7duGCFzsbW/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQjn7duGCFzsbW/playlist.m3u8",
+      "slug": "fulham-vs-brighton-hove-albion-jw2r09hkdv3nrz8"
     }
   }
 }

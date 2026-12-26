@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T07:17:46.244593+00:00",
+  "updated_at": "2026-12-26T14:18:35.788212+00:00",
   "source": "https://kickofftv.id",
   "matches_count": 5,
   "matches": [
@@ -11,13 +11,13 @@
       "away": "Leeds United",
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzQyNzAzYTZkNjU0OTQ0NTRhMjUyYzEyZGU2NjA2NzY3LnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzRhYTU3OGQ2NmRlNjRlN2NiMGQ2MTA3MzUyOWJjYjA3LnBuZw==",
-      "home_score": 0,
+      "home_score": 2,
       "away_score": 0,
-      "status": "Not Started",
+      "status": "Second Half",
       "time_label": "26 Dec 2026 • 19:30 WIB",
       "match_time": 1798288200,
       "match_date": "2026-12-26",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiGdoi2H3P2NC/playlist.m3u8",
@@ -42,8 +42,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj2xdxiC36AGG/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2xdxiC36AGG/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/everton-vs-sunderland-2y8m4zh5d9p0ql0"
     },
@@ -64,8 +64,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQjn7duGCFzsbW/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQjn7duGCFzsbW/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/fulham-vs-brighton-hove-albion-jw2r09hkdv3nrz8"
     },
@@ -86,8 +86,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj2nwHhPDbYzk/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2nwHhPDbYzk/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/ipswich-town-vs-brentford-zp5rzghge9wwq82"
     },
@@ -108,8 +108,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj3Hxun4iRYVW/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj3Hxun4iRYVW/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/tottenham-hotspur-vs-bournemouth-afc-dn1m1ghldz0zmoe"
     }
