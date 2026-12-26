@@ -1972,7 +1972,9 @@
     "2y8m4zh5d9p0ql0": 1798294712,
     "zp5rzghge9wwq82": 1798294712,
     "dn1m1ghldz0zmoe": 1798294712,
-    "jw2r09hkdv3nrz8": 1798294712
+    "jw2r09hkdv3nrz8": 1798294712,
+    "x7lm7phjde7pm2w": 1798306060,
+    "k82rekhgd4xjrep": 1798306060
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -7474,6 +7476,16 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQjn7duGCFzsbW/playlist.m3u8",
       "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQjn7duGCFzsbW/playlist.m3u8",
       "slug": "fulham-vs-brighton-hove-albion-jw2r09hkdv3nrz8"
+    },
+    "x7lm7phjde7pm2w": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj2nnVmuJHtPA/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2nnVmuJHtPA/playlist.m3u8",
+      "slug": "hull-city-vs-liverpool-x7lm7phjde7pm2w"
+    },
+    "k82rekhgd4xjrep": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj3HtWpKkmiBi/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj3HtWpKkmiBi/playlist.m3u8",
+      "slug": "newcastle-united-vs-manchester-city-k82rekhgd4xjrep"
     }
   }
 }
