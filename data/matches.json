@@ -1,8 +1,30 @@
 {
-  "updated_at": "2026-12-26T17:27:41.055678+00:00",
+  "updated_at": "2026-12-26T18:58:06.177894+00:00",
   "source": "https://kickofftv.id",
   "matches_count": 9,
   "matches": [
+    {
+      "id": "x7lm7phjde7pm2w",
+      "slug": "hull-city-vs-liverpool-x7lm7phjde7pm2w",
+      "competition": "English Premier League",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzNlYTIyNGRjMGQxMTRiODk4YTUyYjZiZjJjNTI1ZDI5LnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2IzZGY0NDk2ZTg1NzAzMGNiZDUwNTMyOTY5YmFkOWE2LnBuZw==",
+      "home_score": 1,
+      "away_score": 1,
+      "status": "Second Half",
+      "time_label": "27 Dec 2026 • 00:30 WIB",
+      "match_time": 1798306200,
+      "match_date": "2026-12-27",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj2nnVmuJHtPA/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2nnVmuJHtPA/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/hull-city-vs-liverpool-x7lm7phjde7pm2w"
+    },
     {
       "id": "2y8m4zh5d9p0ql0",
       "slug": "everton-vs-sunderland-2y8m4zh5d9p0ql0",
@@ -90,28 +112,6 @@
         "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj3Hxun4iRYVW/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/tottenham-hotspur-vs-bournemouth-afc-dn1m1ghldz0zmoe"
-    },
-    {
-      "id": "x7lm7phjde7pm2w",
-      "slug": "hull-city-vs-liverpool-x7lm7phjde7pm2w",
-      "competition": "English Premier League",
-      "home": "Hull City",
-      "away": "Liverpool",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzNlYTIyNGRjMGQxMTRiODk4YTUyYjZiZjJjNTI1ZDI5LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2IzZGY0NDk2ZTg1NzAzMGNiZDUwNTMyOTY5YmFkOWE2LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "27 Dec 2026 • 00:30 WIB",
-      "match_time": 1798306200,
-      "match_date": "2026-12-27",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj2nnVmuJHtPA/playlist.m3u8",
-        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2nnVmuJHtPA/playlist.m3u8"
-      },
-      "match_url": "https://kickofftv.id/match/hull-city-vs-liverpool-x7lm7phjde7pm2w"
     },
     {
       "id": "k82rekhgd4xjrep",
