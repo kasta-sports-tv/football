@@ -1,8 +1,30 @@
 {
-  "updated_at": "2026-12-27T18:59:08.183118+00:00",
+  "updated_at": "2026-12-27T20:00:18.813430+00:00",
   "source": "https://kickofftv.id",
   "matches_count": 2,
   "matches": [
+    {
+      "id": "jw2r09hkdv9orz8",
+      "slug": "crystal-palace-vs-arsenal-jw2r09hkdv9orz8",
+      "competition": "English Premier League",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzZjNGExNGQ4OGIwYzRmZmM5NTBiMDZhYzY3MjU3ZTk3LnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzEwZWE2NjhhZThiZDQ5NWViYTY3NTlmNWNiZjUxODk4LnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Half Time",
+      "time_label": "28 Dec 2026 • 02:00 WIB",
+      "match_time": 1798398000,
+      "match_date": "2026-12-28",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj2xSyJqdxaVn/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2xSyJqdxaVn/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/crystal-palace-vs-arsenal-jw2r09hkdv9orz8"
+    },
     {
       "id": "ednm9whwl40wryo",
       "slug": "manchester-united-vs-nottingham-forest-ednm9whwl40wryo",
@@ -24,28 +46,6 @@
         "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2nyVBFhRU9e/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/manchester-united-vs-nottingham-forest-ednm9whwl40wryo"
-    },
-    {
-      "id": "jw2r09hkdv9orz8",
-      "slug": "crystal-palace-vs-arsenal-jw2r09hkdv9orz8",
-      "competition": "English Premier League",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzZjNGExNGQ4OGIwYzRmZmM5NTBiMDZhYzY3MjU3ZTk3LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzEwZWE2NjhhZThiZDQ5NWViYTY3NTlmNWNiZjUxODk4LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "28 Dec 2026 • 02:00 WIB",
-      "match_time": 1798398000,
-      "match_date": "2026-12-28",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj2xSyJqdxaVn/playlist.m3u8",
-        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2xSyJqdxaVn/playlist.m3u8"
-      },
-      "match_url": "https://kickofftv.id/match/crystal-palace-vs-arsenal-jw2r09hkdv9orz8"
     }
   ]
 }
