@@ -1,30 +1,8 @@
 {
-  "updated_at": "2026-12-27T01:56:34.554995+00:00",
+  "updated_at": "2026-12-27T08:31:35.510189+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 4,
+  "matches_count": 3,
   "matches": [
-    {
-      "id": "3glrw7h4180jqdy",
-      "slug": "japan-u20-vs-uzbekistan-u20-3glrw7h4180jqdy",
-      "competition": "International Friendly",
-      "home": "Japan U20",
-      "away": "Uzbekistan U20",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzRhNjQ4ZDI2MWY3ZDJjNjllYWM0ZTQ3ZGRhYjg2N2U5LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzhmOGJlNjgzMDM4OWYyY2ZiNjQyYzY2MTg3YjBkYjU0LnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "27 Dec 2026 • 09:00 WIB",
-      "match_time": 1798336800,
-      "match_date": "2026-12-27",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/japan-u20-vs-uzbekistan-u20-3glrw7h4180jqdy"
-    },
     {
       "id": "vjxm8ghkjplvr6o",
       "slug": "jordan-u20-vs-lebanon-u20-vjxm8ghkjplvr6o",
@@ -64,8 +42,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiGdquW9XCwX6/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiGdquW9XCwX6/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/coventry-city-vs-chelsea-318q66hxdp2dqo9"
     },

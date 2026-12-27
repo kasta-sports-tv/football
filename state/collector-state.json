@@ -1975,7 +1975,9 @@
     "jw2r09hkdv3nrz8": 1798294712,
     "x7lm7phjde7pm2w": 1798306060,
     "k82rekhgd4xjrep": 1798306060,
-    "3glrw7h4180jqdy": 1798336593
+    "3glrw7h4180jqdy": 1798336593,
+    "vjxm8ghkjplvr6o": 1798360293,
+    "318q66hxdp2dqo9": 1798360293
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -7487,6 +7489,11 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj3HtWpKkmiBi/playlist.m3u8",
       "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj3HtWpKkmiBi/playlist.m3u8",
       "slug": "newcastle-united-vs-manchester-city-k82rekhgd4xjrep"
+    },
+    "318q66hxdp2dqo9": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiGdquW9XCwX6/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQiGdquW9XCwX6/playlist.m3u8",
+      "slug": "coventry-city-vs-chelsea-318q66hxdp2dqo9"
     }
   }
 }
