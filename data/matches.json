@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T22:41:22.437103+00:00",
+  "updated_at": "2026-12-27T01:56:34.554995+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 3,
+  "matches_count": 4,
   "matches": [
     {
       "id": "3glrw7h4180jqdy",
@@ -24,6 +24,28 @@
         "hd": ""
       },
       "match_url": "https://kickofftv.id/match/japan-u20-vs-uzbekistan-u20-3glrw7h4180jqdy"
+    },
+    {
+      "id": "vjxm8ghkjplvr6o",
+      "slug": "jordan-u20-vs-lebanon-u20-vjxm8ghkjplvr6o",
+      "competition": "International Friendly",
+      "home": "Jordan U20",
+      "away": "Lebanon U20",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2I3NTg4MTE4ZWUzYjdkMmEwMmJkZjhiNDc3MWMwNDY1LnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzQ5ZmVkN2M5N2RiMDJhMWI5MDQ1ZmEwOTJhYmUzY2IxLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "27 Dec 2026 • 20:00 WIB",
+      "match_time": 1798376400,
+      "match_date": "2026-12-27",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/jordan-u20-vs-lebanon-u20-vjxm8ghkjplvr6o"
     },
     {
       "id": "318q66hxdp2dqo9",
