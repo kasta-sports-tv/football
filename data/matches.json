@@ -1,30 +1,8 @@
 {
-  "updated_at": "2026-12-27T13:36:24.997181+00:00",
+  "updated_at": "2026-12-27T15:36:57.748221+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 3,
+  "matches_count": 2,
   "matches": [
-    {
-      "id": "vjxm8ghkjplvr6o",
-      "slug": "jordan-u20-vs-lebanon-u20-vjxm8ghkjplvr6o",
-      "competition": "International Friendly",
-      "home": "Jordan U20",
-      "away": "Lebanon U20",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2I3NTg4MTE4ZWUzYjdkMmEwMmJkZjhiNDc3MWMwNDY1LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzQ5ZmVkN2M5N2RiMDJhMWI5MDQ1ZmEwOTJhYmUzY2IxLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "First Half",
-      "time_label": "27 Dec 2026 • 20:00 WIB",
-      "match_time": 1798376400,
-      "match_date": "2026-12-27",
-      "is_live": true,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/jordan-u20-vs-lebanon-u20-vjxm8ghkjplvr6o"
-    },
     {
       "id": "318q66hxdp2dqo9",
       "slug": "coventry-city-vs-chelsea-318q66hxdp2dqo9",
@@ -33,13 +11,13 @@
       "away": "Chelsea",
       "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzUzZTdlYzViN2UxNDRmNmI4YzUyYTQ5NTk5ZGMzN2VmLnBuZw==",
       "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2U0OTg5ODQ0NDNkYTQ1MTI5NTI0Yzk2NzMxMTUzZTgyLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
+      "home_score": 1,
+      "away_score": 3,
+      "status": "Second Half",
       "time_label": "27 Dec 2026 • 21:00 WIB",
       "match_time": 1798380000,
       "match_date": "2026-12-27",
-      "is_live": false,
+      "is_live": true,
       "is_finished": false,
       "streams": {
         "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQiGdquW9XCwX6/playlist.m3u8",
@@ -64,8 +42,8 @@
       "is_live": false,
       "is_finished": false,
       "streams": {
-        "sd": "",
-        "hd": ""
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj2nyVBFhRU9e/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2nyVBFhRU9e/playlist.m3u8"
       },
       "match_url": "https://kickofftv.id/match/manchester-united-vs-nottingham-forest-ednm9whwl40wryo"
     }
