@@ -1,6 +1,95 @@
 {
-  "updated_at": "2026-12-29T12:50:27.369690+00:00",
+  "updated_at": "2026-12-29T20:32:08.929326+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 0,
-  "matches": []
+  "matches_count": 4,
+  "matches": [
+    {
+      "id": "23xmvkh6zjpyqg8",
+      "slug": "hull-city-vs-leeds-united-23xmvkh6zjpyqg8",
+      "competition": "English Premier League",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzNlYTIyNGRjMGQxMTRiODk4YTUyYjZiZjJjNTI1ZDI5LnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzRhYTU3OGQ2NmRlNjRlN2NiMGQ2MTA3MzUyOWJjYjA3LnBuZw==",
+      "home_score": 0,
+      "away_score": 3,
+      "status": "Half Time",
+      "time_label": "30 Dec 2026 • 02:30 WIB",
+      "match_time": 1798572600,
+      "match_date": "2026-12-30",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj2HkshDoTttQ/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2HkshDoTttQ/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/hull-city-vs-leeds-united-23xmvkh6zjpyqg8"
+    },
+    {
+      "id": "dn1m1ghldzp6moe",
+      "slug": "tottenham-hotspur-vs-brighton-hove-albion-dn1m1ghldzp6moe",
+      "competition": "English Premier League",
+      "home": "Tottenham Hotspur",
+      "away": "Brighton Hove Albion",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzI1ZjdlY2Y3YTcyNzRhZGZhZDJmNDU4ZDFjY2E2M2QyLnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzI5MDgzZTliNzk5ODQ1YmU4MDU3MGZhMjYzYWE1YmU3LnBuZw==",
+      "home_score": 1,
+      "away_score": 1,
+      "status": "Half Time",
+      "time_label": "30 Dec 2026 • 02:30 WIB",
+      "match_time": 1798572600,
+      "match_date": "2026-12-30",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj27wcEoYVYAC/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj27wcEoYVYAC/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/tottenham-hotspur-vs-brighton-hove-albion-dn1m1ghldzp6moe"
+    },
+    {
+      "id": "3glrw7hne536qdy",
+      "slug": "everton-vs-manchester-city-3glrw7hne536qdy",
+      "competition": "English Premier League",
+      "home": "Everton",
+      "away": "Manchester City",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2ZkY2ZmMzZlNzI0NzRhYTU5ZDNjOWYyMGFmY2U3NjQ5LnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2VjMmMzMGZhZjI4NzQ2ZTdiNjA3ODhiNTZhZTFiNmUzLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "First Half",
+      "time_label": "30 Dec 2026 • 03:15 WIB",
+      "match_time": 1798575300,
+      "match_date": "2026-12-30",
+      "is_live": true,
+      "is_finished": false,
+      "streams": {
+        "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj38NqCsLQggg/playlist.m3u8",
+        "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj38NqCsLQggg/playlist.m3u8"
+      },
+      "match_url": "https://kickofftv.id/match/everton-vs-manchester-city-3glrw7hne536qdy"
+    },
+    {
+      "id": "x7lm7phx09zkm2w",
+      "slug": "jordan-u20-vs-lebanon-u20-x7lm7phx09zkm2w",
+      "competition": "International Friendly",
+      "home": "Jordan U20",
+      "away": "Lebanon U20",
+      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2I3NTg4MTE4ZWUzYjdkMmEwMmJkZjhiNDc3MWMwNDY1LnBuZw==",
+      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzQ5ZmVkN2M5N2RiMDJhMWI5MDQ1ZmEwOTJhYmUzY2IxLnBuZw==",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "Not Started",
+      "time_label": "30 Dec 2026 • 16:00 WIB",
+      "match_time": 1798621200,
+      "match_date": "2026-12-30",
+      "is_live": false,
+      "is_finished": false,
+      "streams": {
+        "sd": "",
+        "hd": ""
+      },
+      "match_url": "https://kickofftv.id/match/jordan-u20-vs-lebanon-u20-x7lm7phx09zkm2w"
+    }
+  ]
 }

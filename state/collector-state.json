@@ -1981,7 +1981,10 @@
     "ednm9whwl40wryo": 1798385817,
     "jw2r09hkdv9orz8": 1798397947,
     "jw2r09h5xwynrz8": 1798459530,
-    "y0or5jh9egpnqwz": 1798517872
+    "y0or5jh9egpnqwz": 1798517872,
+    "23xmvkh6zjpyqg8": 1798576328,
+    "dn1m1ghldzp6moe": 1798576328,
+    "3glrw7hne536qdy": 1798576328
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -7508,6 +7511,21 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj2xSyJqdxaVn/playlist.m3u8",
       "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2xSyJqdxaVn/playlist.m3u8",
       "slug": "crystal-palace-vs-arsenal-jw2r09hkdv9orz8"
+    },
+    "23xmvkh6zjpyqg8": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj2HkshDoTttQ/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2HkshDoTttQ/playlist.m3u8",
+      "slug": "hull-city-vs-leeds-united-23xmvkh6zjpyqg8"
+    },
+    "dn1m1ghldzp6moe": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj27wcEoYVYAC/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj27wcEoYVYAC/playlist.m3u8",
+      "slug": "tottenham-hotspur-vs-brighton-hove-albion-dn1m1ghldzp6moe"
+    },
+    "3glrw7hne536qdy": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj38NqCsLQggg/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj38NqCsLQggg/playlist.m3u8",
+      "slug": "everton-vs-manchester-city-3glrw7hne536qdy"
     }
   }
 }
