@@ -1,29 +1,6 @@
 {
-  "updated_at": "2026-12-29T04:17:53.978337+00:00",
+  "updated_at": "2026-12-29T12:50:27.369690+00:00",
   "source": "https://kickofftv.id",
-  "matches_count": 1,
-  "matches": [
-    {
-      "id": "y0or5jh9egpnqwz",
-      "slug": "xinjiang-xuelian-women-vs-vietnam-u23-women-y0or5jh9egpnqwz",
-      "competition": "International Friendly",
-      "home": "Xinjiang Xuelian Women",
-      "away": "Vietnam U23 Women",
-      "home_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtL2FkNjlkODIyMjIzMmJkZWYxNmIwZmNjN2NlNmQyYjU3LnBuZw==",
-      "away_logo": "https://kickofftv.id/cdn/team/aHR0cHM6Ly9pbWcudGhlc3BvcnRzLmNvbS9mb290YmFsbC90ZWFtLzE1OTE1NDU5ZmU5YzkxYThkMjcwZDFhNTkzMzUyYjFlLnBuZw==",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "Not Started",
-      "time_label": "29 Dec 2026 • 14:00 WIB",
-      "match_time": 1798527600,
-      "match_date": "2026-12-29",
-      "is_live": false,
-      "is_finished": false,
-      "streams": {
-        "sd": "",
-        "hd": ""
-      },
-      "match_url": "https://kickofftv.id/match/xinjiang-xuelian-women-vs-vietnam-u23-women-y0or5jh9egpnqwz"
-    }
-  ]
+  "matches_count": 0,
+  "matches": []
 }
