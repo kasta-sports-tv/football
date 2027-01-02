@@ -1994,7 +1994,11 @@
     "8yomo4h1jog7q0j": 1798656427,
     "4jwq2ghndjzdm0v": 1798656427,
     "x7lm7phx09y3m2w": 1798712318,
-    "x7lm7phjdez3m2w": 1798833989
+    "x7lm7phjdez3m2w": 1798833989,
+    "3glrw7hnewx4qdy": 1798876020,
+    "6ypq3nhvdo34md7": 1798876020,
+    "k82rekhg41gvrep": 1798876020,
+    "vjxm8ghe63e9r6o": 1798876020
   },
   "streams": {
     "1l4rjnh90ezlm7v": {
@@ -7576,6 +7580,26 @@
       "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj2d82ExxdCGY/playlist.m3u8",
       "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj2d82ExxdCGY/playlist.m3u8",
       "slug": "leeds-united-vs-everton-x7lm7phjdez3m2w"
+    },
+    "3glrw7hnewx4qdy": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6Mwe5jbE3EYa7fvGm6/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6Mwe5jbE3EYa7fvGm6/playlist.m3u8",
+      "slug": "cagliari-vs-genoa-3glrw7hnewx4qdy"
+    },
+    "6ypq3nhvdo34md7": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MwdqQj27e2PqhtCw2/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MwdqQj27e2PqhtCw2/playlist.m3u8",
+      "slug": "brighton-hove-albion-vs-manchester-united-6ypq3nhvdo34md7"
+    },
+    "k82rekhg41gvrep": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaGywL8VeZBt4TS/playlist.m3u8",
+      "hd": "https://apxvf0ws91.yarncdn.live/live/hd-en-6MweaGywL8VeZBt4TS/playlist.m3u8",
+      "slug": "rayo-vallecano-vs-atletico-madrid-k82rekhg41gvrep"
+    },
+    "vjxm8ghe63e9r6o": {
+      "sd": "https://apxvf0ws91.yarncdn.live/live/sd-6MweaASVt1KhWBjxKa/playlist.m3u8",
+      "hd": "",
+      "slug": "eibar-vs-real-sociedad-b-vjxm8ghe63e9r6o"
     }
   }
 }
